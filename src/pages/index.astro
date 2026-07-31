@@ -1,0 +1,568 @@
+---
+import '../styles/global.css';
+
+const publicSiteUrl = (import.meta.env.PUBLIC_SITE_URL ?? 'https://goryoshrine.com').replace(/\/$/, '');
+const canonicalUrl = publicSiteUrl ? `${publicSiteUrl}/` : undefined;
+const ogImageUrl = publicSiteUrl ? `${publicSiteUrl}/images/og-goryo.jpg` : '/images/og-goryo.jpg';
+const mapUrl = 'https://www.google.com/maps/place/%E5%BE%A1%E7%81%B5%E7%A5%9E%E7%A4%BE/data=!4m7!3m6!1s0x601845f6b166eeeb:0x73896120254d7e85!8m2!3d35.311124!4d139.5327227!16s%2Fg%2F122jxd3r';
+
+const highlights = [
+  {
+    number: '01',
+    title: '権五郎さまの記憶',
+    text: '平安時代の武将・鎌倉権五郎景政を祀る、坂ノ下の鎮守。源頼朝が鎌倉へ入る以前からこの地にあったと伝わります。',
+  },
+  {
+    number: '02',
+    title: '鳥居前を走る江ノ電',
+    text: '参道と線路が交わり、鳥居のすぐ前を江ノ電が通過します。踏切の音と社叢の静けさが重なる、鎌倉らしい風景です。',
+  },
+  {
+    number: '03',
+    title: '面掛行列と鎌倉神楽',
+    text: '例年9月18日の例祭では、古い面をつけた面掛行列と鎌倉神楽が奉納されます。地域で守られてきた大切な祭礼です。',
+  },
+];
+
+const seasons = [
+  { season: '初夏', label: '紫陽花', text: '境内の緑に白や青の花が重なる頃。撮影ではなく、目に残す参拝を。' },
+  { season: '秋', label: '大銀杏', text: '社殿を見守る銀杏が色づき、坂ノ下の路地にもやわらかな秋の光が差します。' },
+  { season: '九月', label: '例祭', text: '9月18日を中心に、面掛行列と鎌倉神楽が伝統を今へつなぎます。' },
+];
+
+const etiquette = [
+  {
+    title: '境内は撮影禁止です',
+    text: '神社境内では写真・動画の撮影が禁止されています。スマートフォンやカメラはしまい、静かにお参りください。',
+    icon: 'camera',
+  },
+  {
+    title: '線路内へ入らない',
+    text: '鳥居前は現役の踏切です。遮断機と警報に従い、線路上で立ち止まったり撮影したりしないでください。',
+    icon: 'train',
+  },
+  {
+    title: '暮らしの道を静かに',
+    text: '周辺は細い路地が続く住宅地です。道をふさがず、大声や長時間の滞留を避けて歩きましょう。',
+    icon: 'home',
+  },
+];
+
+const accessRoutes = [
+  {
+    from: '東京・品川方面から',
+    steps: ['JR横須賀線で鎌倉駅へ', '鎌倉駅で江ノ電に乗り換え', '長谷駅下車、徒歩約7分'],
+    note: '東京駅から鎌倉駅までは直通列車でおよそ1時間が目安です。',
+  },
+  {
+    from: '新宿・渋谷方面から',
+    steps: ['JR湘南新宿ラインで鎌倉駅へ', '江ノ電「藤沢方面」行きへ', '長谷駅下車、徒歩約7分'],
+    note: '列車によって乗り換えが必要です。出発前に最新の経路をご確認ください。',
+  },
+  {
+    from: '江の島・藤沢方面から',
+    steps: ['江ノ電「鎌倉方面」行きへ', '長谷駅または極楽寺駅で下車', '長谷駅から約7分／極楽寺駅から約10分'],
+    note: '海沿いと住宅地を走る江ノ電そのものも、旅の時間として楽しめます。',
+  },
+];
+
+const foods = [
+  {
+    category: '和菓子',
+    name: '力餅家',
+    time: '神社から徒歩すぐ',
+    description: '御祭神・鎌倉権五郎景政にちなむ「権五郎力餅」で知られる坂ノ下の老舗。面掛行列の面をかたどった福面まんじゅうも土地の物語を伝えます。',
+    recommendation: '参拝後の甘味・鎌倉土産に',
+  },
+  {
+    category: '古民家カフェ',
+    name: '手ぬぐいカフェ 一花屋',
+    time: '徒歩約2〜3分',
+    description: '手ぬぐいと古い家の風情に包まれた小さなカフェ。座敷で昼食や甘味をゆっくり味わいたい日に似合います。',
+    recommendation: '静かな昼食とひと休みに',
+  },
+  {
+    category: '海辺のランチ',
+    name: 'good mellows',
+    time: '徒歩約7〜9分',
+    description: '由比ヶ浜に近い坂ノ下のハンバーガー店。参拝から海辺の散歩へつなぐ、気軽なランチスポットです。',
+    recommendation: '海まで歩く日のランチに',
+  },
+];
+
+const nearby = [
+  {
+    name: '長谷寺',
+    reading: 'HASE-DERA',
+    walk: '徒歩約5分',
+    image: '/images/hasedera.webp',
+    fallback: '/images/hasedera.jpg',
+    description: '四季の花と、鎌倉の海を望む眺望で親しまれる寺。御霊神社と同じ長谷・坂ノ下散策に自然に組み込めます。',
+  },
+  {
+    name: '高徳院・鎌倉大仏',
+    reading: 'KAMAKURA DAIBUTSU',
+    walk: '徒歩約12〜15分',
+    image: '/images/daibutsu.webp',
+    fallback: '/images/daibutsu.jpg',
+    description: '鎌倉を象徴する阿弥陀如来の大仏。長谷寺から大仏通りを歩く王道の散策ルートです。',
+  },
+  {
+    name: '由比ヶ浜',
+    reading: 'YUIGAHAMA',
+    walk: '徒歩約8〜10分',
+    image: '/images/yuigahama.webp',
+    fallback: '/images/yuigahama.jpg',
+    description: '坂ノ下から海へ抜けると広がる砂浜。寺社の静けさから潮風へ、鎌倉の表情が切り替わります。',
+  },
+];
+
+const routeStops = [
+  { time: '10:00', title: '長谷駅', text: '駅を出て、坂ノ下の細い道へ。' },
+  { time: '10:10', title: '御霊神社', text: '撮影機器をしまい、静かに参拝。' },
+  { time: '10:40', title: '力餅家', text: '権五郎力餅で土地の物語を味わう。' },
+  { time: '11:05', title: '長谷寺', text: '花と伽藍、見晴台からの海景色へ。' },
+  { time: '12:20', title: '昼食', text: '坂ノ下の古民家か海辺の店を選ぶ。' },
+  { time: '13:40', title: '鎌倉大仏／由比ヶ浜', text: '歴史を深めるか、海へ歩くか。' },
+];
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': ['TouristAttraction', 'PlaceOfWorship'],
+  name: '御霊神社',
+  alternateName: ['権五郎神社', '御霊神社（坂ノ下）'],
+  description: '鎌倉市坂ノ下に鎮座し、鎌倉権五郎景政を祀る神社。鳥居前を江ノ電が走り、例年9月18日には面掛行列が行われる。',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: '坂ノ下4-9',
+    addressLocality: '鎌倉市',
+    addressRegion: '神奈川県',
+    postalCode: '248-0021',
+    addressCountry: 'JP',
+  },
+  geo: {
+    '@type': 'GeoCoordinates',
+    latitude: 35.311124,
+    longitude: 139.5327227,
+  },
+  isAccessibleForFree: true,
+  ...(publicSiteUrl ? { image: ogImageUrl } : {}),
+};
+---
+
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="theme-color" content="#26352e" />
+    <meta name="description" content="鎌倉・坂ノ下の御霊神社を訪ねるための案内。歴史、参拝の心得、長谷駅からの詳しい交通、周辺の食事と観光スポットを紹介します。" />
+    <meta name="generator" content={Astro.generator} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:title" content="御霊神社｜江ノ電の音と、鎌倉武士の記憶。" />
+    <meta property="og:description" content="坂ノ下の御霊神社へ。参拝案内、交通、周辺グルメと長谷散策を一ページに。" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+    {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>御霊神社｜鎌倉・坂ノ下 参拝と長谷散策案内</title>
+    <script type="application/ld+json" set:html={JSON.stringify(schema)}></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-HXM22WWPKP"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-HXM22WWPKP');
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">本文へ移動</a>
+
+    <header class="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-ink/80 text-white backdrop-blur-xl">
+      <div class="section-shell flex h-16 items-center justify-between gap-5">
+        <a href="#top" class="flex items-center gap-3" aria-label="ページの先頭へ">
+          <span class="grid size-8 place-items-center border border-white/35 text-[10px] tracking-[0.18em]">御霊</span>
+          <span class="jp-serif text-sm tracking-[0.18em] sm:text-base">坂ノ下 御霊神社</span>
+        </a>
+        <nav aria-label="ページ内ナビゲーション" class="hidden items-center gap-7 text-xs tracking-[0.16em] lg:flex">
+          <a class="transition hover:text-gold" href="#story">由緒</a>
+          <a class="transition hover:text-gold" href="#manners">参拝の心得</a>
+          <a class="transition hover:text-gold" href="#access">交通</a>
+          <a class="transition hover:text-gold" href="#food">周辺グルメ</a>
+          <a class="transition hover:text-gold" href="#nearby">周辺散策</a>
+        </nav>
+        <a href={mapUrl} target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 border border-white/35 px-3 py-2 text-[10px] tracking-[0.13em] transition hover:bg-white hover:text-ink sm:px-4 sm:text-xs">
+          地図を開く
+          <svg aria-hidden="true" class="size-3" viewBox="0 0 16 16" fill="none"><path d="M6 3h7v7M13 3 5 11" stroke="currentColor" stroke-width="1.5"/><path d="M11 9v4H3V5h4" stroke="currentColor" stroke-width="1.5"/></svg>
+        </a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="top" class="relative min-h-[760px] overflow-hidden bg-ink text-white md:min-h-screen">
+        <picture>
+          <source srcset="/images/goryo-enoden.webp" type="image/webp" />
+          <img src="/images/goryo-enoden.jpg" alt="御霊神社の鳥居前を通過する江ノ電" width="1280" height="853" fetchpriority="high" class="absolute inset-0 size-full object-cover object-[42%_center]" />
+        </picture>
+        <div class="absolute inset-0 bg-[linear-gradient(90deg,rgba(12,20,16,.88)_0%,rgba(12,20,16,.54)_43%,rgba(12,20,16,.18)_72%,rgba(12,20,16,.38)_100%)]"></div>
+        <div class="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-ink to-transparent"></div>
+
+        <div class="section-shell relative flex min-h-[760px] items-end pb-16 pt-32 md:min-h-screen md:items-center md:pb-24">
+          <div class="max-w-3xl">
+            <p class="mb-6 flex items-center gap-4 text-xs font-semibold tracking-[0.32em] text-white/75">
+              <span class="h-px w-12 bg-white/55"></span>
+              KAMAKURA · SAKANOSHITA
+            </p>
+            <h1 class="jp-serif text-[clamp(3.5rem,12vw,8.7rem)] leading-[0.98] tracking-[0.08em] [text-shadow:0_4px_28px_rgba(0,0,0,.35)]">
+              御霊神社
+            </h1>
+            <p class="jp-serif mt-6 text-[clamp(1.25rem,3vw,2.1rem)] leading-relaxed tracking-[0.12em] text-white/92">
+              江ノ電の音と、<br class="sm:hidden" />鎌倉武士の記憶。
+            </p>
+            <p class="mt-7 max-w-xl text-sm leading-8 tracking-[0.07em] text-white/72 sm:text-base">
+              鎌倉権五郎景政を祀る、坂ノ下の小さな鎮守。<br class="hidden sm:block" />踏切を渡り、日常のすぐ奥にある静けさへ。
+            </p>
+            <div class="mt-9 flex flex-wrap gap-3">
+              <a href="#manners" class="inline-flex items-center gap-3 bg-paper px-6 py-3.5 text-xs font-bold tracking-[0.18em] text-ink transition hover:bg-white">
+                参拝前に読む
+                <span aria-hidden="true">↓</span>
+              </a>
+              <a href="#access" class="inline-flex items-center gap-3 border border-white/45 px-6 py-3.5 text-xs font-bold tracking-[0.18em] transition hover:bg-white/10">
+                長谷駅からの道
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="absolute bottom-8 right-6 hidden items-center gap-3 text-[10px] tracking-[0.2em] text-white/55 md:flex">
+          <span class="h-px w-16 bg-white/35"></span>
+          SCROLL TO DISCOVER
+        </div>
+      </section>
+
+      <section class="border-b hairline bg-ink py-7 text-white">
+        <div class="section-shell grid gap-5 text-xs tracking-[0.08em] sm:grid-cols-2 lg:grid-cols-4">
+          <div><span class="block text-white/45">所在地</span><strong class="mt-2 block font-medium">神奈川県鎌倉市坂ノ下4-9</strong></div>
+          <div><span class="block text-white/45">最寄り</span><strong class="mt-2 block font-medium">江ノ電 長谷駅 徒歩約7分</strong></div>
+          <div><span class="block text-white/45">境内</span><strong class="mt-2 block font-medium">参拝自由・撮影禁止</strong></div>
+          <div><span class="block text-white/45">収蔵庫</span><strong class="mt-2 block font-medium">9:00–17:00（有料）</strong></div>
+        </div>
+      </section>
+
+      <section id="story" class="py-24 md:py-36">
+        <div class="section-shell">
+          <div class="grid items-start gap-14 lg:grid-cols-[.9fr_1.1fr] lg:gap-24">
+            <div class="reveal lg:sticky lg:top-28">
+              <p class="section-kicker">Story</p>
+              <h2 class="section-title">権五郎さまの社</h2>
+              <p class="body-copy mt-8 max-w-xl">
+                御霊神社は、平安時代の武将・鎌倉権五郎景政を御祭神とする神社です。景政は後三年の役で勇名をはせた鎌倉武士の祖の一人。地元では親しみを込めて「権五郎さま」と呼ばれています。
+              </p>
+              <p class="body-copy mt-5 max-w-xl">
+                創建の年代は定かではありませんが、源頼朝が鎌倉へ入る以前から鎮座していたと伝わります。大きな観光寺院とは異なる、地域の暮らしに根差した鎮守の空気が、この社の魅力です。
+              </p>
+            </div>
+
+            <div class="reveal">
+              <picture>
+                <source srcset="/images/goryo-crossing.webp" type="image/webp" />
+                <img src="/images/goryo-crossing.jpg" alt="御霊神社の鳥居越しに見える江ノ電" width="1280" height="853" loading="lazy" class="aspect-[4/3] w-full object-cover" />
+              </picture>
+              <p class="mt-3 text-right text-[10px] tracking-[0.12em] text-ink/45">鳥居の前を横切る江ノ電</p>
+            </div>
+          </div>
+
+          <div class="mt-20 grid border-y hairline md:grid-cols-3 md:divide-x md:divide-ink/15 lg:mt-28">
+            {highlights.map((item) => (
+              <article class="reveal border-b hairline px-1 py-9 last:border-b-0 md:border-b-0 md:px-8 md:py-12 md:first:pl-0 md:last:pr-0">
+                <p class="jp-serif text-4xl text-vermilion/35">{item.number}</p>
+                <h3 class="jp-serif mt-6 text-xl tracking-[0.08em]">{item.title}</h3>
+                <p class="mt-4 text-sm leading-7 tracking-[0.035em] text-ink/65">{item.text}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section class="overflow-hidden bg-moss py-24 text-white md:py-32">
+        <div class="section-shell">
+          <div class="grid items-center gap-12 lg:grid-cols-[1.05fr_.95fr] lg:gap-24">
+            <div class="reveal order-2 lg:order-1">
+              <picture>
+                <source srcset="/images/goryo-approach.webp" type="image/webp" />
+                <img src="/images/goryo-approach.jpg" alt="坂ノ下の路地から見た御霊神社の参道と踏切" width="960" height="1440" loading="lazy" class="mx-auto aspect-[2/3] max-h-[760px] w-full object-cover object-center lg:mx-0" />
+              </picture>
+            </div>
+            <div class="reveal order-1 lg:order-2">
+              <p class="section-kicker !text-gold">Landscape</p>
+              <h2 class="jp-serif text-[clamp(2.4rem,6vw,5.2rem)] leading-[1.25] tracking-[0.08em]">踏切の先に、<br />社があります。</h2>
+              <p class="mt-8 max-w-lg text-sm leading-8 tracking-[0.055em] text-white/72 sm:text-base">
+                参道の入口を江ノ電が横切る風景は、特別な演出ではありません。電車も、路地も、参拝も、坂ノ下の日常の一部です。警報が鳴ったら立ち止まり、通過を待ってから鳥居へ進みます。
+              </p>
+              <dl class="mt-10 grid grid-cols-2 gap-x-6 gap-y-7 border-t border-white/20 pt-8">
+                <div><dt class="text-[10px] tracking-[0.2em] text-white/45">御祭神</dt><dd class="jp-serif mt-2 text-lg">鎌倉権五郎景政</dd></div>
+                <div><dt class="text-[10px] tracking-[0.2em] text-white/45">親称</dt><dd class="jp-serif mt-2 text-lg">権五郎さま</dd></div>
+                <div><dt class="text-[10px] tracking-[0.2em] text-white/45">例祭</dt><dd class="jp-serif mt-2 text-lg">九月十八日</dd></div>
+                <div><dt class="text-[10px] tracking-[0.2em] text-white/45">見どころ</dt><dd class="jp-serif mt-2 text-lg">面掛行列</dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-24 md:py-32">
+        <div class="section-shell">
+          <div class="reveal max-w-3xl">
+            <p class="section-kicker">Seasons & Festival</p>
+            <h2 class="section-title">季節と祭礼</h2>
+            <p class="body-copy mt-6">花を追うだけではなく、地域に積み重なった時間に出会う場所。季節ごとに、社の印象は静かに変わります。</p>
+          </div>
+          <div class="mt-14 grid gap-4 lg:grid-cols-3">
+            {seasons.map((item, index) => (
+              <article class="reveal group relative min-h-80 overflow-hidden border hairline p-7 md:p-9">
+                <div class="absolute -right-2 -top-8 jp-serif text-[9rem] leading-none text-ink/[.035] transition group-hover:text-vermilion/[.06]">{index + 1}</div>
+                <p class="text-xs font-bold tracking-[0.22em] text-vermilion">{item.season}</p>
+                <h3 class="jp-serif mt-10 text-4xl tracking-[0.12em]">{item.label}</h3>
+                <div class="mt-8 h-px w-14 bg-gold"></div>
+                <p class="mt-6 text-sm leading-8 tracking-[0.04em] text-ink/68">{item.text}</p>
+              </article>
+            ))}
+          </div>
+          <aside class="reveal mt-8 border-l-2 border-vermilion bg-white/45 px-6 py-5 text-sm leading-7 tracking-[0.03em] text-ink/70">
+            祭礼の実施内容や時間は年によって変わる場合があります。訪問前に鎌倉市観光協会などの最新案内をご確認ください。
+          </aside>
+        </div>
+      </section>
+
+      <section id="manners" class="bg-paper-deep py-24 md:py-32">
+        <div class="section-shell">
+          <div class="grid gap-12 lg:grid-cols-[.7fr_1.3fr] lg:gap-20">
+            <div class="reveal">
+              <p class="section-kicker">Before You Visit</p>
+              <h2 class="section-title">参拝の心得</h2>
+              <p class="body-copy mt-7">ここは写真を撮るための舞台ではなく、祈りと生活の場所です。三つの約束を守って、心地よい参拝を。</p>
+            </div>
+            <div class="space-y-3">
+              {etiquette.map((item, index) => (
+                <article class="reveal grid gap-5 border border-ink/12 bg-paper/65 p-6 sm:grid-cols-[64px_1fr] sm:p-8">
+                  <div class="grid size-14 place-items-center border border-ink/20 text-vermilion">
+                    {item.icon === 'camera' && <svg aria-hidden="true" viewBox="0 0 32 32" class="size-7" fill="none"><path d="M5 10h5l2-3h8l2 3h5v15H5V10Z" stroke="currentColor" stroke-width="1.6"/><circle cx="16" cy="17" r="5" stroke="currentColor" stroke-width="1.6"/><path d="m6 5 20 22" stroke="currentColor" stroke-width="1.8"/></svg>}
+                    {item.icon === 'train' && <svg aria-hidden="true" viewBox="0 0 32 32" class="size-7" fill="none"><rect x="7" y="4" width="18" height="21" rx="4" stroke="currentColor" stroke-width="1.6"/><path d="M10 8h12v8H10zM11 28l3-3m7 3-3-3M11 20h.1M21 20h.1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>}
+                    {item.icon === 'home' && <svg aria-hidden="true" viewBox="0 0 32 32" class="size-7" fill="none"><path d="m4 15 12-10 12 10M8 13v14h16V13M13 27v-8h6v8" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>}
+                  </div>
+                  <div>
+                    <div class="flex items-center gap-3"><span class="text-[10px] tracking-[0.2em] text-ink/35">0{index + 1}</span><h3 class="jp-serif text-xl tracking-[0.08em]">{item.title}</h3></div>
+                    <p class="mt-3 text-sm leading-7 tracking-[0.035em] text-ink/65">{item.text}</p>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="access" class="py-24 md:py-36">
+        <div class="section-shell">
+          <div class="reveal text-center">
+            <p class="section-kicker justify-center before:hidden">Access</p>
+            <h2 class="section-title">御霊神社への詳しい交通</h2>
+            <p class="body-copy mx-auto mt-6 max-w-2xl">最寄りは江ノ電「長谷駅」。駅から観光通りを離れ、坂ノ下の住宅地を歩いて約7分です。</p>
+          </div>
+
+          <div class="mt-16 grid gap-12 lg:grid-cols-[1fr_1fr] lg:gap-20">
+            <div class="reveal border border-ink/15 bg-white/35 p-6 sm:p-9">
+              <h3 class="jp-serif text-2xl tracking-[0.1em]">長谷駅からの歩き方</h3>
+              <ol class="mt-8 space-y-6">
+                <li class="grid grid-cols-[38px_1fr] gap-4"><span class="jp-serif text-2xl text-vermilion">一</span><div><strong class="block text-sm tracking-[0.08em]">改札を出て坂ノ下方面へ</strong><p class="mt-2 text-sm leading-7 text-ink/62">駅前から坂ノ下方面へ進み、住宅地の細い道を神社へ向かいます。</p></div></li>
+                <li class="grid grid-cols-[38px_1fr] gap-4"><span class="jp-serif text-2xl text-vermilion">二</span><div><strong class="block text-sm tracking-[0.08em]">住宅地の細い道へ</strong><p class="mt-2 text-sm leading-7 text-ink/62">力餅家のある一角を目印に、道をふさがないよう静かに進みます。</p></div></li>
+                <li class="grid grid-cols-[38px_1fr] gap-4"><span class="jp-serif text-2xl text-vermilion">三</span><div><strong class="block text-sm tracking-[0.08em]">踏切を渡る</strong><p class="mt-2 text-sm leading-7 text-ink/62">鳥居前の踏切が入口です。警報と遮断機に従い、線路を渡ります。</p></div></li>
+              </ol>
+              <a href={mapUrl} target="_blank" rel="noopener noreferrer" class="mt-9 inline-flex w-full items-center justify-center gap-3 bg-ink px-5 py-4 text-xs font-bold tracking-[0.18em] text-white transition hover:bg-moss">
+                現在地から経路を確認
+                <svg aria-hidden="true" class="size-4" viewBox="0 0 20 20" fill="none"><path d="M10 18s6-5.2 6-10A6 6 0 1 0 4 8c0 4.8 6 10 6 10Z" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="8" r="2" stroke="currentColor" stroke-width="1.5"/></svg>
+              </a>
+            </div>
+
+            <div class="reveal relative overflow-hidden bg-moss p-6 text-white sm:p-9">
+              <div class="absolute -right-16 -top-16 size-52 rounded-full border border-white/10"></div>
+              <div class="absolute -right-5 -top-5 size-28 rounded-full border border-white/10"></div>
+              <h3 class="jp-serif text-2xl tracking-[0.1em]">歩行ルートの目印</h3>
+              <div class="relative mt-10 min-h-[380px]">
+                <svg viewBox="0 0 460 360" role="img" aria-label="長谷駅から御霊神社までの概略図" class="h-auto w-full">
+                  <path d="M46 300C110 270 112 220 176 213S262 203 276 146 354 104 415 68" fill="none" stroke="rgba(255,255,255,.28)" stroke-width="20" stroke-linecap="round"/>
+                  <path d="M46 300C110 270 112 220 176 213S262 203 276 146 354 104 415 68" fill="none" stroke="#d9c79d" stroke-width="2.5" stroke-dasharray="7 8" stroke-linecap="round"/>
+                  <path d="M24 254 438 34" stroke="rgba(255,255,255,.55)" stroke-width="3"/>
+                  <path d="M23 272 437 52" stroke="rgba(255,255,255,.55)" stroke-width="3"/>
+                  <g transform="translate(42 286)"><circle r="14" fill="#f4f0e7"/><circle r="5" fill="#9b3a31"/><text x="25" y="5" fill="white" font-size="14">長谷駅</text></g>
+                  <g transform="translate(180 207)"><circle r="9" fill="#b19764"/><text x="18" y="5" fill="white" font-size="13">力餅家</text></g>
+                  <g transform="translate(282 139)"><circle r="9" fill="#b19764"/><text x="18" y="5" fill="white" font-size="13">踏切</text></g>
+                  <g transform="translate(414 67)"><circle r="17" fill="#f4f0e7"/><path d="M-9 0H9M-6 0v11M6 0v11M-11-5h22" stroke="#9b3a31" stroke-width="2"/><text x="-99" y="-26" fill="white" font-size="15">御霊神社</text></g>
+                  <text x="260" y="300" fill="rgba(255,255,255,.42)" font-size="12" letter-spacing="3">ENODEN LINE</text>
+                </svg>
+              </div>
+              <p class="text-xs leading-6 tracking-[0.04em] text-white/55">※概略図です。実際の分岐は地図と現地案内をご確認ください。</p>
+            </div>
+          </div>
+
+          <div class="mt-6 grid gap-3 lg:grid-cols-3">
+            {accessRoutes.map((route) => (
+              <article class="reveal border border-ink/12 p-6 sm:p-7">
+                <h3 class="jp-serif text-lg tracking-[0.08em]">{route.from}</h3>
+                <ol class="mt-6 space-y-3">
+                  {route.steps.map((step, index) => <li class="flex gap-3 text-sm leading-6 text-ink/70"><span class="grid size-5 shrink-0 place-items-center rounded-full bg-moss text-[9px] text-white">{index + 1}</span>{step}</li>)}
+                </ol>
+                <p class="mt-6 border-t hairline pt-4 text-xs leading-6 text-ink/48">{route.note}</p>
+              </article>
+            ))}
+          </div>
+
+          <div class="reveal mt-8 grid gap-4 bg-paper-deep p-6 sm:grid-cols-3 sm:p-8">
+            <div><p class="text-[10px] font-bold tracking-[0.2em] text-vermilion">混雑を避ける</p><p class="mt-3 text-sm leading-7 text-ink/65">朝の早い時間は、坂ノ下の静けさを感じやすい傾向があります。</p></div>
+            <div><p class="text-[10px] font-bold tracking-[0.2em] text-vermilion">車での訪問</p><p class="mt-3 text-sm leading-7 text-ink/65">周辺道路は非常に細いため、公共交通の利用がおすすめです。</p></div>
+            <div><p class="text-[10px] font-bold tracking-[0.2em] text-vermilion">足元について</p><p class="mt-3 text-sm leading-7 text-ink/65">踏切、石段、砂利があります。歩きやすい靴でお越しください。</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="food" class="bg-ink py-24 text-white md:py-32">
+        <div class="section-shell">
+          <div class="grid gap-12 lg:grid-cols-[.75fr_1.25fr] lg:gap-24">
+            <div class="reveal">
+              <p class="section-kicker !text-gold">Local Food</p>
+              <h2 class="jp-serif text-[clamp(2.5rem,6vw,5rem)] leading-tight tracking-[0.08em]">参拝のあとに、<br />坂ノ下の味。</h2>
+              <p class="mt-7 max-w-md text-sm leading-8 tracking-[0.05em] text-white/65">御祭神の名を受け継ぐ和菓子、古民家の昼ごはん、海辺のバーガー。小さな地区の中で、鎌倉の異なる表情を味わえます。</p>
+              <p class="mt-6 text-xs leading-6 text-white/40">営業時間・定休日・売り切れ状況は変わるため、当日の店舗案内をご確認ください。</p>
+            </div>
+
+            <div class="divide-y divide-white/15 border-y border-white/15">
+              {foods.map((food, index) => (
+                <article class="reveal group grid gap-6 py-8 sm:grid-cols-[56px_1fr_auto] sm:items-start sm:py-10">
+                  <span class="jp-serif text-4xl text-white/18 transition group-hover:text-gold/70">0{index + 1}</span>
+                  <div>
+                    <div class="flex flex-wrap items-center gap-3"><span class="text-[9px] font-bold tracking-[0.2em] text-gold">{food.category}</span><span class="text-[10px] text-white/35">{food.time}</span></div>
+                    <h3 class="jp-serif mt-3 text-2xl tracking-[0.1em]">{food.name}</h3>
+                    <p class="mt-4 max-w-xl text-sm leading-7 tracking-[0.035em] text-white/62">{food.description}</p>
+                  </div>
+                  <p class="self-end whitespace-nowrap text-[10px] tracking-[0.12em] text-white/38 sm:[writing-mode:vertical-rl]">{food.recommendation}</p>
+                </article>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="nearby" class="py-24 md:py-36">
+        <div class="section-shell">
+          <div class="reveal flex flex-col justify-between gap-8 md:flex-row md:items-end">
+            <div>
+              <p class="section-kicker">Nearby</p>
+              <h2 class="section-title">周辺の見どころ・長谷散策</h2>
+            </div>
+            <p class="body-copy max-w-md">御霊神社を起点に、寺、海、大仏へ。徒歩でつながる距離だからこそ、一日の速度を落として歩けます。</p>
+          </div>
+
+          <div class="mt-14 grid gap-6 lg:grid-cols-3">
+            {nearby.map((spot) => (
+              <article class="reveal group overflow-hidden border hairline bg-white/30">
+                <div class="overflow-hidden">
+                  <picture>
+                    <source srcset={spot.image} type="image/webp" />
+                    <img src={spot.fallback} alt={spot.name} width="1280" height="853" loading="lazy" class="aspect-[4/3] w-full object-cover transition duration-700 group-hover:scale-[1.035]" />
+                  </picture>
+                </div>
+                <div class="p-6 sm:p-7">
+                  <div class="flex items-start justify-between gap-4"><div><p class="text-[9px] tracking-[0.2em] text-vermilion">{spot.reading}</p><h3 class="jp-serif mt-2 text-2xl tracking-[0.08em]">{spot.name}</h3></div><span class="border border-ink/15 px-2.5 py-1.5 text-[9px] tracking-[0.1em] text-ink/55">{spot.walk}</span></div>
+                  <p class="mt-5 text-sm leading-7 tracking-[0.035em] text-ink/62">{spot.description}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-vermilion py-24 text-white md:py-32">
+        <div class="section-shell">
+          <div class="reveal max-w-3xl">
+            <p class="section-kicker !text-white/60">Half-day Walk</p>
+            <h2 class="jp-serif text-[clamp(2.5rem,7vw,5.5rem)] leading-tight tracking-[0.08em]">坂ノ下を歩く、<br />半日の余白。</h2>
+          </div>
+          <ol class="mt-14 grid gap-px overflow-hidden bg-white/25 sm:grid-cols-2 lg:grid-cols-3">
+            {routeStops.map((stop, index) => (
+              <li class="reveal min-h-56 bg-vermilion p-6 sm:p-8">
+                <div class="flex items-center justify-between"><span class="font-mono text-sm tracking-[0.12em] text-white/55">{stop.time}</span><span class="jp-serif text-3xl text-white/18">0{index + 1}</span></div>
+                <h3 class="jp-serif mt-10 text-2xl tracking-[0.1em]">{stop.title}</h3>
+                <p class="mt-4 text-sm leading-7 tracking-[0.04em] text-white/68">{stop.text}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      <section class="py-24 md:py-32">
+        <div class="section-shell">
+          <div class="grid gap-12 lg:grid-cols-[.7fr_1.3fr] lg:gap-24">
+            <div class="reveal">
+              <p class="section-kicker">Information</p>
+              <h2 class="section-title">参拝情報</h2>
+            </div>
+            <div class="reveal divide-y divide-ink/15 border-y hairline">
+              <dl class="grid gap-3 py-5 sm:grid-cols-[10rem_1fr]"><dt class="text-xs font-bold tracking-[0.15em] text-ink/42">名称</dt><dd class="jp-serif text-lg tracking-[0.06em]">御霊神社（権五郎神社）</dd></dl>
+              <dl class="grid gap-3 py-5 sm:grid-cols-[10rem_1fr]"><dt class="text-xs font-bold tracking-[0.15em] text-ink/42">住所</dt><dd class="text-sm leading-7">〒248-0021 神奈川県鎌倉市坂ノ下4-9</dd></dl>
+              <dl class="grid gap-3 py-5 sm:grid-cols-[10rem_1fr]"><dt class="text-xs font-bold tracking-[0.15em] text-ink/42">電話</dt><dd class="text-sm leading-7">0467-22-3251</dd></dl>
+              <dl class="grid gap-3 py-5 sm:grid-cols-[10rem_1fr]"><dt class="text-xs font-bold tracking-[0.15em] text-ink/42">参拝</dt><dd class="text-sm leading-7">境内参拝自由。神社境内は撮影禁止です。</dd></dl>
+              <dl class="grid gap-3 py-5 sm:grid-cols-[10rem_1fr]"><dt class="text-xs font-bold tracking-[0.15em] text-ink/42">収蔵庫</dt><dd class="text-sm leading-7">9:00–17:00／大人100円・小中高生50円</dd></dl>
+              <dl class="grid gap-3 py-5 sm:grid-cols-[10rem_1fr]"><dt class="text-xs font-bold tracking-[0.15em] text-ink/42">交通</dt><dd class="text-sm leading-7">江ノ島電鉄「長谷駅」から徒歩約7分</dd></dl>
+              <dl class="grid gap-3 py-5 sm:grid-cols-[10rem_1fr]"><dt class="text-xs font-bold tracking-[0.15em] text-ink/42">備考</dt><dd class="text-sm leading-7">祭礼、拝観、収蔵庫の情報は予告なく変更される場合があります。</dd></dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="relative overflow-hidden bg-moss py-24 text-white md:py-28">
+        <div class="absolute inset-0 opacity-20"><picture><source srcset="/images/goryo-crossing.webp" type="image/webp" /><img src="/images/goryo-crossing.jpg" alt="" loading="lazy" class="size-full object-cover" /></picture></div>
+        <div class="absolute inset-0 bg-moss/85"></div>
+        <div class="section-shell relative text-center">
+          <p class="jp-serif text-2xl tracking-[0.15em] text-white/75 sm:text-3xl">踏切の音が止んだら、鳥居へ。</p>
+          <h2 class="jp-serif mt-5 text-[clamp(3rem,9vw,7rem)] tracking-[0.1em]">坂ノ下 御霊神社</h2>
+          <div class="mt-9 flex flex-wrap justify-center gap-3">
+            <a href={mapUrl} target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 bg-paper px-6 py-4 text-xs font-bold tracking-[0.18em] text-ink transition hover:bg-white">Google マップで開く</a>
+            <a href="#top" class="inline-flex items-center gap-3 border border-white/35 px-6 py-4 text-xs font-bold tracking-[0.18em] transition hover:bg-white/10">ページの先頭へ ↑</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-ink px-4 py-10 text-white">
+      <div class="section-shell flex flex-col gap-7 text-xs leading-6 text-white/45 md:flex-row md:items-end md:justify-between">
+        <div>
+          <p class="jp-serif text-base tracking-[0.16em] text-white/80">御霊神社｜坂ノ下参拝案内</p>
+          <p class="mt-2">写真素材はWikimedia CommonsのPublic Domain／CC0作品をローカル収録しています。</p>
+        </div>
+        <div class="max-w-xl md:text-right">
+          <p>本サイトは御霊神社および関係団体の公式サイトではありません。掲載情報は変更される場合があります。</p>
+          <p class="mt-2">© {new Date().getFullYear()} Goryo Shrine Visitor Guide</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const revealItems = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+        revealItems.forEach((item) => observer.observe(item));
+      } else {
+        revealItems.forEach((item) => item.classList.add('is-visible'));
+      }
+    </script>
+  </body>
+</html>
