@@ -1,0 +1,610 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const publicSiteUrl = (import.meta.env.PUBLIC_SITE_URL ?? 'https://goryoshrine.com').replace(/\/$/, '');
+const canonicalUrl = publicSiteUrl ? `${publicSiteUrl}/` : undefined;
+const ogImageUrl = publicSiteUrl ? `${publicSiteUrl}/images/og-goryo.jpg` : '/images/og-goryo.jpg';
+const mapUrl = 'https://www.google.com/maps/place/%E5%BE%A1%E7%81%B5%E7%A5%9E%E7%A4%BE/data=!4m7!3m6!1s0x601845f6b166eeeb:0x73896120254d7e85!8m2!3d35.311124!4d139.5327227!16s%2Fg%2F122jxd3r';
+
+const highlights = [
+  {
+    number: '01',
+    title: 'The Legacy of Gonborō-sama',
+    text: 'A guardian shrine of Sakanoshita enshrining Kamakura no Gonborō Kagemasa, a Heian-era warrior. It is said to have stood here since long before Minamoto no Yoritomo entered Kamakura.',
+  },
+  {
+    number: '02',
+    title: 'The Enoden Before the Torii',
+    text: 'The approach and the railway cross, and the Enoden passes right in front of the torii gate. The clang of the crossing and the stillness of the shrine grove together form a quintessential Kamakura scene.',
+  },
+  {
+    number: '03',
+    title: 'Masked Procession & Kamakura Kagura',
+    text: 'At the annual festival on September 18, a masked procession (Men-kakari Gyōretsu) and Kamakura kagura are dedicated. A cherished local rite, protected by the community for generations.',
+  },
+];
+
+const seasons = [
+  { season: 'Early summer', label: 'Hydrangea', text: 'When white and blue blossoms layer over the green of the grounds. A time for worship to keep in memory, rather than for photography.' },
+  { season: 'Autumn', label: 'Giant Ginkgo', text: 'The ginkgo watching over the hall turns gold, and soft autumn light falls on the lanes of Sakanoshita.' },
+  { season: 'September', label: 'Festival', text: 'Around September 18, the masked procession and Kamakura kagura carry tradition into the present.' },
+];
+
+const etiquette = [
+  {
+    title: 'Photography Is Prohibited on the Grounds',
+    text: 'Photography and video are prohibited on the shrine grounds. Please put away your phone and camera, and pray quietly.',
+    icon: 'camera',
+  },
+  {
+    title: 'Do Not Enter the Tracks',
+    text: 'The area before the torii is an active railway crossing. Follow the gates and alarms; never stop on or photograph from the tracks.',
+    icon: 'train',
+  },
+  {
+    title: 'Keep the Residential Streets Quiet',
+    text: 'The surroundings are narrow residential lanes. Do not block the paths, and avoid loud voices or lingering.',
+    icon: 'home',
+  },
+];
+
+const accessRoutes = [
+  {
+    from: 'From Tokyo / Shinagawa',
+    steps: ['Take the JR Yokosuka Line to Kamakura Station', 'Transfer to the Enoden at Kamakura Station', 'Get off at Hase Station, then about 7 minutes on foot'],
+    note: 'From Tokyo Station to Kamakura Station, direct trains take roughly one hour.',
+  },
+  {
+    from: 'From Shinjuku / Shibuya',
+    steps: ['Take the JR Shonan-Shinjuku Line to Kamakura Station', 'Board the Enoden toward Fujisawa', 'Get off at Hase Station, about 7 minutes on foot'],
+    note: 'Depending on the train, a transfer may be required. Check the latest route before departure.',
+  },
+  {
+    from: 'From Enoshima / Fujisawa',
+    steps: ['Take the Enoden toward Kamakura', 'Get off at Hase or Gokurakuji Station', 'About 7 min from Hase / about 10 min from Gokurakuji'],
+    note: 'The Enoden ride along the coast and through town is part of the journey’s pleasure.',
+  },
+];
+
+const foods = [
+  {
+    category: 'Japanese Sweets',
+    name: 'Chikaramochiya',
+    time: 'A short walk from the shrine',
+    description: 'Known for the "Gongorō chikaramochi" named after the enshrined deity, Kamakura no Gonborō Kagemasa — an old Sakanoshita shop. The "fukumen manjū", shaped like the masks of the procession, also tells the local story.',
+    recommendation: 'A sweet treat and Kamakura souvenir after worship',
+  },
+  {
+    category: 'Kominka Café',
+    name: 'Tenugui Café Ichiyakuya',
+    time: 'About 2–3 min on foot',
+    description: 'A small café wrapped in the charm of tenugui and an old house. Suited to a quiet lunch or sweet break on the tatami.',
+    recommendation: 'For a calm lunch and a rest',
+  },
+  {
+    category: 'Seaside Lunch',
+    name: 'good mellows',
+    time: 'About 7–9 min on foot',
+    description: 'A burger shop in Sakanoshita near Yuigahama. An easy lunch spot linking a visit to the shrine with a walk to the shore.',
+    recommendation: 'For a day you walk down to the sea',
+  },
+];
+
+const nearby = [
+  {
+    name: 'Hase-dera',
+    reading: 'HASE-DERA',
+    walk: 'About 5 min on foot',
+    image: '/images/hasedera.webp',
+    fallback: '/images/hasedera.jpg',
+    description: 'A temple loved for its seasonal flowers and views of the Kamakura coast. Naturally combined with Goryo Shrine on a Sakanoshita–Hase stroll.',
+  },
+  {
+    name: 'Kōtoku-in / Great Buddha',
+    reading: 'KAMAKURA DAIBUTSU',
+    walk: 'About 12–15 min on foot',
+    image: '/images/daibutsu.webp',
+    fallback: '/images/daibutsu.jpg',
+    description: 'The iconic Amida Buddha that symbolizes Kamakura. A classic route: walk from Hase-dera along Daibutsu-dōri.',
+  },
+  {
+    name: 'Yuigahama',
+    reading: 'YUIGAHAMA',
+    walk: 'About 8–10 min on foot',
+    image: '/images/yuigahama.webp',
+    fallback: '/images/yuigahama.jpg',
+    description: 'A beach opening up as you step from Sakanoshita to the shore. The mood shifts from temple stillness to sea breeze.',
+  },
+];
+
+const routeStops = [
+  { time: '10:00', title: 'Hase Station', text: 'Leave the station and head into the narrow lanes of Sakanoshita.' },
+  { time: '10:10', title: 'Goryo Shrine', text: 'Put away your camera, and worship quietly.' },
+  { time: '10:40', title: 'Chikaramochiya', text: 'Taste the local story with the Gongorō chikaramochi.' },
+  { time: '11:05', title: 'Hase-dera', text: 'To the flowers, the temple halls, and the sea view from the lookout.' },
+  { time: '12:20', title: 'Lunch', text: 'Choose an old house in Sakanoshita or a shop by the sea.' },
+  { time: '13:40', title: 'Great Buddha / Yuigahama', text: 'Deepen the history, or walk to the shore.' },
+];
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': ['TouristAttraction', 'PlaceOfWorship'],
+  name: '御霊神社',
+  alternateName: ['権五郎神社', '御靈神社', 'Goryo Shrine', 'Goryo Jinja', '鎌倉御靈神社'],
+  description: 'A shrine in Sakanoshita, Kamakura, enshrining Kamakura no Gonborō Kagemasa. The Enoden runs before the torii, and the masked procession is held each year on September 18.',
+  url: canonicalUrl,
+  telephone: '+81-467-22-3251',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: '4-9 Sakanoshita',
+    addressLocality: 'Kamakura',
+    addressRegion: 'Kanagawa',
+    postalCode: '248-0021',
+    addressCountry: 'JP',
+  },
+  geo: {
+    '@type': 'GeoCoordinates',
+    latitude: 35.311124,
+    longitude: 139.5327227,
+  },
+  hasMap: mapUrl,
+  isAccessibleForFree: true,
+  publicAccess: true,
+  openingHoursSpecification: [
+    {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+      opens: '00:00',
+      closes: '23:59',
+    },
+  ],
+  ...(publicSiteUrl ? { image: ogImageUrl } : {}),
+};
+
+const faqs = [
+  {
+    q: 'When can I receive the goshuin (red seal) of Goryo Shrine?',
+    a: 'The goshuin is offered at the shrine office (the treasure house is open 9:00–17:00, paid). Hours and limited editions change, so please check the latest notice from the Kamakura City Tourist Association before your visit.',
+  },
+  {
+    q: 'What is the nearest station and how do I get there?',
+    a: 'The nearest station is the Enoshima Electric Railway "Hase Station", about 7 minutes on foot. Take the JR Yokosuka Line or Shonan-Shinjuku Line to Kamakura Station, transfer to the Enoden, and get off at Hase Station.',
+  },
+  {
+    q: 'Can I take photos or videos on the grounds?',
+    a: 'Photography and video are prohibited on the shrine grounds. The Enoden passing before the torii may be photographed from the crossing or the street. Never step onto the tracks.',
+  },
+  {
+    q: 'Is there a parking lot?',
+    a: 'The shrine has no dedicated parking. The surrounding streets are very narrow, so we recommend using public transit such as the Enoden.',
+  },
+  {
+    q: 'When is the annual festival (masked procession)?',
+    a: 'The festival is held around September 18 each year, with the masked procession (Men-kakari Gyōretsu) and Kamakura kagura dedicated. The program may vary by year.',
+  },
+  {
+    q: 'What are "Gongorō Shrine" and "Goryo Shrine"?',
+    a: 'Goryo Shrine is affectionately called "Gonborō-sama" after Kamakura no Gonborō Kagemasa, and is also known as Gongorō Shrine. "Goryo Shrine" (御靈神社) is a variant spelling of the same shrine.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((item) => ({
+    '@type': 'Question',
+    name: item.q,
+    acceptedAnswer: { '@type': 'Answer', text: item.a },
+  })),
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Goryo Shrine', item: canonicalUrl },
+  ],
+};
+---
+
+<BaseLayout
+  lang="en"
+  title="Goryo Shrine (Gongorō Shrine) | Kamakura Sakanoshita — Visit Guide, Enoden, Goshuin & Access"
+  description="A visitor guide to Goryo Shrine (also called Gongorō Shrine) in Sakanoshita, Kamakura. The Enoden runs before the torii, hydrangeas in early summer, the masked procession on September 18, goshuin, access from Hase Station, and a Hase stroll."
+  ogLocale="en_US"
+  canonicalPath="/en/"
+  schema={schema}
+  faqSchema={faqSchema}
+  breadcrumbSchema={breadcrumbSchema}
+>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-ink/80 text-white backdrop-blur-xl">
+    <div class="section-shell flex h-16 items-center justify-between gap-5">
+      <a href="#top" class="flex items-center gap-3" aria-label="Back to top">
+        <span class="grid size-8 place-items-center border border-white/35 text-[10px] tracking-[0.18em]">御霊</span>
+        <span class="jp-serif text-sm tracking-[0.18em] sm:text-base">Sakanoshita Goryo Shrine</span>
+      </a>
+      <nav aria-label="In-page navigation" class="hidden items-center gap-7 text-xs tracking-[0.16em] lg:flex">
+        <a class="transition hover:text-gold" href="#story">Story</a>
+        <a class="transition hover:text-gold" href="#manners">Etiquette</a>
+        <a class="transition hover:text-gold" href="#access">Access</a>
+        <a class="transition hover:text-gold" href="#food">Food</a>
+        <a class="transition hover:text-gold" href="#nearby">Nearby</a>
+        <a class="transition hover:text-gold" href="#faq">FAQ</a>
+      </nav>
+      <a href={mapUrl} target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 border border-white/35 px-3 py-2 text-[10px] tracking-[0.13em] transition hover:bg-white hover:text-ink sm:px-4 sm:text-xs">
+        Open Map
+        <svg aria-hidden="true" class="size-3" viewBox="0 0 16 16" fill="none"><path d="M6 3h7v7M13 3 5 11" stroke="currentColor" stroke-width="1.5"/><path d="M11 9v4H3V5h4" stroke="currentColor" stroke-width="1.5"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="relative min-h-[760px] overflow-hidden bg-ink text-white md:min-h-screen">
+      <picture>
+        <source srcset="/images/goryo-enoden.webp" type="image/webp" />
+        <img src="/images/goryo-enoden.jpg" alt="The Enoden passing in front of the torii gate of Goryo Shrine" width="1280" height="853" fetchpriority="high" class="absolute inset-0 size-full object-cover object-[42%_center]" />
+      </picture>
+      <div class="absolute inset-0 bg-[linear-gradient(90deg,rgba(12,20,16,.88)_0%,rgba(12,20,16,.54)_43%,rgba(12,20,16,.18)_72%,rgba(12,20,16,.38)_100%)]"></div>
+      <div class="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-ink to-transparent"></div>
+
+      <div class="section-shell relative flex min-h-[760px] items-end pb-16 pt-32 md:min-h-screen md:items-center md:pb-24">
+        <div class="max-w-3xl">
+          <p class="mb-6 flex items-center gap-4 text-xs font-semibold tracking-[0.32em] text-white/75">
+            <span class="h-px w-12 bg-white/55"></span>
+            KAMAKURA · SAKANOSHITA
+          </p>
+          <h1 class="jp-serif text-[clamp(3.5rem,12vw,8.7rem)] leading-[0.98] tracking-[0.08em] [text-shadow:0_4px_28px_rgba(0,0,0,.35)]">
+            御霊神社
+          </h1>
+          <p class="jp-serif mt-6 text-[clamp(1.25rem,3vw,2.1rem)] leading-relaxed tracking-[0.12em] text-white/92">
+            The sound of the Enoden,<br class="sm:hidden" /> and the memory of a Kamakura warrior.
+          </p>
+          <p class="mt-7 max-w-xl text-sm leading-8 tracking-[0.07em] text-white/72 sm:text-base">
+            A small guardian shrine of Sakanoshita, enshrining Kamakura no Gonborō Kagemasa.<br class="hidden sm:block" />Cross the railway, and just beyond the everyday lies a quiet stillness.
+          </p>
+          <div class="mt-9 flex flex-wrap gap-3">
+            <a href="#manners" class="inline-flex items-center gap-3 bg-paper px-6 py-3.5 text-xs font-bold tracking-[0.18em] text-ink transition hover:bg-white">
+              Read before visiting
+              <span aria-hidden="true">↓</span>
+            </a>
+            <a href="#access" class="inline-flex items-center gap-3 border border-white/45 px-6 py-3.5 text-xs font-bold tracking-[0.18em] transition hover:bg-white/10">
+              The way from Hase Station
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="absolute bottom-8 right-6 hidden items-center gap-3 text-[10px] tracking-[0.2em] text-white/55 md:flex">
+        <span class="h-px w-16 bg-white/35"></span>
+        SCROLL TO DISCOVER
+      </div>
+    </section>
+
+    <section class="border-b hairline bg-ink py-7 text-white">
+      <div class="section-shell grid gap-5 text-xs tracking-[0.08em] sm:grid-cols-2 lg:grid-cols-4">
+        <div><span class="block text-white/45">Location</span><strong class="mt-2 block font-medium">4-9 Sakanoshita, Kamakura, Kanagawa</strong></div>
+        <div><span class="block text-white/45">Nearest</span><strong class="mt-2 block font-medium">Enoden Hase Station, ~7 min walk</strong></div>
+        <div><span class="block text-white/45">Grounds</span><strong class="mt-2 block font-medium">Free worship · No photography</strong></div>
+        <div><span class="block text-white/45">Treasure house</span><strong class="mt-2 block font-medium">9:00–17:00 (paid)</strong></div>
+      </div>
+    </section>
+
+    <section id="story" class="py-24 md:py-36">
+      <div class="section-shell">
+        <div class="grid items-start gap-14 lg:grid-cols-[.9fr_1.1fr] lg:gap-24">
+          <div class="reveal lg:sticky lg:top-28">
+            <p class="section-kicker">Story</p>
+            <h2 class="section-title">The Shrine of Gonborō-sama</h2>
+            <p class="body-copy mt-8 max-w-xl">
+              Goryo Shrine enshrines Kamakura no Gonborō Kagemasa, a Heian-era warrior famed at the Later Three Years' War, and one of the forefathers of the Kamakura warriors. Locals affectionately call him "Gonborō-sama".
+            </p>
+            <p class="body-copy mt-5 max-w-xl">
+              The exact date of foundation is unknown, but it is said to have stood here since long before Minamoto no Yoritomo entered Kamakura. Unlike the great tourist temples, its charm lies in the air of a guardian shrine rooted in the life of the neighborhood.
+            </p>
+          </div>
+
+          <div class="reveal">
+            <picture>
+              <source srcset="/images/goryo-crossing.webp" type="image/webp" />
+              <img src="/images/goryo-crossing.jpg" alt="The Enoden seen beyond the torii gate of Goryo Shrine" width="1280" height="853" loading="lazy" class="aspect-[4/3] w-full object-cover" />
+            </picture>
+            <p class="mt-3 text-right text-[10px] tracking-[0.12em] text-ink/45">The Enoden crossing in front of the torii</p>
+          </div>
+        </div>
+
+        <div class="mt-20 grid border-y hairline md:grid-cols-3 md:divide-x md:divide-ink/15 lg:mt-28">
+          {highlights.map((item) => (
+            <article class="reveal border-b hairline px-1 py-9 last:border-b-0 md:border-b-0 md:px-8 md:py-12 md:first:pl-0 md:last:pr-0">
+              <p class="jp-serif text-4xl text-vermilion/35">{item.number}</p>
+              <h3 class="jp-serif mt-6 text-xl tracking-[0.08em]">{item.title}</h3>
+              <p class="mt-4 text-sm leading-7 tracking-[0.035em] text-ink/65">{item.text}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="overflow-hidden bg-moss py-24 text-white md:py-32">
+      <div class="section-shell">
+        <div class="grid items-center gap-12 lg:grid-cols-[1.05fr_.95fr] lg:gap-24">
+          <div class="reveal order-2 lg:order-1">
+            <picture>
+              <source srcset="/images/goryo-approach.webp" type="image/webp" />
+              <img src="/images/goryo-approach.jpg" alt="The approach and crossing of Goryo Shrine seen from a lane in Sakanoshita" width="960" height="1440" loading="lazy" class="mx-auto aspect-[2/3] max-h-[760px] w-full object-cover object-center lg:mx-0" />
+            </picture>
+          </div>
+          <div class="reveal order-1 lg:order-2">
+            <p class="section-kicker !text-gold">Landscape</p>
+            <h2 class="jp-serif text-[clamp(2.4rem,6vw,5.2rem)] leading-[1.25] tracking-[0.08em]">Beyond the crossing,<br />the shrine stands.</h2>
+            <p class="mt-8 max-w-lg text-sm leading-8 tracking-[0.055em] text-white/72 sm:text-base">
+              The scene of the Enoden crossing the entrance to the approach is no special staging. The train, the lanes, and worship are all part of everyday life in Sakanoshita. When the alarm sounds, stop and wait for the train to pass before stepping toward the torii.
+            </p>
+            <dl class="mt-10 grid grid-cols-2 gap-x-6 gap-y-7 border-t border-white/20 pt-8">
+              <div><dt class="text-[10px] tracking-[0.2em] text-white/45">Deity</dt><dd class="jp-serif mt-2 text-lg">Kamakura no Gonborō Kagemasa</dd></div>
+              <div><dt class="text-[10px] tracking-[0.2em] text-white/45">Familiar name</dt><dd class="jp-serif mt-2 text-lg">Gonborō-sama</dd></div>
+              <div><dt class="text-[10px] tracking-[0.2em] text-white/45">Festival</dt><dd class="jp-serif mt-2 text-lg">September 18</dd></div>
+              <div><dt class="text-[10px] tracking-[0.2em] text-white/45">Highlight</dt><dd class="jp-serif mt-2 text-lg">Masked procession</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-24 md:py-32">
+      <div class="section-shell">
+        <div class="reveal max-w-3xl">
+          <p class="section-kicker">Seasons & Festival</p>
+          <h2 class="section-title">Seasons and Festival</h2>
+          <p class="body-copy mt-6">More than chasing the flowers, this is a place to meet the time accumulated in the neighborhood. The shrine's face shifts quietly with each season.</p>
+        </div>
+        <div class="mt-14 grid gap-4 lg:grid-cols-3">
+          {seasons.map((item, index) => (
+            <article class="reveal group relative min-h-80 overflow-hidden border hairline p-7 md:p-9">
+              <div class="absolute -right-2 -top-8 jp-serif text-[9rem] leading-none text-ink/[.035] transition group-hover:text-vermilion/[.06]">{index + 1}</div>
+              <p class="text-xs font-bold tracking-[0.22em] text-vermilion">{item.season}</p>
+              <h3 class="jp-serif mt-10 text-4xl tracking-[0.12em]">{item.label}</h3>
+              <div class="mt-8 h-px w-14 bg-gold"></div>
+              <p class="mt-6 text-sm leading-8 tracking-[0.04em] text-ink/68">{item.text}</p>
+            </article>
+          ))}
+        </div>
+        <aside class="reveal mt-8 border-l-2 border-vermilion bg-white/45 px-6 py-5 text-sm leading-7 tracking-[0.03em] text-ink/70">
+          The program and hours of the festival may change by year. Before your visit, please check the latest guidance from the Kamakura City Tourist Association.
+        </aside>
+      </div>
+    </section>
+
+    <section id="manners" class="bg-paper-deep py-24 md:py-32">
+      <div class="section-shell">
+        <div class="grid gap-12 lg:grid-cols-[.7fr_1.3fr] lg:gap-20">
+          <div class="reveal">
+            <p class="section-kicker">Before You Visit</p>
+            <h2 class="section-title">Etiquette for Your Visit</h2>
+            <p class="body-copy mt-7">This is not a stage for photographs, but a place of prayer and daily life. Keep three promises for a comfortable visit.</p>
+          </div>
+          <div class="space-y-3">
+            {etiquette.map((item, index) => (
+              <article class="reveal grid gap-5 border border-ink/12 bg-paper/65 p-6 sm:grid-cols-[64px_1fr] sm:p-8">
+                <div class="grid size-14 place-items-center border border-ink/20 text-vermilion">
+                  {item.icon === 'camera' && <svg aria-hidden="true" viewBox="0 0 32 32" class="size-7" fill="none"><path d="M5 10h5l2-3h8l2 3h5v15H5V10Z" stroke="currentColor" stroke-width="1.6"/><circle cx="16" cy="17" r="5" stroke="currentColor" stroke-width="1.6"/><path d="m6 5 20 22" stroke="currentColor" stroke-width="1.8"/></svg>}
+                  {item.icon === 'train' && <svg aria-hidden="true" viewBox="0 0 32 32" class="size-7" fill="none"><rect x="7" y="4" width="18" height="21" rx="4" stroke="currentColor" stroke-width="1.6"/><path d="M10 8h12v8H10zM11 28l3-3m7 3-3-3M11 20h.1M21 20h.1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>}
+                  {item.icon === 'home' && <svg aria-hidden="true" viewBox="0 0 32 32" class="size-7" fill="none"><path d="m4 15 12-10 12 10M8 13v14h16V13M13 27v-8h6v8" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>}
+                </div>
+                <div>
+                  <div class="flex items-center gap-3"><span class="text-[10px] tracking-[0.2em] text-ink/35">0{index + 1}</span><h3 class="jp-serif text-xl tracking-[0.08em]">{item.title}</h3></div>
+                  <p class="mt-3 text-sm leading-7 tracking-[0.035em] text-ink/65">{item.text}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="access" class="py-24 md:py-36">
+      <div class="section-shell">
+        <div class="reveal text-center">
+          <p class="section-kicker justify-center before:hidden">Access</p>
+          <h2 class="section-title">Getting to Goryo Shrine</h2>
+          <p class="body-copy mx-auto mt-6 max-w-2xl">The nearest station is Enoden "Hase Station". From the station, leave the tourist street and walk about 7 minutes through the residential lanes of Sakanoshita.</p>
+        </div>
+
+        <div class="mt-16 grid gap-12 lg:grid-cols-[1fr_1fr] lg:gap-20">
+          <div class="reveal border border-ink/15 bg-white/35 p-6 sm:p-9">
+            <h3 class="jp-serif text-2xl tracking-[0.1em]">Walking from Hase Station</h3>
+            <ol class="mt-8 space-y-6">
+              <li class="grid grid-cols-[38px_1fr] gap-4"><span class="jp-serif text-2xl text-vermilion">一</span><div><strong class="block text-sm tracking-[0.08em]">Exit the gate toward Sakanoshita</strong><p class="mt-2 text-sm leading-7 text-ink/62">From the station, head toward Sakanoshita and walk the narrow residential lanes toward the shrine.</p></div></li>
+              <li class="grid grid-cols-[38px_1fr] gap-4"><span class="jp-serif text-2xl text-vermilion">二</span><div><strong class="block text-sm tracking-[0.08em]">Into the narrow lanes</strong><p class="mt-2 text-sm leading-7 text-ink/62">Use the Chikaramochiya corner as a landmark, and walk quietly without blocking the path.</p></div></li>
+              <li class="grid grid-cols-[38px_1fr] gap-4"><span class="jp-serif text-2xl text-vermilion">三</span><div><strong class="block text-sm tracking-[0.08em]">Cross the railway</strong><p class="mt-2 text-sm leading-7 text-ink/62">The crossing before the torii is the entrance. Follow the alarm and gate, and cross the tracks.</p></div></li>
+            </ol>
+            <a href={mapUrl} target="_blank" rel="noopener noreferrer" class="mt-9 inline-flex w-full items-center justify-center gap-3 bg-ink px-5 py-4 text-xs font-bold tracking-[0.18em] text-white transition hover:bg-moss">
+              Check route from current location
+              <svg aria-hidden="true" class="size-4" viewBox="0 0 20 20" fill="none"><path d="M10 18s6-5.2 6-10A6 6 0 1 0 4 8c0 4.8 6 10 6 10Z" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="8" r="2" stroke="currentColor" stroke-width="1.5"/></svg>
+            </a>
+          </div>
+
+          <div class="reveal relative overflow-hidden bg-moss p-6 text-white sm:p-9">
+            <div class="absolute -right-16 -top-16 size-52 rounded-full border border-white/10"></div>
+            <div class="absolute -right-5 -top-5 size-28 rounded-full border border-white/10"></div>
+            <h3 class="jp-serif text-2xl tracking-[0.1em]">Landmarks along the walking route</h3>
+            <div class="relative mt-10 min-h-[380px]">
+              <svg viewBox="0 0 460 360" role="img" aria-label="Schematic route from Hase Station to Goryo Shrine" class="h-auto w-full">
+                <path d="M46 300C110 270 112 220 176 213S262 203 276 146 354 104 415 68" fill="none" stroke="rgba(255,255,255,.28)" stroke-width="20" stroke-linecap="round"/>
+                <path d="M46 300C110 270 112 220 176 213S262 203 276 146 354 104 415 68" fill="none" stroke="#d9c79d" stroke-width="2.5" stroke-dasharray="7 8" stroke-linecap="round"/>
+                <path d="M24 254 438 34" stroke="rgba(255,255,255,.55)" stroke-width="3"/>
+                <path d="M23 272 437 52" stroke="rgba(255,255,255,.55)" stroke-width="3"/>
+                <g transform="translate(42 286)"><circle r="14" fill="#f4f0e7"/><circle r="5" fill="#9b3a31"/><text x="25" y="5" fill="white" font-size="14">Hase Stn</text></g>
+                <g transform="translate(180 207)"><circle r="9" fill="#b19764"/><text x="18" y="5" fill="white" font-size="13">Chikaramochi</text></g>
+                <g transform="translate(282 139)"><circle r="9" fill="#b19764"/><text x="18" y="5" fill="white" font-size="13">Crossing</text></g>
+                <g transform="translate(414 67)"><circle r="17" fill="#f4f0e7"/><path d="M-9 0H9M-6 0v11M6 0v11M-11-5h22" stroke="#9b3a31" stroke-width="2"/><text x="-99" y="-26" fill="white" font-size="15">Goryo Shrine</text></g>
+                <text x="260" y="300" fill="rgba(255,255,255,.42)" font-size="12" letter-spacing="3">ENODEN LINE</text>
+              </svg>
+            </div>
+            <p class="text-xs leading-6 tracking-[0.04em] text-white/55">*Schematic only. Please confirm the actual turns with a map and on-site signs.</p>
+          </div>
+        </div>
+
+        <div class="mt-6 grid gap-3 lg:grid-cols-3">
+          {accessRoutes.map((route) => (
+            <article class="reveal border border-ink/12 p-6 sm:p-7">
+              <h3 class="jp-serif text-lg tracking-[0.08em]">{route.from}</h3>
+              <ol class="mt-6 space-y-3">
+                {route.steps.map((step, index) => <li class="flex gap-3 text-sm leading-6 text-ink/70"><span class="grid size-5 shrink-0 place-items-center rounded-full bg-moss text-[9px] text-white">{index + 1}</span>{step}</li>)}
+              </ol>
+              <p class="mt-6 border-t hairline pt-4 text-xs leading-6 text-ink/48">{route.note}</p>
+            </article>
+          ))}
+        </div>
+
+        <div class="reveal mt-8 grid gap-4 bg-paper-deep p-6 sm:grid-cols-3 sm:p-8">
+          <div><p class="text-[10px] font-bold tracking-[0.2em] text-vermilion">Avoid crowds</p><p class="mt-3 text-sm leading-7 text-ink/65">Early in the morning tends to be the quietest time to feel the stillness of Sakanoshita.</p></div>
+          <div><p class="text-[10px] font-bold tracking-[0.2em] text-vermilion">By car</p><p class="mt-3 text-sm leading-7 text-ink/65">The surrounding roads are very narrow, so public transit is recommended.</p></div>
+          <div><p class="text-[10px] font-bold tracking-[0.2em] text-vermilion">Footwear</p><p class="mt-3 text-sm leading-7 text-ink/65">There are crossings, stone steps, and gravel. Please wear comfortable shoes.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="food" class="bg-ink py-24 text-white md:py-32">
+      <div class="section-shell">
+        <div class="grid gap-12 lg:grid-cols-[.75fr_1.25fr] lg:gap-24">
+          <div class="reveal">
+            <p class="section-kicker !text-gold">Local Food</p>
+            <h2 class="jp-serif text-[clamp(2.5rem,6vw,5rem)] leading-tight tracking-[0.08em]">After worship,<br />the flavors of Sakanoshita.</h2>
+            <p class="mt-7 max-w-md text-sm leading-8 tracking-[0.05em] text-white/65">A wagashi named for the enshrined deity, lunch in an old house, a burger by the sea. Within a small district, you can taste different faces of Kamakura.</p>
+            <p class="mt-6 text-xs leading-6 text-white/40">Hours, closed days, and sellouts change, so please check the shop's notice on the day.</p>
+          </div>
+
+          <div class="divide-y divide-white/15 border-y border-white/15">
+            {foods.map((food, index) => (
+              <article class="reveal group grid gap-6 py-8 sm:grid-cols-[56px_1fr_auto] sm:items-start sm:py-10">
+                <span class="jp-serif text-4xl text-white/18 transition group-hover:text-gold/70">0{index + 1}</span>
+                <div>
+                  <div class="flex flex-wrap items-center gap-3"><span class="text-[9px] font-bold tracking-[0.2em] text-gold">{food.category}</span><span class="text-[10px] text-white/35">{food.time}</span></div>
+                  <h3 class="jp-serif mt-3 text-2xl tracking-[0.1em]">{food.name}</h3>
+                  <p class="mt-4 max-w-xl text-sm leading-7 tracking-[0.035em] text-white/62">{food.description}</p>
+                </div>
+                <p class="self-end whitespace-nowrap text-[10px] tracking-[0.12em] text-white/38 sm:[writing-mode:vertical-rl]">{food.recommendation}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="nearby" class="py-24 md:py-36">
+      <div class="section-shell">
+        <div class="reveal flex flex-col justify-between gap-8 md:flex-row md:items-end">
+          <div>
+            <p class="section-kicker">Nearby</p>
+            <h2 class="section-title">Nearby Sights · A Hase Stroll</h2>
+          </div>
+          <p class="body-copy max-w-md">From Goryo Shrine as a base, to temples, the sea, and the Great Buddha. Connected on foot, you can slow the pace of a whole day.</p>
+        </div>
+
+        <div class="mt-14 grid gap-6 lg:grid-cols-3">
+          {nearby.map((spot) => (
+            <article class="reveal group overflow-hidden border hairline bg-white/30">
+              <div class="overflow-hidden">
+                <picture>
+                  <source srcset={spot.image} type="image/webp" />
+                  <img src={spot.fallback} alt={spot.name} width="1280" height="853" loading="lazy" class="aspect-[4/3] w-full object-cover transition duration-700 group-hover:scale-[1.035]" />
+                </picture>
+              </div>
+              <div class="p-6 sm:p-7">
+                <div class="flex items-start justify-between gap-4"><div><p class="text-[9px] tracking-[0.2em] text-vermilion">{spot.reading}</p><h3 class="jp-serif mt-2 text-2xl tracking-[0.08em]">{spot.name}</h3></div><span class="border border-ink/15 px-2.5 py-1.5 text-[9px] tracking-[0.1em] text-ink/55">{spot.walk}</span></div>
+                <p class="mt-5 text-sm leading-7 tracking-[0.035em] text-ink/62">{spot.description}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-vermilion py-24 text-white md:py-32">
+      <div class="section-shell">
+        <div class="reveal max-w-3xl">
+          <p class="section-kicker !text-white/60">Half-day Walk</p>
+          <h2 class="jp-serif text-[clamp(2.5rem,7vw,5.5rem)] leading-tight tracking-[0.08em]">A half-day of open space,<br />walking Sakanoshita.</h2>
+        </div>
+        <ol class="mt-14 grid gap-px overflow-hidden bg-white/25 sm:grid-cols-2 lg:grid-cols-3">
+          {routeStops.map((stop, index) => (
+            <li class="reveal min-h-56 bg-vermilion p-6 sm:p-8">
+              <div class="flex items-center justify-between"><span class="font-mono text-sm tracking-[0.12em] text-white/55">{stop.time}</span><span class="jp-serif text-3xl text-white/18">0{index + 1}</span></div>
+              <h3 class="jp-serif mt-10 text-2xl tracking-[0.1em]">{stop.title}</h3>
+              <p class="mt-4 text-sm leading-7 tracking-[0.04em] text-white/68">{stop.text}</p>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+
+    <section class="py-24 md:py-32">
+      <div class="section-shell">
+        <div class="grid gap-12 lg:grid-cols-[.7fr_1.3fr] lg:gap-24">
+          <div class="reveal">
+            <p class="section-kicker">Information</p>
+            <h2 class="section-title">Visitor Information</h2>
+          </div>
+          <div class="reveal divide-y divide-ink/15 border-y hairline">
+            <dl class="grid gap-3 py-5 sm:grid-cols-[10rem_1fr]"><dt class="text-xs font-bold tracking-[0.15em] text-ink/42">Name</dt><dd class="jp-serif text-lg tracking-[0.06em]">御霊神社（権五郎神社）</dd></dl>
+            <dl class="grid gap-3 py-5 sm:grid-cols-[10rem_1fr]"><dt class="text-xs font-bold tracking-[0.15em] text-ink/42">Address</dt><dd class="text-sm leading-7">〒248-0021 4-9 Sakanoshita, Kamakura, Kanagawa</dd></dl>
+            <dl class="grid gap-3 py-5 sm:grid-cols-[10rem_1fr]"><dt class="text-xs font-bold tracking-[0.15em] text-ink/42">Phone</dt><dd class="text-sm leading-7">0467-22-3251</dd></dl>
+            <dl class="grid gap-3 py-5 sm:grid-cols-[10rem_1fr]"><dt class="text-xs font-bold tracking-[0.15em] text-ink/42">Worship</dt><dd class="text-sm leading-7">Grounds open for worship. Photography is prohibited on the shrine grounds.</dd></dl>
+            <dl class="grid gap-3 py-5 sm:grid-cols-[10rem_1fr]"><dt class="text-xs font-bold tracking-[0.15em] text-ink/42">Treasure house</dt><dd class="text-sm leading-7">9:00–17:00 / Adults ¥100 · Elementary–High ¥50</dd></dl>
+            <dl class="grid gap-3 py-5 sm:grid-cols-[10rem_1fr]"><dt class="text-xs font-bold tracking-[0.15em] text-ink/42">Access</dt><dd class="text-sm leading-7">About 7 minutes on foot from Enoden "Hase Station"</dd></dl>
+            <dl class="grid gap-3 py-5 sm:grid-cols-[10rem_1fr]"><dt class="text-xs font-bold tracking-[0.15em] text-ink/42">Note</dt><dd class="text-sm leading-7">Festival, worship, and treasure-house information may change without notice.</dd></dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="bg-paper-deep py-24 md:py-32">
+      <div class="section-shell">
+        <div class="reveal max-w-3xl">
+          <p class="section-kicker">FAQ</p>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="body-copy mt-6">Common questions before your visit. For the latest information, please check the Kamakura City Tourist Association.</p>
+        </div>
+        <div class="mt-14 divide-y divide-ink/15 border-y hairline">
+          {faqs.map((item) => (
+            <details class="group py-6">
+              <summary class="flex cursor-pointer list-none items-start justify-between gap-6 text-lg tracking-[0.06em]">
+                <span class="jp-serif">{item.q}</span>
+                <span class="mt-1 shrink-0 text-xl leading-none text-vermilion transition group-open:rotate-45" aria-hidden="true">＋</span>
+              </summary>
+              <p class="mt-4 max-w-3xl text-sm leading-7 tracking-[0.035em] text-ink/68">{item.a}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="relative overflow-hidden bg-moss py-24 text-white md:py-28">
+      <div class="absolute inset-0 opacity-20"><picture><source srcset="/images/goryo-crossing.webp" type="image/webp" /><img src="/images/goryo-crossing.jpg" alt="" loading="lazy" class="size-full object-cover" /></picture></div>
+      <div class="absolute inset-0 bg-moss/85"></div>
+      <div class="section-shell relative text-center">
+        <p class="jp-serif text-2xl tracking-[0.15em] text-white/75 sm:text-3xl">When the crossing falls silent, to the torii.</p>
+        <h2 class="jp-serif mt-5 text-[clamp(3rem,9vw,7rem)] tracking-[0.1em]">Sakanoshita Goryo Shrine</h2>
+        <div class="mt-9 flex flex-wrap justify-center gap-3">
+          <a href={mapUrl} target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 bg-paper px-6 py-4 text-xs font-bold tracking-[0.18em] text-ink transition hover:bg-white">Open in Google Maps</a>
+          <a href="#top" class="inline-flex items-center gap-3 border border-white/35 px-6 py-4 text-xs font-bold tracking-[0.18em] transition hover:bg-white/10">Back to top ↑</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-ink px-4 py-10 text-white">
+    <div class="section-shell flex flex-col gap-7 text-xs leading-6 text-white/45 md:flex-row md:items-end md:justify-between">
+      <div>
+        <p class="jp-serif text-base tracking-[0.16em] text-white/80">Goryo Shrine | Sakanoshita Visit Guide</p>
+        <p class="mt-2">Photos are locally archived Public Domain / CC0 works from Wikimedia Commons.</p>
+      </div>
+      <div class="max-w-xl md:text-right">
+        <p>This site is not the official site of Goryo Shrine or related organizations. Information may change.</p>
+        <p class="mt-2">© {new Date().getFullYear()} Goryo Shrine Visitor Guide</p>
+      </div>
+    </div>
+  </footer>
+</BaseLayout>
