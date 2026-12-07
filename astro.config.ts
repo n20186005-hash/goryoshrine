@@ -15,14 +15,7 @@ export default defineConfig({
     locales: ['ja', 'en', 'zh'],
     routing: { prefixDefaultLocale: false },
   },
-  integrations: [
-    sitemap({
-      i18n: {
-        defaultLocale: 'ja',
-        locales: { ja: '', en: 'en', zh: 'zh' },
-      },
-    }),
-  ],
+  integrations: [sitemap()],
   vite: {
     plugins: [tailwindcss()],
   },

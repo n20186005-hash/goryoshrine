@@ -1,0 +1,474 @@
+[
+  {
+    "slug": "inamuragasaki-park",
+    "group": "enoden",
+    "name": {
+      "ja": "鎌倉海浜公園 稲村ガ崎地区",
+      "en": "Inamuragasaki Seaside Park",
+      "zh": "稻村崎海濱公園"
+    },
+    "station": {
+      "ja": "稲村ヶ崎駅",
+      "en": "Inamuragasaki Station",
+      "zh": "稻村崎站"
+    },
+    "intro": {
+      "ja": "岬の芝生と展望台から七里ヶ浜と江の島を一望。空気の澄む日には富士山が島の奥に見える。",
+      "en": "The headland lawn and lookout frame Shichirigahama and Enoshima, with Mount Fuji beyond the island on clear days.",
+      "zh": "岬角草地和展望台可俯瞰七里濱與江之島，天氣清朗時還能望見島後的富士山。"
+    },
+    "tip": {
+      "ja": "駅から国道134号沿いに入口へ。芝生から展望台と新田義貞ゆかりの史跡を回る。",
+      "en": "Follow Route 134 from the station to the entrance. Cross the lawn to the lookout and the historic site associated with Nitta Yoshisada.",
+      "zh": "從車站沿國道134號走到入口，穿過草地到展望台，再看與新田義貞相關的史跡。"
+    },
+    "minutes": 5,
+    "hours": "",
+    "fees": "",
+    "address": "鎌倉市稲村ガ崎1-19",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=88",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E9%8E%8C%E5%80%89%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92%20%E7%A8%B2%E6%9D%91%E3%82%AC%E5%B4%8E%E5%9C%B0%E5%8C%BA%20%E9%8E%8C%E5%80%89%E5%B8%82%E7%A8%B2%E6%9D%91%E3%82%AC%E5%B4%8E1-19",
+    "photo": "/images/nearby/inamuragasaki-park.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=88",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "稲村ガ崎の芝生から見た七里ヶ浜と江の島",
+      "en": "Shichirigahama and Enoshima from the Inamuragasaki lawn",
+      "zh": "從稻村崎草地望向七里濱與江之島"
+    },
+    "photoNote": {
+      "ja": "岬の展望台から海岸線を西向きに撮る。",
+      "en": "From the lookout, face west along the coastline.",
+      "zh": "在展望台朝西拍攝海岸線。"
+    },
+    "operator": {
+      "ja": "鎌倉市公園協会",
+      "en": "Kamakura Parks Association",
+      "zh": "鎌倉市公園協會"
+    }
+  },
+  {
+    "slug": "shichirigahama-beach",
+    "group": "enoden",
+    "name": {
+      "ja": "七里ヶ浜海岸",
+      "en": "Shichirigahama Beach",
+      "zh": "七里濱海岸"
+    },
+    "station": {
+      "ja": "七里ヶ浜駅",
+      "en": "Shichirigahama Station",
+      "zh": "七里濱站"
+    },
+    "intro": {
+      "ja": "相模湾に面した海岸で、江の島を正面に見る海辺の散策に向く。",
+      "en": "This stretch of Sagami Bay is a coastal walking stop with an open view toward Enoshima.",
+      "zh": "這段相模灣海岸適合散步，可望見正前方的江之島。"
+    },
+    "tip": {
+      "ja": "駅から海側へ出て西へ。海水浴には適さない海岸なので、波が高い日は海沿いの歩道から眺める。",
+      "en": "Walk toward the sea from the station, then head west. The shore is unsuitable for bathing. Use the roadside pavement for views when the surf is high.",
+      "zh": "出站後朝海邊走，再往西行。此處不適合游泳，浪高時請從沿海人行道觀景。"
+    },
+    "minutes": 2,
+    "hours": "",
+    "fees": "",
+    "address": "鎌倉市七里ガ浜",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=77",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E4%B8%83%E9%87%8C%E3%83%B6%E6%B5%9C%E6%B5%B7%E5%B2%B8%20%E9%8E%8C%E5%80%89%E5%B8%82%E4%B8%83%E9%87%8C%E3%82%AC%E6%B5%9C",
+    "photo": "/images/nearby/shichirigahama-beach.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=77",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "七里ヶ浜の波と相模湾越しの富士山",
+      "en": "Shichirigahama surf with Mount Fuji across Sagami Bay",
+      "zh": "七里濱海浪與相模灣對岸的富士山"
+    },
+    "photoNote": {
+      "ja": "歩道の海側から江の島と長い波打ち際を入れる。",
+      "en": "From the pavement, frame Enoshima with the long surf line.",
+      "zh": "從人行道將遠處的江之島與海浪線一起入鏡。"
+    },
+    "operator": null
+  },
+  {
+    "slug": "koshigoe-beach",
+    "group": "enoden",
+    "name": {
+      "ja": "腰越海岸",
+      "en": "Koshigoe Beach",
+      "zh": "腰越海岸"
+    },
+    "station": {
+      "ja": "腰越駅",
+      "en": "Koshigoe Station",
+      "zh": "腰越站"
+    },
+    "intro": {
+      "ja": "腰越漁港に寄り添う砂浜。沖の江の島と、岬の小動神社を同じ散策で楽しめる。",
+      "en": "This sandy shore beside Koshigoe Fishing Harbor pairs an island view with the headland of Koyurugi Shrine.",
+      "zh": "沙灘鄰近腰越漁港，散步時可同看離岸的江之島和小動神社所在的岬角。"
+    },
+    "tip": {
+      "ja": "腰越駅から海へ。漁港の作業区域を避け、砂浜のあと小動神社へ向かう。",
+      "en": "Walk from Koshigoe Station to the sea. Stay clear of harbor work areas and continue to Koyurugi Shrine after the beach.",
+      "zh": "從腰越站步行到海邊，避開漁港作業區，走完沙灘可接著前往小動神社。"
+    },
+    "minutes": 3,
+    "hours": "",
+    "fees": "",
+    "address": "鎌倉市腰越",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=83",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E8%85%B0%E8%B6%8A%E6%B5%B7%E5%B2%B8%20%E9%8E%8C%E5%80%89%E5%B8%82%E8%85%B0%E8%B6%8A",
+    "photo": "/images/nearby/koshigoe-beach.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=83",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "腰越海岸の砂浜と江の島",
+      "en": "The sand at Koshigoe Beach with Enoshima beyond",
+      "zh": "腰越海岸沙灘與遠處的江之島"
+    },
+    "photoNote": {
+      "ja": "砂浜の陸側から江の島と港の輪郭を見渡す。",
+      "en": "From the back of the beach, frame the island and the harbor outline.",
+      "zh": "從沙灘靠陸側的位置取景，兼收江之島和漁港輪廓。"
+    },
+    "operator": {
+      "ja": "鎌倉市（海水浴場の開設）",
+      "en": "City of Kamakura (seasonal bathing area)",
+      "zh": "鎌倉市（開設季節性海水浴場）"
+    }
+  },
+  {
+    "slug": "ryukoji",
+    "group": "enoden",
+    "name": {
+      "ja": "龍口寺",
+      "en": "Ryukoji Temple",
+      "zh": "龍口寺"
+    },
+    "station": {
+      "ja": "江ノ島駅",
+      "en": "Enoshima Station",
+      "zh": "江之島站"
+    },
+    "intro": {
+      "ja": "日蓮の龍口法難を伝える寺。海辺から少し内陸に入り、本堂と木造五重塔を訪ねられる。",
+      "en": "This temple marks the site of Nichiren’s Tatsunokuchi persecution. Its main hall and wooden five-story pagoda stand inland from the shore.",
+      "zh": "寺院保存日蓮龍口法難的歷史，離開海岸往內陸走，即可參觀本堂與木造五重塔。"
+    },
+    "tip": {
+      "ja": "江ノ電江ノ島駅から龍口寺前へ。本堂を参拝してから、境内の順路で五重塔へ。",
+      "en": "From the Enoden station, head to the temple gate. Visit the main hall, then follow the marked route to the pagoda.",
+      "zh": "從江之電江之島站走到寺門，先參拜本堂，再依境內指示前往五重塔。"
+    },
+    "minutes": null,
+    "hours": "9:30–16:00",
+    "fees": "",
+    "address": "藤沢市片瀬3-13-37",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=74",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E5%8F%A3%E5%AF%BA%20%E8%97%A4%E6%B2%A2%E5%B8%82%E7%89%87%E7%80%AC3-13-37",
+    "photo": "/images/nearby/ryukoji.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=74",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "龍口寺の本堂正面",
+      "en": "Front of the Ryukoji main hall",
+      "zh": "龍口寺本堂正面"
+    },
+    "photoNote": {
+      "ja": "境内の通路から、五重塔の軒が重なる角度を探す。",
+      "en": "Look for a view of the pagoda’s stacked eaves from the visitor path.",
+      "zh": "在參觀步道上找角度拍攝五層屋簷。"
+    },
+    "operator": {
+      "ja": "龍口寺",
+      "en": "Ryukoji Temple",
+      "zh": "龍口寺"
+    }
+  },
+  {
+    "slug": "katase-east-beach",
+    "group": "enoden",
+    "name": {
+      "ja": "片瀬東浜海水浴場",
+      "en": "Katase East Beach",
+      "zh": "片瀨東濱海水浴場"
+    },
+    "station": {
+      "ja": "片瀬江ノ島駅",
+      "en": "Katase-Enoshima Station",
+      "zh": "片瀨江之島站"
+    },
+    "intro": {
+      "ja": "橋の東側に広がる浜。江の島を横から眺めながら、島へ渡る前にひと休みできる。",
+      "en": "The beach east of the bridge gives a side view of Enoshima and an easy stop before crossing to the island.",
+      "zh": "海灘位於橋東側，可從側面欣賞江之島，適合過橋前稍作停留。"
+    },
+    "tip": {
+      "ja": "駅から橋のたもとへ出て東側へ。島と浜を同日に回るなら、橋の入口を目印に戻る。",
+      "en": "Walk to the bridge approach from the station and turn east. Use the bridge entrance as a landmark when returning from the beach.",
+      "zh": "從車站走到橋頭後向東，海灘逛完可沿橋頭地標返回，再步行上島。"
+    },
+    "minutes": null,
+    "hours": "",
+    "fees": "",
+    "address": "藤沢市片瀬海岸1丁目",
+    "source": "https://www.fujisawa-kanko.jp/spot/katase_kugenuma/11.html",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E7%89%87%E7%80%AC%E6%9D%B1%E6%B5%9C%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4%20%E8%97%A4%E6%B2%A2%E5%B8%82%E7%89%87%E7%80%AC%E6%B5%B7%E5%B2%B81%E4%B8%81%E7%9B%AE",
+    "photo": "/images/nearby/katase-east-beach.webp",
+    "photoSource": "https://www.fujisawa-kanko.jp/spot/katase_kugenuma/11.html",
+    "credit": "藤沢市観光公式ホームページ",
+    "caption": {
+      "ja": "夏の片瀬東浜と沖の江の島",
+      "en": "Katase East Beach in summer, with Enoshima offshore",
+      "zh": "夏天的片瀨東濱與離岸的江之島"
+    },
+    "photoNote": {
+      "ja": "砂浜側から島と橋を一つの画面に入れる。",
+      "en": "Frame the island and bridge together from the sand.",
+      "zh": "從沙灘把島和橋一起收入畫面。"
+    },
+    "operator": {
+      "ja": "藤沢市（海水浴場の開設）",
+      "en": "City of Fujisawa (seasonal bathing area)",
+      "zh": "藤澤市（開設季節性海水浴場）"
+    }
+  },
+  {
+    "slug": "katase-west-beach",
+    "group": "enoden",
+    "name": {
+      "ja": "片瀬西浜・鵠沼海水浴場",
+      "en": "Katase West and Kugenuma Beach",
+      "zh": "片瀨西濱與鵠沼海水浴場"
+    },
+    "station": {
+      "ja": "片瀬江ノ島駅",
+      "en": "Katase-Enoshima Station",
+      "zh": "片瀨江之島站"
+    },
+    "intro": {
+      "ja": "境川の西から鵠沼へ続く海岸。歩くほど江の島との距離が開き、島の全体像が見えてくる。",
+      "en": "The beach west of the Sakai River continues toward Kugenuma, giving a wider view of Enoshima as you walk away from the bridge.",
+      "zh": "海岸從境川西岸延伸至鵠沼，愈往西走，愈能看見江之島完整的輪廓。"
+    },
+    "tip": {
+      "ja": "片瀬江ノ島駅から水族館方面へ。砂が歩きにくければ海側の舗装路を使い、橋まで戻る。",
+      "en": "Head toward the aquarium from the station. Use the paved seafront path if the sand is difficult, then return to the bridge approach.",
+      "zh": "從車站往水族館方向走。沙地難走時可用沿海鋪面步道，再折返橋頭。"
+    },
+    "minutes": null,
+    "hours": "",
+    "fees": "",
+    "address": "藤沢市片瀬海岸・鵠沼海岸",
+    "source": "https://www.fujisawa-kanko.jp/spot/katase_kugenuma/12.html",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E7%89%87%E7%80%AC%E8%A5%BF%E6%B5%9C%E3%83%BB%E9%B5%A0%E6%B2%BC%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4%20%E8%97%A4%E6%B2%A2%E5%B8%82%E7%89%87%E7%80%AC%E6%B5%B7%E5%B2%B8%E3%83%BB%E9%B5%A0%E6%B2%BC%E6%B5%B7%E5%B2%B8",
+    "photo": "/images/nearby/katase-west-beach.webp",
+    "photoSource": "https://www.fujisawa-kanko.jp/spot/katase_kugenuma/12.html",
+    "credit": "藤沢市観光公式ホームページ",
+    "caption": {
+      "ja": "片瀬西浜の浅瀬から見た江の島",
+      "en": "Enoshima beyond the shallows at Katase West Beach",
+      "zh": "片瀨西濱淺灘與遠方的江之島"
+    },
+    "photoNote": {
+      "ja": "橋から離れた浜で島の全景を入れる。",
+      "en": "Move farther from the bridge to frame the entire island.",
+      "zh": "沿海灘走離橋頭，找可拍下全島的位置。"
+    },
+    "operator": {
+      "ja": "藤沢市（海水浴場の開設）",
+      "en": "City of Fujisawa (seasonal bathing area)",
+      "zh": "藤澤市（開設季節性海水浴場）"
+    }
+  },
+  {
+    "slug": "samuel-cocking-garden",
+    "group": "enoden",
+    "name": {
+      "ja": "江の島サムエル・コッキング苑",
+      "en": "Enoshima Samuel Cocking Garden",
+      "zh": "江之島塞繆爾·科金花園"
+    },
+    "station": {
+      "ja": "片瀬江ノ島駅",
+      "en": "Katase-Enoshima Station",
+      "zh": "片瀨江之島站"
+    },
+    "intro": {
+      "ja": "明治期に始まった庭園。季節の植栽に加え、展示棟のガラス床越しに旧温室の遺構を見られる。",
+      "en": "The hilltop garden dates to the Meiji period. A glass floor in the exhibit building reveals remains of the original greenhouse.",
+      "zh": "山頂花園始於明治時期，除了觀賞四季植物，也可透過展示館的玻璃地板看舊溫室遺構。"
+    },
+    "tip": {
+      "ja": "島の参道を上がって園入口へ。温室遺構と園路を先に回り、展望灯台を訪れる場合は別に時間をとる。",
+      "en": "Follow the island approach uphill. See the greenhouse remains and garden paths first, and leave separate time for the lookout tower.",
+      "zh": "沿島上參道上行至入口，先看溫室遺構並逛園路。若要登展望燈塔，再另留時間。"
+    },
+    "minutes": null,
+    "hours": "9:00–20:00",
+    "fees": "",
+    "address": "藤沢市江の島2-3-28",
+    "source": "https://www.fujisawa-kanko.jp/spot/enoshima/11.html",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E6%B1%9F%E3%81%AE%E5%B3%B6%E3%82%B5%E3%83%A0%E3%82%A8%E3%83%AB%E3%83%BB%E3%82%B3%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0%E8%8B%91%20%E8%97%A4%E6%B2%A2%E5%B8%82%E6%B1%9F%E3%81%AE%E5%B3%B62-3-28",
+    "photo": "/images/nearby/samuel-cocking-garden.webp",
+    "photoSource": "https://www.fujisawa-kanko.jp/spot/enoshima/11.html",
+    "credit": "藤沢市観光公式ホームページ",
+    "caption": {
+      "ja": "コッキング苑の入口と奥に立つ展望灯台",
+      "en": "Cocking Garden entrance with the observation tower beyond",
+      "zh": "科金花園入口與後方的展望燈塔"
+    },
+    "photoNote": {
+      "ja": "園路から植栽を前景に入れる。花壇には入らない。",
+      "en": "Use the planting as foreground from the path and keep out of the beds.",
+      "zh": "從園路取景，利用花木當前景，請勿踏入花壇。"
+    },
+    "operator": {
+      "ja": "江ノ島遊園事業所",
+      "en": "Enoshima Garden Office",
+      "zh": "江之島遊園事業所"
+    }
+  },
+  {
+    "slug": "enoshima-sea-candle",
+    "group": "enoden",
+    "name": {
+      "ja": "江の島シーキャンドル",
+      "en": "Enoshima Sea Candle",
+      "zh": "江之島海蠟燭展望燈塔"
+    },
+    "station": {
+      "ja": "片瀬江ノ島駅",
+      "en": "Katase-Enoshima Station",
+      "zh": "片瀨江之島站"
+    },
+    "intro": {
+      "ja": "島の高台に立つ展望灯台。海岸の弧を見渡しながら、歩いてきた湘南の海岸線をたどれる。",
+      "en": "From this hilltop observation tower, trace the curve of the Shonan coastline that you followed to the island.",
+      "zh": "從島上高處的展望燈塔，可沿著海岸弧線回望一路走來的湘南海濱。"
+    },
+    "tip": {
+      "ja": "コッキング苑の入口を目指し、苑内から展望灯台へ。庭園の入苑と灯台の料金は別に確認する。",
+      "en": "Head to the Cocking Garden entrance and reach the tower through the grounds. Check garden and tower admission separately.",
+      "zh": "從科金花園入口入園後前往燈塔，入園與登塔的費用請分開確認。"
+    },
+    "minutes": null,
+    "hours": "9:00–20:00",
+    "fees": "",
+    "address": "藤沢市江の島2-3-28",
+    "source": "https://www.fujisawa-kanko.jp/spot/enoshima/12.html",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E6%B1%9F%E3%81%AE%E5%B3%B6%E3%82%B7%E3%83%BC%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%89%E3%83%AB%20%E8%97%A4%E6%B2%A2%E5%B8%82%E6%B1%9F%E3%81%AE%E5%B3%B62-3-28",
+    "photo": "/images/nearby/enoshima-sea-candle.webp",
+    "photoSource": "https://www.fujisawa-kanko.jp/spot/enoshima/12.html",
+    "credit": "藤沢市観光公式ホームページ",
+    "caption": {
+      "ja": "コッキング苑から見上げるシーキャンドル",
+      "en": "Sea Candle tower seen from Cocking Garden",
+      "zh": "從科金花園仰望海蠟燭燈塔"
+    },
+    "photoNote": {
+      "ja": "明るいうちに展望階から海岸の弧を撮る。",
+      "en": "Photograph the curve of the coast from the observation level while daylight remains.",
+      "zh": "趁天亮從展望層拍攝海岸弧線。"
+    },
+    "operator": {
+      "ja": "江ノ島遊園事業所",
+      "en": "Enoshima Garden Office",
+      "zh": "江之島遊園事業所"
+    }
+  },
+  {
+    "slug": "chigogafuchi",
+    "group": "enoden",
+    "name": {
+      "ja": "稚児ヶ淵",
+      "en": "Chigogafuchi Rock Shore",
+      "zh": "稚兒之淵"
+    },
+    "station": {
+      "ja": "片瀬江ノ島駅",
+      "en": "Katase-Enoshima Station",
+      "zh": "片瀨江之島站"
+    },
+    "intro": {
+      "ja": "江の島西端の岩場。岬の向こうに相模湾が広がり、島の表側とは異なる海景色が開ける。",
+      "en": "The rocky western edge of Enoshima opens directly onto Sagami Bay, with a different outlook from the bridge side.",
+      "zh": "江之島西端的岩岸直面相模灣，與橋頭一側的海景截然不同。"
+    },
+    "tip": {
+      "ja": "奥津宮側から階段で下る。波が岩棚に届く日は通路の上から見て、帰路の上り階段に余裕を残す。",
+      "en": "Descend the steps from the Okutsumiya side. Watch from the path when waves reach the rocks, and leave time to climb back.",
+      "zh": "從奧津宮方向沿階梯下行。海浪打上岩棚時留在步道觀景，回程也要預留爬階梯的時間。"
+    },
+    "minutes": null,
+    "hours": "",
+    "fees": "",
+    "address": "藤沢市江の島2丁目",
+    "source": "https://www.fujisawa-kanko.jp/spot/enoshima/16.html",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E7%A8%9A%E5%85%90%E3%83%B6%E6%B7%B5%20%E8%97%A4%E6%B2%A2%E5%B8%82%E6%B1%9F%E3%81%AE%E5%B3%B62%E4%B8%81%E7%9B%AE",
+    "photo": "/images/nearby/chigogafuchi.webp",
+    "photoSource": "https://www.fujisawa-kanko.jp/spot/enoshima/16.html",
+    "credit": "藤沢市観光公式ホームページ",
+    "caption": {
+      "ja": "夕日の稚児ヶ淵の岩棚",
+      "en": "Chigogafuchi’s rock shelf at sunset",
+      "zh": "夕陽下的稚兒之淵岩棚"
+    },
+    "photoNote": {
+      "ja": "岩棚に降りず、通路から岩肌と水平線を収める。",
+      "en": "Frame the rock shelf and horizon from the path without stepping onto the rocks.",
+      "zh": "留在步道上拍攝岩棚和水平線，無須下到岩面。"
+    },
+    "operator": null
+  },
+  {
+    "slug": "enoshima-iwaya",
+    "group": "enoden",
+    "name": {
+      "ja": "江の島岩屋",
+      "en": "Enoshima Iwaya Caves",
+      "zh": "江之島岩屋"
+    },
+    "station": {
+      "ja": "片瀬江ノ島駅",
+      "en": "Katase-Enoshima Station",
+      "zh": "片瀨江之島站"
+    },
+    "intro": {
+      "ja": "波が削った二つの海食洞。第一岩屋では島の信仰を伝える石像、第二岩屋では龍神伝説が見どころ。",
+      "en": "Two sea caves cut by the waves preserve different stories: stone images in the first and the dragon legend in the second.",
+      "zh": "海浪侵蝕形成兩座海蝕洞；第一岩屋可看與島上信仰相關的石像，第二岩屋則以龍神傳說為看點。"
+    },
+    "tip": {
+      "ja": "稚児ヶ淵まで階段を下り、海沿いの通路を入洞口へ。島を横断するので、復路の上りも見込む。",
+      "en": "Take the stairs toward Chigogafuchi, then the seafront walkway to the cave entrance. Allow time for the climb back across the island.",
+      "zh": "下階梯至稚兒之淵，沿海側通道走到岩屋入口。回程要翻越島上坡道，請預留時間。"
+    },
+    "minutes": null,
+    "hours": "9:00–17:00",
+    "fees": "",
+    "address": "藤沢市江の島2丁目",
+    "source": "https://www.fujisawa-kanko.jp/spot/enoshima/17.html",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E6%B1%9F%E3%81%AE%E5%B3%B6%E5%B2%A9%E5%B1%8B%20%E8%97%A4%E6%B2%A2%E5%B8%82%E6%B1%9F%E3%81%AE%E5%B3%B62%E4%B8%81%E7%9B%AE",
+    "photo": "/images/nearby/enoshima-iwaya.webp",
+    "photoSource": "https://www.fujisawa-kanko.jp/spot/enoshima/17.html",
+    "credit": "藤沢市観光公式ホームページ",
+    "caption": {
+      "ja": "江の島岩屋の洞内通路",
+      "en": "Walkway inside the Enoshima Iwaya Caves",
+      "zh": "江之島岩屋洞內通道"
+    },
+    "photoNote": {
+      "ja": "入口へ続く通路から、崖と海の境目を望む。",
+      "en": "Look back at the meeting of cliff and sea from the entrance walkway.",
+      "zh": "在通往入口的步道上回望海水與崖壁交界。"
+    },
+    "operator": {
+      "ja": "藤沢市観光センター（利用案内）",
+      "en": "Fujisawa Tourist Information Center (visitor information)",
+      "zh": "藤澤市觀光中心（參觀資訊）"
+    }
+  }
+]

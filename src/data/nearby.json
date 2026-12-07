@@ -1,0 +1,1180 @@
+[
+  {
+    "slug": "hasedera",
+    "group": "hase",
+    "name": {
+      "ja": "長谷寺",
+      "en": "Hasedera Temple",
+      "zh": "長谷寺"
+    },
+    "station": {
+      "ja": "長谷駅",
+      "en": "Hase Station",
+      "zh": "長谷站"
+    },
+    "intro": {
+      "ja": "観音堂の十一面観音を拝み、見晴台から由比ヶ浜を見下ろす。",
+      "en": "Visit the eleven-headed Kannon in the main hall, then look out over Yuigahama from the terrace.",
+      "zh": "先到觀音堂參拜十一面觀音，再從展望台俯瞰由比濱。"
+    },
+    "tip": {
+      "ja": "池のある下境内から石段を上がり、展望台を最後に回る。",
+      "en": "Start by the lower ponds, climb the stone steps and save the terrace for last.",
+      "zh": "從下方庭園的池塘出發，沿石階上行，最後到展望台。"
+    },
+    "minutes": 5,
+    "hours": "8:00–16:30 (7–3); 8:00–17:00 (4–6)",
+    "fees": "400/200",
+    "address": "鎌倉市長谷3-11-2",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=56",
+    "map": "https://maps.app.goo.gl/ZPn26gbC2gAEDXd3A",
+    "photo": "/images/hasedera.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Hase-dera_Temple%2C_Kamakura%2C_Japan_%2814645090803%29.jpg",
+    "credit": "Wikimedia Commons",
+    "caption": {
+      "ja": "長谷寺の境内",
+      "en": "Hasedera temple grounds",
+      "zh": "長谷寺境內"
+    }
+  },
+  {
+    "slug": "kotoku-in",
+    "group": "hase",
+    "name": {
+      "ja": "高徳院・鎌倉大仏",
+      "en": "Kotoku-in and the Great Buddha",
+      "zh": "高德院與鎌倉大佛"
+    },
+    "station": {
+      "ja": "長谷駅",
+      "en": "Hase Station",
+      "zh": "長谷站"
+    },
+    "intro": {
+      "ja": "青銅の阿弥陀如来坐像は露座。正面と脇で目線や衣の見え方が変わる。",
+      "en": "The bronze Amida sits in the open air. Compare the face and folds of the robe from the front and side.",
+      "zh": "青銅阿彌陀如來坐像露天安坐，從正面與側面觀察神情和衣紋的變化。"
+    },
+    "tip": {
+      "ja": "閉門15分前までに入場。胎内拝観は別料金で受付は16:20まで。",
+      "en": "Enter at least 15 minutes before closing. Interior access costs extra and last admission is 16:20.",
+      "zh": "閉門前15分鐘停止入場。大佛胎內另收費，最後入場為16:20。"
+    },
+    "minutes": 7,
+    "hours": "8:00–17:30 (4–9); 8:00–17:00 (10–3)",
+    "fees": "300/150",
+    "address": "鎌倉市長谷4-2-28",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=23",
+    "map": "https://www.google.com/maps/place/%E9%8E%8C%E5%80%89%E5%A4%A7%E4%BB%8F%E6%AE%BF%E9%AB%98%E5%BE%B3%E9%99%A2/@35.3167039,139.5339649,17z/data=!3m1!4b1!4m5!3m4!1s0x601845f2df49bc05:0x1ec393b02d6bef4c!8m2!3d35.3166995!4d139.5361536?hl=ja&shorturl=1",
+    "photo": "/images/daibutsu.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Kamakura-buddha-2.jpg",
+    "credit": "Wikimedia Commons",
+    "caption": {
+      "ja": "高徳院の青銅の大仏",
+      "en": "The bronze Great Buddha at Kotoku-in",
+      "zh": "高德院青銅大佛"
+    }
+  },
+  {
+    "slug": "yuigahama",
+    "group": "coast",
+    "name": {
+      "ja": "由比ヶ浜海岸",
+      "en": "Yuigahama Beach",
+      "zh": "由比濱海岸"
+    },
+    "station": {
+      "ja": "由比ヶ浜駅",
+      "en": "Yuigahama Station",
+      "zh": "由比濱站"
+    },
+    "intro": {
+      "ja": "稲瀬川と滑川の間に広がる浜。砂浜から相模湾の広がりを感じられる。",
+      "en": "This beach runs between the Inase and Nameri rivers and opens out onto Sagami Bay.",
+      "zh": "海灘位於稻瀨川與滑川之間，面向開闊的相模灣。"
+    },
+    "tip": {
+      "ja": "砂に降りる前に風を見て、強い日は歩道から海を眺める。",
+      "en": "Check the wind before stepping onto the sand. On gusty days, enjoy the water from the promenade.",
+      "zh": "下沙灘前先看看風勢，風大時可留在沿海步道看海。"
+    },
+    "minutes": 5,
+    "hours": "",
+    "fees": "",
+    "address": "鎌倉市由比ガ浜",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=84",
+    "map": "https://www.google.co.jp/maps/place/%E7%94%B1%E6%AF%94%E3%82%AC%E6%B5%9C%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4/@35.3095232,139.5399872,17z/data=!4m8!3m7!1s0x0:0x63de5e5c2bc6b1d!5m2!4m1!1i2!8m2!3d35.3092693!4d139.5422224?hl=ja&shorturl=1",
+    "photo": "/images/yuigahama.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Kamakura_Yuigahama_beach_during_winter_with_strong_wind_%2858597%29.jpg",
+    "credit": "Wikimedia Commons",
+    "caption": {
+      "ja": "冬の由比ヶ浜の砂浜",
+      "en": "Yuigahama’s sandy shore in winter",
+      "zh": "冬天的由比濱沙灘"
+    }
+  },
+  {
+    "slug": "kosokuji",
+    "group": "hase",
+    "name": {
+      "ja": "光則寺",
+      "en": "Kosokuji Temple",
+      "zh": "光則寺"
+    },
+    "station": {
+      "ja": "長谷駅",
+      "en": "Hase Station",
+      "zh": "長谷站"
+    },
+    "intro": {
+      "ja": "日朗が開いた日蓮宗の寺。春は樹齢を重ねたカイドウが庭を彩る。",
+      "en": "Nichiro founded this Nichiren temple. In spring its old flowering crabapple brings color to the garden.",
+      "zh": "這座日蓮宗寺院由日朗開創，春天可在庭園欣賞老海棠開花。"
+    },
+    "tip": {
+      "ja": "まず本堂へ。カイドウや季節の花は通路から眺める。",
+      "en": "Visit the main hall first, then view the crabapple and seasonal flowers from the paths.",
+      "zh": "先到本堂，再沿步道欣賞海棠與當季花木。"
+    },
+    "minutes": 6,
+    "hours": "",
+    "fees": "100/0",
+    "address": "鎌倉市長谷3-9-7",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=22",
+    "map": "https://www.google.com/maps/place/%E6%97%A5%E8%93%AE%E5%AE%97+%E8%A1%8C%E6%99%82%E5%B1%B1%E5%85%89%E5%89%87%E5%AF%BA/@35.3133711,139.5301157,17z/data=!3m1!4b1!4m5!3m4!1s0x601845f46ea334c9:0xc7a9ec84d35946a5!8m2!3d35.3133667!4d139.5323044?hl=ja&shorturl=1",
+    "photo": "/images/nearby/kosokuji.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=22",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "光則寺の朱色の山門",
+      "en": "The red gate of Kosokuji",
+      "zh": "光則寺朱紅山門"
+    }
+  },
+  {
+    "slug": "amanawa-shinmei",
+    "group": "hase",
+    "name": {
+      "ja": "甘縄神明神社",
+      "en": "Amanawa Shinmei Shrine",
+      "zh": "甘繩神明神社"
+    },
+    "station": {
+      "ja": "由比ヶ浜駅",
+      "en": "Yuigahama Station",
+      "zh": "由比濱站"
+    },
+    "intro": {
+      "ja": "長谷の住宅地にある神社。通りから拝殿へ石段を上がると、街の音が遠のく。",
+      "en": "Stone stairs lead from Hase’s residential streets to the shrine’s worship hall.",
+      "zh": "從長谷住宅街沿石階走上拜殿，街上的聲音漸漸遠去。"
+    },
+    "tip": {
+      "ja": "足元を確かめながら上がり、参拝後は石段の上から長谷の屋根を見渡す。",
+      "en": "Take the steps at an easy pace and look out over Hase’s rooftops after paying your respects.",
+      "zh": "慢走石階，參拜後可從階梯上方望見長谷的街屋。"
+    },
+    "minutes": 10,
+    "hours": "",
+    "fees": "D",
+    "address": "鎌倉市長谷1-12-1",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=2",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E7%94%98%E7%B8%84%E7%A5%9E%E6%98%8E%E7%A5%9E%E7%A4%BE%20%E9%8E%8C%E5%80%89%E5%B8%82%E9%95%B7%E8%B0%B71-12-1",
+    "photo": "/images/nearby/amanawa-shinmei.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=2",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "甘縄神明神社の石段",
+      "en": "Stone steps at Amanawa Shinmei Shrine",
+      "zh": "甘繩神明神社石階"
+    }
+  },
+  {
+    "slug": "kokuzodo",
+    "group": "hase",
+    "name": {
+      "ja": "虚空蔵堂",
+      "en": "Kokuzodo Hall",
+      "zh": "虛空藏堂"
+    },
+    "station": {
+      "ja": "長谷駅",
+      "en": "Hase Station",
+      "zh": "長谷站"
+    },
+    "intro": {
+      "ja": "坂ノ下にある小さな堂。虚空蔵菩薩を祀り、坂の途中で静かに手を合わせられる。",
+      "en": "This small roadside hall in Sakanoshita enshrines Kokuzo Bodhisattva.",
+      "zh": "坂之下坡道旁的小堂供奉虛空藏菩薩，適合順路停下參拜。"
+    },
+    "tip": {
+      "ja": "坂ノ下から極楽寺方面に歩く途中で立ち寄る。入口付近では車の通行に注意。",
+      "en": "Stop on the walk from Sakanoshita to Gokurakuji, and watch for traffic around the entrance.",
+      "zh": "從坂之下步行往極樂寺途中順訪，入口附近請留意車輛。"
+    },
+    "minutes": 7,
+    "hours": "",
+    "fees": "",
+    "address": "鎌倉市坂ノ下18-28",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=25",
+    "map": "https://maps.app.goo.gl/gSbZ4epR3DKBAukv6",
+    "photo": "/images/nearby/kokuzodo.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=25",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "坂ノ下の虚空蔵堂",
+      "en": "Kokuzodo Hall in Sakanoshita",
+      "zh": "坂之下虛空藏堂"
+    }
+  },
+  {
+    "slug": "gokurakuji",
+    "group": "hase",
+    "name": {
+      "ja": "極楽寺",
+      "en": "Gokurakuji Temple",
+      "zh": "極樂寺"
+    },
+    "station": {
+      "ja": "極楽寺駅",
+      "en": "Gokurakuji Station",
+      "zh": "極樂寺站"
+    },
+    "intro": {
+      "ja": "忍性ゆかりの真言律宗寺院。茅葺きの山門が谷戸の入口を印象づける。",
+      "en": "This Shingon Ritsu temple is associated with the monk Ninsho. Its thatched gate marks the entrance in the valley.",
+      "zh": "這座真言律宗寺院與忍性有關，谷地入口的茅葺山門格外醒目。"
+    },
+    "tip": {
+      "ja": "山門から本堂へ進み、宝物館も見るなら公開日を先に確認する。",
+      "en": "Walk from the gate to the main hall. Check the treasure museum’s opening days if you plan to go inside.",
+      "zh": "從山門走到本堂，如想參觀寶物館，先查看公開日期。"
+    },
+    "minutes": 2,
+    "hours": "9:00–16:30",
+    "fees": "D",
+    "address": "鎌倉市極楽寺3-6-7",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=26",
+    "map": "https://maps.app.goo.gl/p37JqsquWYc5VKXMA",
+    "photo": "/images/nearby/gokurakuji.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=26",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "花越しに見る極楽寺の屋根",
+      "en": "Gokurakuji’s roof seen through flowers",
+      "zh": "花木後的極樂寺屋頂"
+    }
+  },
+  {
+    "slug": "jojuin",
+    "group": "hase",
+    "name": {
+      "ja": "成就院",
+      "en": "Jojuin Temple",
+      "zh": "成就院"
+    },
+    "station": {
+      "ja": "極楽寺駅",
+      "en": "Gokurakuji Station",
+      "zh": "極樂寺站"
+    },
+    "intro": {
+      "ja": "極楽寺坂の石段の上にある寺。参道の高みから由比ヶ浜の方向が見通せる。",
+      "en": "The temple sits above the Gokurakuji slope, with a view toward Yuigahama from its elevated approach.",
+      "zh": "寺院位在極樂寺坂石階上方，從高處的參道可望向由比濱。"
+    },
+    "tip": {
+      "ja": "極楽寺駅側から上がり、参拝のあと坂ノ下方面へ下りると海を正面に見られる。",
+      "en": "Approach from Gokurakuji Station and descend toward Sakanoshita to face the sea after your visit.",
+      "zh": "從極樂寺站一側上行，參拜後往坂之下方向走下，正面就是海景。"
+    },
+    "minutes": 5,
+    "hours": "8:00–17:00; 16:30 (11/1–3/1)",
+    "fees": "D",
+    "address": "鎌倉市極楽寺1-1-5",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=38",
+    "map": "https://maps.app.goo.gl/n1PiFxRYrEgAFybL7",
+    "photo": "/images/nearby/jojuin.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=38",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "成就院の参道から見た由比ヶ浜",
+      "en": "Yuigahama seen from the Jojuin approach",
+      "zh": "從成就院參道看由比濱"
+    }
+  },
+  {
+    "slug": "shugenji",
+    "group": "hase",
+    "name": {
+      "ja": "収玄寺",
+      "en": "Shugenji Temple",
+      "zh": "收玄寺"
+    },
+    "station": {
+      "ja": "長谷駅",
+      "en": "Hase Station",
+      "zh": "長谷站"
+    },
+    "intro": {
+      "ja": "日蓮を支えた四条金吾の屋敷跡と伝わる小寺。境内には季節の鉢植えが並ぶ。",
+      "en": "This small temple is traditionally identified with the home of Shijo Kingo, a supporter of Nichiren. Seasonal potted plants line the precinct.",
+      "zh": "相傳此地是日蓮信徒四條金吾的宅邸舊址，寺內可見當季盆栽。"
+    },
+    "tip": {
+      "ja": "長谷駅から大仏へ向かう前に立ち寄り、境内を短く一周する。",
+      "en": "Stop just after leaving Hase Station and make a short circuit before continuing to the Great Buddha.",
+      "zh": "離開長谷站後先在寺內走一圈，再繼續前往鎌倉大佛。"
+    },
+    "minutes": 1,
+    "hours": "~7:00–17:00",
+    "fees": "D",
+    "address": "鎌倉市長谷2-15-12",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=33",
+    "map": "https://maps.app.goo.gl/h8Xxk7y5iY8WfLAp8",
+    "photo": "/images/nearby/shugenji.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=33",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "長谷の収玄寺の入口",
+      "en": "Entrance to Shugenji in Hase",
+      "zh": "長谷收玄寺入口"
+    }
+  },
+  {
+    "slug": "kaizoji",
+    "group": "valley",
+    "name": {
+      "ja": "海蔵寺",
+      "en": "Kaizoji Temple",
+      "zh": "海藏寺"
+    },
+    "station": {
+      "ja": "鎌倉駅西口",
+      "en": "Kamakura Station, west exit",
+      "zh": "鎌倉站西口"
+    },
+    "intro": {
+      "ja": "扇ガ谷の奥にある臨済宗の寺。岩壁と水が谷戸の地形を伝える。",
+      "en": "This Rinzai temple sits at the far end of Ogigayatsu, where rock faces and water reveal the shape of the valley.",
+      "zh": "這座臨濟宗寺院位於扇谷深處，岩壁與水景展現谷地地形。"
+    },
+    "tip": {
+      "ja": "谷の道を奥まで歩き、本堂周辺から岩壁を眺める。十六ノ井は案内に従って見学する。",
+      "en": "Follow the road to the end of the valley and look at the rock face near the main hall. Follow the signs for the sixteen wells.",
+      "zh": "沿谷地道路走到底，從本堂附近看岩壁，再依指示參觀十六井。"
+    },
+    "minutes": 20,
+    "hours": "9:30–16:00",
+    "fees": "100",
+    "address": "鎌倉市扇ガ谷4-18-8",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=14",
+    "map": "https://www.google.com/maps/place/%E6%89%87%E8%B0%B7%E5%B1%B1+%E6%B5%B7%E8%94%B5%E5%AF%BA/@35.3289394,139.5431063,17z/data=!3m1!4b1!4m5!3m4!1s0x601845970502539d:0x1a626149d769a8fb!8m2!3d35.328935!4d139.545295?hl=ja&shorturl=1",
+    "photo": "/images/nearby/kaizoji.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=14",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "海蔵寺の入口と紅葉",
+      "en": "Entrance to Kaizoji with autumn foliage",
+      "zh": "海藏寺入口與秋葉"
+    }
+  },
+  {
+    "slug": "kuzuharaoka",
+    "group": "valley",
+    "name": {
+      "ja": "葛原岡神社",
+      "en": "Kuzuharaoka Shrine",
+      "zh": "葛原岡神社"
+    },
+    "station": {
+      "ja": "鎌倉駅西口",
+      "en": "Kamakura Station, west exit",
+      "zh": "鎌倉站西口"
+    },
+    "intro": {
+      "ja": "源氏山の高台にある神社。日野俊基を祀り、境内に縁結び石がある。",
+      "en": "The shrine on Genjiyama honors Hino Toshimoto and has stones associated with matchmaking.",
+      "zh": "神社位於源氏山高處，祭祀日野俊基，境內有祈求姻緣的結緣石。"
+    },
+    "tip": {
+      "ja": "源氏山の園路と組み合わせる。雨の翌日は舗装路を選ぶと歩きやすい。",
+      "en": "Pair the shrine with the paths on Genjiyama. Paved approaches are easier the day after rain.",
+      "zh": "可搭配源氏山園路散步。雨後宜選鋪面道路上山。"
+    },
+    "minutes": 30,
+    "hours": "8:30–16:30 (office)",
+    "fees": "D",
+    "address": "鎌倉市梶原5-9-1",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=18",
+    "map": "https://www.google.com/maps/place/%E8%91%9B%E5%8E%9F%E5%B2%A1%E7%A5%9E%E7%A4%BE/@35.3290259,139.5402577,17z/data=!3m1!4b1!4m5!3m4!1s0x6018459a7645eb39:0x35a5632064e3c369!8m2!3d35.3290215!4d139.5424464?hl=ja&shorturl=1",
+    "photo": "/images/nearby/kuzuharaoka.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=18",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "葛原岡神社の鳥居と銀杏",
+      "en": "Torii gate and ginkgo at Kuzuharaoka Shrine",
+      "zh": "葛原岡神社鳥居與銀杏"
+    }
+  },
+  {
+    "slug": "sasuke-inari",
+    "group": "valley",
+    "name": {
+      "ja": "佐助稲荷神社",
+      "en": "Sasuke Inari Shrine",
+      "zh": "佐助稻荷神社"
+    },
+    "station": {
+      "ja": "鎌倉駅西口",
+      "en": "Kamakura Station, west exit",
+      "zh": "鎌倉站西口"
+    },
+    "intro": {
+      "ja": "谷の斜面に赤い鳥居が連なり、拝殿の周りには白い狐像が並ぶ。",
+      "en": "Red torii gates climb the wooded slope, and white fox figures cluster around the worship hall.",
+      "zh": "朱紅鳥居沿谷地斜坡排列，拜殿周圍可見許多白色狐狸像。"
+    },
+    "tip": {
+      "ja": "住宅街を抜けて鳥居の列を上る。濡れた石段では歩幅を小さくする。",
+      "en": "Walk through the residential streets and climb through the gates. Take short steps when the stone is wet.",
+      "zh": "穿過住宅街後沿鳥居上行，石階濕滑時請放慢腳步。"
+    },
+    "minutes": 20,
+    "hours": "",
+    "fees": "D",
+    "address": "鎌倉市佐助2-22-12",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=31",
+    "map": "https://maps.app.goo.gl/9jqxX6CWfZedDKvN9",
+    "photo": "/images/nearby/sasuke-inari.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=31",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "佐助稲荷神社の赤い幟と狐像",
+      "en": "Red banners and fox figures at Sasuke Inari Shrine",
+      "zh": "佐助稻荷神社的紅旗與狐狸像"
+    }
+  },
+  {
+    "slug": "zeni-arai-benten",
+    "group": "valley",
+    "name": {
+      "ja": "銭洗弁財天宇賀福神社",
+      "en": "Zeniarai Benten Shrine",
+      "zh": "錢洗辨財天宇賀福神社"
+    },
+    "station": {
+      "ja": "鎌倉駅西口",
+      "en": "Kamakura Station, west exit",
+      "zh": "鎌倉站西口"
+    },
+    "intro": {
+      "ja": "岩をくぐる参道の先に湧水の洞窟があり、ざるでお金を洗う参拝ができる。",
+      "en": "Beyond the rock tunnel, visitors use a basket to rinse coins in the spring cave.",
+      "zh": "穿過岩石隧道後可到湧泉岩洞，用竹籃洗錢祈福。"
+    },
+    "tip": {
+      "ja": "坂を上って洞門へ入り、16:00までを目安に到着する。",
+      "en": "Climb the hill to the rock tunnel and aim to arrive by 16:00.",
+      "zh": "沿坡道上行至岩洞入口，建議在16:00前抵達。"
+    },
+    "minutes": 25,
+    "hours": "8:00–16:30",
+    "fees": "D",
+    "address": "鎌倉市佐助2-25-16",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=48",
+    "map": "https://maps.app.goo.gl/unUpu613yKXsfE3X7",
+    "photo": "/images/nearby/zeni-arai-benten.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=48",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "銭洗弁財天の岩屋",
+      "en": "The rock enclosure at Zeniarai Benten Shrine",
+      "zh": "錢洗辨財天神社的岩洞"
+    }
+  },
+  {
+    "slug": "jufukuji",
+    "group": "valley",
+    "name": {
+      "ja": "寿福寺",
+      "en": "Jufukuji Temple",
+      "zh": "壽福寺"
+    },
+    "station": {
+      "ja": "鎌倉駅西口",
+      "en": "Kamakura Station, west exit",
+      "zh": "鎌倉站西口"
+    },
+    "intro": {
+      "ja": "北条政子が開いた鎌倉五山の寺。木立の下を長い石畳が中門まで続く。",
+      "en": "Hojo Masako founded this temple, one of Kamakura’s Five Great Zen Temples. A stone path runs under the trees to the middle gate.",
+      "zh": "北條政子創建的鎌倉五山之一，林蔭石板路一路通往中門。"
+    },
+    "tip": {
+      "ja": "参道から中門まで歩く。実朝・政子の墓へは案内に従い、境内の公開範囲を守る。",
+      "en": "Walk to the middle gate. Follow signs for the graves of Sanetomo and Masako and respect the limits of public access.",
+      "zh": "先沿參道走到中門。前往實朝與政子的墓時請依指示，遵守開放範圍。"
+    },
+    "minutes": 10,
+    "hours": "",
+    "fees": "D",
+    "address": "鎌倉市扇ガ谷1-17-7",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=34",
+    "map": "https://maps.app.goo.gl/3hERWiobiBAebezA7",
+    "photo": "/images/nearby/jufukuji.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=34",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "寿福寺の参道と門",
+      "en": "Jufukuji’s stone approach and gate",
+      "zh": "壽福寺石板參道與山門"
+    }
+  },
+  {
+    "slug": "jokomyoji",
+    "group": "valley",
+    "name": {
+      "ja": "浄光明寺",
+      "en": "Jokomyoji Temple",
+      "zh": "淨光明寺"
+    },
+    "station": {
+      "ja": "鎌倉駅西口",
+      "en": "Kamakura Station, west exit",
+      "zh": "鎌倉站西口"
+    },
+    "intro": {
+      "ja": "扇ガ谷に建つ真言宗の寺。収蔵庫の阿弥陀三尊などが見どころ。",
+      "en": "This Shingon temple in Ogigayatsu is known for the Amida triad in its collection.",
+      "zh": "這座位於扇谷的真言宗寺院，以收藏的阿彌陀三尊像聞名。"
+    },
+    "tip": {
+      "ja": "阿弥陀堂や収蔵庫を目的にするなら、公開曜日と雨天時の扱いを先に確認する。",
+      "en": "Check opening days and rain closures before visiting for the Amida Hall or collection.",
+      "zh": "若主要想看阿彌陀堂或收藏館，先確認公開日及雨天安排。"
+    },
+    "minutes": 15,
+    "hours": "9:00–16:30",
+    "fees": "300/100 (collection)",
+    "address": "鎌倉市扇ガ谷2-12-1",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=37",
+    "map": "https://maps.app.goo.gl/ZNAZp1W8yJ69zyFy6",
+    "photo": "/images/nearby/jokomyoji.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=37",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "浄光明寺の境内と堂宇",
+      "en": "Buildings and grounds at Jokomyoji",
+      "zh": "淨光明寺的堂宇與境內景觀"
+    }
+  },
+  {
+    "slug": "tsurugaoka-hachimangu",
+    "group": "center",
+    "name": {
+      "ja": "鶴岡八幡宮",
+      "en": "Tsurugaoka Hachimangu Shrine",
+      "zh": "鶴岡八幡宮"
+    },
+    "station": {
+      "ja": "鎌倉駅東口",
+      "en": "Kamakura Station, east exit",
+      "zh": "鎌倉站東口"
+    },
+    "intro": {
+      "ja": "源頼朝ゆかりの社。段葛から境内へ入り、舞殿と石段を経て本宮へ進める。",
+      "en": "The shrine is associated with Minamoto no Yoritomo. The raised avenue leads to the dance pavilion and steps to the main shrine.",
+      "zh": "這座神社與源賴朝有關，可從段葛步入，經舞殿和石階到本宮。"
+    },
+    "tip": {
+      "ja": "駅から若宮大路を歩き、帰りは源平池に寄って小町通り方面へ。",
+      "en": "Walk up Wakamiya Oji from the station and stop by the ponds before returning toward Komachi Street.",
+      "zh": "從車站走若宮大路，回程可先去源平池，再往小町通。"
+    },
+    "minutes": 10,
+    "hours": "6:00–20:00 (gate)",
+    "fees": "",
+    "address": "鎌倉市雪ノ下2-1-31",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=54",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E9%B6%B4%E5%B2%A1%E5%85%AB%E5%B9%A1%E5%AE%AE%20%E9%8E%8C%E5%80%89%E5%B8%82%E9%9B%AA%E3%83%8E%E4%B8%8B2-1-31",
+    "photo": "/images/nearby/tsurugaoka-hachimangu.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=54",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "鶴岡八幡宮の楼門",
+      "en": "The upper gate of Tsurugaoka Hachimangu",
+      "zh": "鶴岡八幡宮樓門"
+    }
+  },
+  {
+    "slug": "daigyoji",
+    "group": "center",
+    "name": {
+      "ja": "大巧寺",
+      "en": "Daigyoji Temple",
+      "zh": "大巧寺"
+    },
+    "station": {
+      "ja": "鎌倉駅東口",
+      "en": "Kamakura Station, east exit",
+      "zh": "鎌倉站東口"
+    },
+    "intro": {
+      "ja": "「おんめさま」と親しまれる安産祈願の寺。境内の小径に季節の草花が並ぶ。",
+      "en": "This temple, known locally as Onme-sama, is visited to pray for safe childbirth. Seasonal plants line the compact paths.",
+      "zh": "當地人稱這座祈求安產的寺院為「Onme-sama」，小徑旁種有當季花草。"
+    },
+    "tip": {
+      "ja": "鎌倉駅東口からすぐ。若宮大路を北へ歩く前の短い立ち寄りに向く。",
+      "en": "It is steps from the east exit and makes a short stop before heading north along Wakamiya Oji.",
+      "zh": "寺院就在鎌倉站東口附近，北上若宮大路前可順路停留。"
+    },
+    "minutes": 1,
+    "hours": "9:00–17:00",
+    "fees": "D",
+    "address": "鎌倉市小町1-9-28",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=50",
+    "map": "https://maps.app.goo.gl/1QGoaadPntuzxZiT8",
+    "photo": "/images/nearby/daigyoji.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=50",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "大巧寺の入口と寺号碑",
+      "en": "Entrance and stone name marker at Daigyoji",
+      "zh": "大巧寺入口與寺名石碑"
+    }
+  },
+  {
+    "slug": "hongakuji",
+    "group": "center",
+    "name": {
+      "ja": "本覚寺",
+      "en": "Hongakuji Temple",
+      "zh": "本覺寺"
+    },
+    "station": {
+      "ja": "鎌倉駅東口",
+      "en": "Kamakura Station, east exit",
+      "zh": "鎌倉站東口"
+    },
+    "intro": {
+      "ja": "日蓮宗の寺で、鎌倉江の島七福神の夷神が祀られている。",
+      "en": "This Nichiren temple enshrines Ebisu, one of the Kamakura and Enoshima Seven Lucky Gods.",
+      "zh": "這座日蓮宗寺院供奉惠比壽，為鎌倉江之島七福神之一。"
+    },
+    "tip": {
+      "ja": "仁王門から入り、夷堂を経て本堂へ。時間があれば妙本寺まで足を延ばす。",
+      "en": "Enter through the Nio Gate and visit the Ebisu hall on the way to the main hall. Continue to Myohonji if time allows.",
+      "zh": "從仁王門入內，經惠比壽堂到本堂。時間充裕可接著走到妙本寺。"
+    },
+    "minutes": 5,
+    "hours": "9:00–16:00 (office)",
+    "fees": "D",
+    "address": "鎌倉市小町1-12-12",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=62",
+    "map": "https://maps.app.goo.gl/L56Y3v8LzzRBL2Zm9",
+    "photo": "/images/nearby/hongakuji.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=62",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "本覚寺の夷堂",
+      "en": "Ebisu Hall at Hongakuji",
+      "zh": "本覺寺惠比壽堂"
+    }
+  },
+  {
+    "slug": "myohonji",
+    "group": "center",
+    "name": {
+      "ja": "妙本寺",
+      "en": "Myohonji Temple",
+      "zh": "妙本寺"
+    },
+    "station": {
+      "ja": "鎌倉駅東口",
+      "en": "Kamakura Station, east exit",
+      "zh": "鎌倉站東口"
+    },
+    "intro": {
+      "ja": "比企谷の奥にある日蓮宗寺院。二天門を抜けると大きな祖師堂が現れる。",
+      "en": "This Nichiren temple occupies the back of Hikigayatsu valley. The large founder’s hall comes into view beyond Nitenmon Gate.",
+      "zh": "這座日蓮宗寺院位於比企谷深處，過二天門即可看見宏大的祖師堂。"
+    },
+    "tip": {
+      "ja": "大町の通りから谷に入り、門の前後で眺めが変わるのを楽しむ。",
+      "en": "Leave the Omachi streets for the valley and notice how the view opens up beyond the gate.",
+      "zh": "從大町街道轉入谷地，留意穿過山門前後視野的變化。"
+    },
+    "minutes": 8,
+    "hours": "10:00–16:00 (office)",
+    "fees": "D",
+    "address": "鎌倉市大町1-15-1",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=68",
+    "map": "https://maps.app.goo.gl/UoXquS3mHEt7WV5w7",
+    "photo": "/images/nearby/myohonji.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=68",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "妙本寺の境内に咲く花",
+      "en": "Flowers in the grounds of Myohonji",
+      "zh": "妙本寺境內盛開的花"
+    }
+  },
+  {
+    "slug": "hokaiji",
+    "group": "center",
+    "name": {
+      "ja": "宝戒寺",
+      "en": "Hokaiji Temple",
+      "zh": "寶戒寺"
+    },
+    "station": {
+      "ja": "鎌倉駅東口",
+      "en": "Kamakura Station, east exit",
+      "zh": "鎌倉站東口"
+    },
+    "intro": {
+      "ja": "北条氏ゆかりの寺で、秋には白い萩が咲く。鶴岡八幡宮の東側に位置する。",
+      "en": "The temple is associated with the Hojo clan and is known for white bush clover in autumn. It lies east of Hachimangu.",
+      "zh": "這座與北條氏有淵源的寺院在鶴岡八幡宮東側，秋天可看到白色萩花。"
+    },
+    "tip": {
+      "ja": "八幡宮から東へ歩き、本堂と庭を回ってから小町へ戻る。",
+      "en": "Walk east from Hachimangu, visit the main hall and garden, then return toward Komachi.",
+      "zh": "從八幡宮往東走，參觀本堂與庭園後再折返小町。"
+    },
+    "minutes": 13,
+    "hours": "9:30–16:30 (4–9); 9:30–16:00 (10–3)",
+    "fees": "300/200/100",
+    "address": "鎌倉市小町3-5-22",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=59",
+    "map": "https://maps.app.goo.gl/REPaboCziuYrNgKW9",
+    "photo": "/images/nearby/hokaiji.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=59",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "宝戒寺の堂の木彫り",
+      "en": "Carved wooden detail at Hokaiji",
+      "zh": "寶戒寺殿堂的木雕細部"
+    }
+  },
+  {
+    "slug": "komyoji",
+    "group": "coast",
+    "name": {
+      "ja": "光明寺",
+      "en": "Komyoji Temple",
+      "zh": "光明寺"
+    },
+    "station": {
+      "ja": "光明寺（バス）",
+      "en": "Komyoji bus stop",
+      "zh": "光明寺公車站"
+    },
+    "intro": {
+      "ja": "材木座の浄土宗大本山。山門の大きさが海沿いの寺町の景観をつくる。",
+      "en": "This head temple of the Jodo school is in Zaimokuza. Its monumental gate stands out in the seaside neighborhood.",
+      "zh": "這座位於材木座的淨土宗大本山，以高大的山門構成海邊寺町的醒目地標。"
+    },
+    "tip": {
+      "ja": "鎌倉駅東口から小坪経由の逗子駅行きバスへ。大殿の修理中は開山堂で本尊を拝み、帰りに材木座海岸へ歩く。",
+      "en": "Take the Zushi Station bus via Kotsubo from the east exit. During main hall repairs, visit the founder’s hall to see the principal image, then walk to Zaimokuza Beach.",
+      "zh": "從鎌倉站東口搭經小坪往逗子站的公車。大殿整修期間，請到開山堂參拜本尊，回程可步行到材木座海岸。"
+    },
+    "minutes": 1,
+    "hours": "6:00–17:00 (4/1–10/14); 7:00–16:00 (10/15–3/31)",
+    "fees": "D",
+    "address": "鎌倉市材木座6-17-19",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=24",
+    "map": "https://www.google.com/maps/place/%E5%85%89%E6%98%8E%E5%AF%BA/@35.3097053,139.5151237,14z/data=!4m5!3m4!1s0x60184676bf478eaf:0x6467453910804a47!8m2!3d35.3032302!4d139.5546551?hl=ja&shorturl=1",
+    "photo": "/images/nearby/komyoji.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=24",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "材木座の光明寺の山門",
+      "en": "Komyoji’s gate in Zaimokuza",
+      "zh": "材木座光明寺山門"
+    }
+  },
+  {
+    "slug": "kuhonji",
+    "group": "coast",
+    "name": {
+      "ja": "九品寺",
+      "en": "Kuhonji Temple",
+      "zh": "九品寺"
+    },
+    "station": {
+      "ja": "九品寺（バス）",
+      "en": "Kuhonji bus stop",
+      "zh": "九品寺公車站"
+    },
+    "intro": {
+      "ja": "新田義貞が鎌倉攻めの戦死者を弔うために建てたと伝わる浄土宗寺院。",
+      "en": "Tradition attributes this Jodo temple to Nitta Yoshisada, who is said to have founded it to honor those killed in the attack on Kamakura.",
+      "zh": "相傳新田義貞為弔祭攻打鎌倉時的死者而建了這座淨土宗寺院。"
+    },
+    "tip": {
+      "ja": "鎌倉駅東口からバスを利用し、光明寺と合わせて材木座の寺町を歩く。",
+      "en": "Take the bus from Kamakura’s east exit and pair the temple with Komyoji on a walk through Zaimokuza.",
+      "zh": "從鎌倉站東口搭公車，可與光明寺一起安排為材木座寺町散步。"
+    },
+    "minutes": null,
+    "hours": "9:00–16:00",
+    "fees": "D",
+    "address": "鎌倉市材木座5-13-14",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=19",
+    "map": "https://www.google.com/maps/place/%E4%B9%9D%E5%93%81%E5%AF%BA/@35.3071091,139.5494085,17z/data=!3m1!4b1!4m5!3m4!1s0x601845df11c5ddc1:0x79dc08b20e3bac82!8m2!3d35.3071047!4d139.5515972?hl=ja&shorturl=1",
+    "photo": "/images/nearby/kuhonji.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=19",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "九品寺の本堂",
+      "en": "The main hall at Kuhonji",
+      "zh": "九品寺本堂"
+    }
+  },
+  {
+    "slug": "gosho-jinja",
+    "group": "coast",
+    "name": {
+      "ja": "五所神社",
+      "en": "Gosho Shrine",
+      "zh": "五所神社"
+    },
+    "station": {
+      "ja": "五所神社（バス）",
+      "en": "Gosho Jinja bus stop",
+      "zh": "五所神社公車站"
+    },
+    "intro": {
+      "ja": "材木座の鎮守。夏の例祭では神輿の海上渡御が行われる。",
+      "en": "Zaimokuza’s neighborhood shrine is known for the summer procession in which portable shrines enter the sea.",
+      "zh": "材木座的地方守護神社，以夏季例祭中神轎入海的海上渡御聞名。"
+    },
+    "tip": {
+      "ja": "鎌倉駅東口から臨海学園方面のバスを利用。祭礼を目当てにするなら当年の日程を確認する。",
+      "en": "Take the bus toward Rinkai Gakuen from Kamakura’s east exit. Check this year’s program if coming for the festival.",
+      "zh": "從鎌倉站東口搭往臨海學園方向的公車，若為祭典而來，先查當年日程。"
+    },
+    "minutes": 2,
+    "hours": "",
+    "fees": "D",
+    "address": "鎌倉市材木座2-9-1",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=27",
+    "map": "https://maps.app.goo.gl/d3hWHn72VKZ5ujhb9",
+    "photo": "/images/nearby/gosho-jinja.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=27",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "材木座の五所神社の社殿",
+      "en": "The worship hall of Gosho Shrine in Zaimokuza",
+      "zh": "材木座五所神社拜殿"
+    }
+  },
+  {
+    "slug": "moto-hachiman",
+    "group": "coast",
+    "name": {
+      "ja": "由比若宮（元八幡）",
+      "en": "Yui Wakamiya (Moto Hachiman)",
+      "zh": "由比若宮（元八幡）"
+    },
+    "station": {
+      "ja": "元八幡（バス）",
+      "en": "Moto Hachiman bus stop",
+      "zh": "元八幡公車站"
+    },
+    "intro": {
+      "ja": "鶴岡八幡宮の前身とされる社。材木座の住宅地に八幡信仰の始まりを伝える。",
+      "en": "This neighborhood shrine in Zaimokuza is regarded as the predecessor of Tsurugaoka Hachimangu.",
+      "zh": "這座位於材木座住宅區的小神社，被視為鶴岡八幡宮的前身。"
+    },
+    "tip": {
+      "ja": "鎌倉駅東口から九品寺方面のバスを利用。歩く場合は駅から約15分。",
+      "en": "Take a bus toward Kuhonji from Kamakura’s east exit, or walk about 15 minutes from the station.",
+      "zh": "從鎌倉站東口搭往九品寺方向的公車，步行則約15分鐘。"
+    },
+    "minutes": 1,
+    "hours": "",
+    "fees": "D",
+    "address": "鎌倉市材木座1-7",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=72",
+    "map": "https://maps.app.goo.gl/qeWQ5DKj67YVLZMu8",
+    "photo": "/images/nearby/moto-hachiman.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=72",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "由比若宮の参道と鳥居",
+      "en": "The approach and torii at Yui Wakamiya",
+      "zh": "由比若宮參道與鳥居"
+    }
+  },
+  {
+    "slug": "zaimokuza-beach",
+    "group": "coast",
+    "name": {
+      "ja": "材木座海岸",
+      "en": "Zaimokuza Beach",
+      "zh": "材木座海岸"
+    },
+    "station": {
+      "ja": "材木座（バス）",
+      "en": "Zaimokuza bus stop",
+      "zh": "材木座公車站"
+    },
+    "intro": {
+      "ja": "滑川の東側に広がる相模湾の浜。光明寺と合わせると海辺と寺町を一度に歩ける。",
+      "en": "This Sagami Bay beach stretches east of the Nameri River. Pair it with Komyoji to see both the shore and temple neighborhood.",
+      "zh": "海灘位於滑川東側，面向相模灣，適合與光明寺串成海岸和寺町散步。"
+    },
+    "tip": {
+      "ja": "鎌倉駅東口からバスで材木座へ。海水浴をする日は開設期間と遊泳表示を確認する。",
+      "en": "Take the bus from Kamakura’s east exit. Before swimming, check beach season dates and posted conditions.",
+      "zh": "從鎌倉站東口搭公車到材木座。若打算下水，請確認開放期間與現場標示。"
+    },
+    "minutes": 2,
+    "hours": "",
+    "fees": "",
+    "address": "鎌倉市材木座海岸",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=80",
+    "map": "https://www.google.co.jp/maps?hl=ja&ie=UTF8&ll=35.307167,139.547417&spn=0.004089,0.009506&t=m&z=17&brcurrent=3,0x601845de26899947:0xaad8801ccee0f0ce,1&source=embed",
+    "photo": "/images/nearby/zaimokuza-beach.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=80",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "夏の材木座海岸",
+      "en": "Zaimokuza Beach in summer",
+      "zh": "夏季的材木座海岸"
+    }
+  },
+  {
+    "slug": "koyurugi",
+    "group": "coast",
+    "name": {
+      "ja": "小動神社",
+      "en": "Koyurugi Shrine",
+      "zh": "小動神社"
+    },
+    "station": {
+      "ja": "腰越駅",
+      "en": "Koshigoe Station",
+      "zh": "腰越站"
+    },
+    "intro": {
+      "ja": "腰越の岬に鎮座する神社。境内の展望場所から腰越漁港と江の島を望める。",
+      "en": "This shrine stands on a headland above Koshigoe, with a viewpoint over the fishing harbor and toward Enoshima.",
+      "zh": "神社坐落在腰越岬角，從境內展望處可看腰越漁港與江之島。"
+    },
+    "tip": {
+      "ja": "腰越駅から港の方向へ。参拝してから展望場所へ進み、同じ入口へ戻る。",
+      "en": "Head toward the harbor from Koshigoe Station, visit the shrine and viewpoint, then return to the entrance.",
+      "zh": "由腰越站朝漁港走，參拜後前往展望處，再由原入口折返。"
+    },
+    "minutes": 6,
+    "hours": "",
+    "fees": "D",
+    "address": "鎌倉市腰越2-9-12",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=29",
+    "map": "https://maps.app.goo.gl/P2RA6sDwxRwDKQJ6A",
+    "photo": "/images/nearby/koyurugi.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=29",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "腰越の小動神社の社殿",
+      "en": "The worship hall of Koyurugi Shrine in Koshigoe",
+      "zh": "腰越小動神社拜殿"
+    }
+  },
+  {
+    "slug": "manpukuji",
+    "group": "coast",
+    "name": {
+      "ja": "満福寺",
+      "en": "Manpukuji Temple",
+      "zh": "滿福寺"
+    },
+    "station": {
+      "ja": "腰越駅",
+      "en": "Koshigoe Station",
+      "zh": "腰越站"
+    },
+    "intro": {
+      "ja": "源義経が腰越状を書いたと伝わる寺。境内の由緒と本堂展示を合わせて見ると背景が分かる。",
+      "en": "Minamoto no Yoshitsune is said to have written the Koshigoe Letter here. The site and main hall displays give context to that story.",
+      "zh": "相傳源義經在此寫下《腰越狀》，可結合本堂展覽了解這段歷史。"
+    },
+    "tip": {
+      "ja": "腰越駅から寺へ上がり、本堂展示室に入る場合は別料金を用意する。",
+      "en": "Walk up from Koshigoe Station and allow for a separate charge if visiting the main hall exhibition.",
+      "zh": "從腰越站上行前往寺院，參觀本堂展覽室需另付費。"
+    },
+    "minutes": 4,
+    "hours": "9:00–17:00",
+    "fees": "D",
+    "address": "鎌倉市腰越2-4-8",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=64",
+    "map": "https://maps.app.goo.gl/ZRp3FgmtqDy8XXEh6",
+    "photo": "/images/nearby/manpukuji.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=64",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "満福寺の本堂",
+      "en": "The main hall of Manpukuji",
+      "zh": "滿福寺本堂"
+    }
+  },
+  {
+    "slug": "engakuji",
+    "group": "north",
+    "name": {
+      "ja": "円覚寺",
+      "en": "Engakuji Temple",
+      "zh": "圓覺寺"
+    },
+    "station": {
+      "ja": "北鎌倉駅",
+      "en": "Kita-Kamakura Station",
+      "zh": "北鎌倉站"
+    },
+    "intro": {
+      "ja": "北条時宗が建立した禅寺。山門から仏殿へ、谷に沿って伽藍が続く。",
+      "en": "Hojo Tokimune founded this Zen temple. Its buildings follow the valley from the main gate to the Buddha Hall.",
+      "zh": "北條時宗創建的禪寺，從山門到佛殿，伽藍沿谷地展開。"
+    },
+    "tip": {
+      "ja": "駅前から総門へ。仏殿を先に見て、余裕があれば石段を上がって洪鐘を回る。",
+      "en": "Enter near the station, visit the Buddha Hall first and climb to the great bell if time allows.",
+      "zh": "從站前步入總門，先看佛殿，有餘裕再沿階梯去看洪鐘。"
+    },
+    "minutes": 1,
+    "hours": "8:30–17:00 (3–11); 8:30–16:30 (12–2)",
+    "fees": "500/200",
+    "address": "鎌倉市山ノ内409",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=9",
+    "map": "https://www.google.com/maps/place/%E5%86%86%E8%A6%9A%E5%AF%BA/@35.337754,139.5457971,17z/data=!3m1!4b1!4m5!3m4!1s0x6018459f6eca448d:0x10c24fb2ce7ae52f!8m2!3d35.3377496!4d139.5479858?hl=ja&shorturl=1",
+    "photo": "/images/nearby/engakuji.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=9",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "円覚寺の堂内",
+      "en": "Inside a hall at Engakuji",
+      "zh": "圓覺寺殿堂內部"
+    }
+  },
+  {
+    "slug": "kenchoji",
+    "group": "north",
+    "name": {
+      "ja": "建長寺",
+      "en": "Kenchoji Temple",
+      "zh": "建長寺"
+    },
+    "station": {
+      "ja": "北鎌倉駅",
+      "en": "Kita-Kamakura Station",
+      "zh": "北鎌倉站"
+    },
+    "intro": {
+      "ja": "鎌倉五山第一の禅寺。三門、仏殿、法堂が奥へと連なる。",
+      "en": "The first of Kamakura’s Five Great Zen Temples has a sequence of main gate, Buddha Hall and Dharma Hall.",
+      "zh": "鎌倉五山之首，三門、佛殿與法堂沿中軸向內排列。"
+    },
+    "tip": {
+      "ja": "伽藍を順に見学し、半僧坊まで行くなら石段の往復時間を見込む。",
+      "en": "Visit the main buildings in sequence and allow extra time for the steps to Hansobo and back.",
+      "zh": "依序參觀主要殿堂，如要繼續走到半僧坊，請預留石階往返時間。"
+    },
+    "minutes": 15,
+    "hours": "8:30–16:30",
+    "fees": "500/200",
+    "address": "鎌倉市山ノ内8",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=20",
+    "map": "https://www.google.com/maps/place/%E5%BB%BA%E9%95%B7%E5%AF%BA/@35.3320288,139.55308,17z/data=!3m1!4b1!4m5!3m4!1s0x601845bbba7c302b:0xab02a71d8991e72!8m2!3d35.3320244!4d139.5552687?hl=ja&shorturl=1",
+    "photo": "/images/nearby/kenchoji.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=20",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "建長寺の伽藍と参道",
+      "en": "The approach through Kenchoji’s buildings",
+      "zh": "建長寺伽藍與參道"
+    }
+  },
+  {
+    "slug": "jochiji",
+    "group": "north",
+    "name": {
+      "ja": "浄智寺",
+      "en": "Jochiji Temple",
+      "zh": "淨智寺"
+    },
+    "station": {
+      "ja": "北鎌倉駅",
+      "en": "Kita-Kamakura Station",
+      "zh": "北鎌倉站"
+    },
+    "intro": {
+      "ja": "鎌倉五山の禅寺。苔をまとった石段の上に鐘楼門があり、奥には布袋像がある。",
+      "en": "At this Zen temple, mossy steps lead to a bell gate and a Hotei figure stands farther inside.",
+      "zh": "這座鎌倉五山禪寺有長滿青苔的石階，階上是鐘樓門，深處則有布袋像。"
+    },
+    "tip": {
+      "ja": "鐘楼門から順路をたどり、岩の多い奥の小径では足元を見る。",
+      "en": "Follow the circuit from the bell gate and watch your footing on the rocky inner path.",
+      "zh": "從鐘樓門沿參觀路線走，深入岩石較多的小徑時留意腳下。"
+    },
+    "minutes": 8,
+    "hours": "9:00–16:30",
+    "fees": "300/100",
+    "address": "鎌倉市山ノ内1402",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=39",
+    "map": "https://maps.app.goo.gl/j7TxhKRuxtmoEJU29",
+    "photo": "/images/nearby/jochiji.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=39",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "浄智寺の石段と鐘楼門",
+      "en": "Stone steps and bell gate at Jochiji",
+      "zh": "淨智寺石階與鐘樓門"
+    }
+  },
+  {
+    "slug": "meigetsuin",
+    "group": "north",
+    "name": {
+      "ja": "明月院",
+      "en": "Meigetsuin Temple",
+      "zh": "明月院"
+    },
+    "station": {
+      "ja": "北鎌倉駅",
+      "en": "Kita-Kamakura Station",
+      "zh": "北鎌倉站"
+    },
+    "intro": {
+      "ja": "青いアジサイで知られる禅寺。本堂の丸窓も季節ごとに庭の表情を伝える。",
+      "en": "This Zen temple is known for blue hydrangeas and a round window that frames the garden through the seasons.",
+      "zh": "這座禪寺以藍色繡球花聞名，本堂圓窗框住庭園的四季景致。"
+    },
+    "tip": {
+      "ja": "アジサイの時期は朝から回る。後庭園の公開は当日の案内を確認する。",
+      "en": "Start early in hydrangea season and check the day’s signs for access to the rear garden.",
+      "zh": "繡球花季宜提早到訪，後庭園開放情況請看當日公告。"
+    },
+    "minutes": 10,
+    "hours": "9:00–16:00",
+    "fees": "500/300",
+    "address": "鎌倉市山ノ内189",
+    "source": "https://www.trip-kamakura.com/facility/detail.php?id=70",
+    "map": "https://maps.app.goo.gl/kwtVxYXHB4iEDt5EA",
+    "photo": "/images/nearby/meigetsuin.webp",
+    "photoSource": "https://www.trip-kamakura.com/facility/detail.php?id=70",
+    "credit": "鎌倉市観光協会",
+    "caption": {
+      "ja": "明月院の庭と花木",
+      "en": "Garden and flowering trees at Meigetsuin",
+      "zh": "明月院庭園與花木"
+    }
+  }
+]

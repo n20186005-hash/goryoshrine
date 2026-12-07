@@ -1,0 +1,494 @@
+{
+  "hasedera": {
+    "history": {
+      "ja": "奈良の長谷寺と同じ木から観音像を彫ったという伝承が残る。鎌倉では斜面に池と堂宇が段状に配置され、上段で海の眺めが開ける。",
+      "en": "Tradition connects its Kannon statue to the same tree as the image at Hasedera in Nara. Here in Kamakura, ponds and halls are arranged up the hillside, with the sea opening into view at the upper level.",
+      "zh": "相傳鎌倉與奈良長谷寺的觀音像取材自同一棵樹。鎌倉長谷寺順著山坡分層配置池塘與殿堂，走上高處才看得見海。"
+    },
+    "observe": {
+      "ja": "見晴台で、寺の下に広がる長谷の屋根と由比ヶ浜を一緒に見渡す。",
+      "en": "From the upper lookout, take in Hase’s tiled roofs and Yuigahama in the same view.",
+      "zh": "在展望台同時俯瞰長谷屋瓦和由比濱。"
+    }
+  },
+  "kotoku-in": {
+    "history": {
+      "ja": "鎌倉時代に造られた青銅の阿弥陀如来坐像。かつて堂内にあった像が現在は露座となり、空を背景に輪郭を見比べられる。",
+      "en": "This bronze Amida dates to the Kamakura period. Once housed in a hall, it now sits outdoors, where clear views from different angles reveal the outline of the casting.",
+      "zh": "鎌倉時代鑄造的青銅阿彌陀佛原本安奉於佛殿內，如今露天安坐，可以天空為背景比較不同角度的造像輪廓。"
+    },
+    "observe": {
+      "ja": "正面で左右の釣り合いを見たら、脇から衣の厚みと膝の張り出しを見比べる。",
+      "en": "Compare the balanced front view with the depth of the robe and the projecting knees from the side.",
+      "zh": "先從正面看造像的對稱，再到側面比較衣褶厚度與膝部輪廓。"
+    }
+  },
+  "yuigahama": {
+    "history": {
+      "ja": "中世の前浜は鎌倉の武士が馬術を鍛えた場所でもあった。いまは稲瀬川と滑川の間の区間を由比ヶ浜と呼ぶ。",
+      "en": "The medieval foreshore was used for military horsemanship. Today Yuigahama refers to the section between the Inase and Nameri rivers.",
+      "zh": "中世紀的前濱曾是鎌倉武士練習馬術的地方，今日的由比濱指稻瀨川與滑川之間的海岸。"
+    },
+    "observe": {
+      "ja": "歩道から滑川の河口を目印にし、その先の材木座との境を見てみる。",
+      "en": "Use the Nameri River mouth to pick out the boundary with Zaimokuza from the promenade.",
+      "zh": "在步道上以滑川河口辨認由比濱與材木座的分界。"
+    }
+  },
+  "kosokuji": {
+    "history": {
+      "ja": "宿屋光則の屋敷に日朗が開いた寺。庭の花だけでなく、日朗の土牢が残る斜面にも寺の来歴が表れている。",
+      "en": "Nichiro established the temple on the former estate of Yadoya Mitsunori. The old hillside confinement cave tells a different part of the site’s history from its flower garden.",
+      "zh": "日朗在宿屋光則的宅地開創此寺。除了庭園花木，山坡上留存的日朗土牢也是理解寺史的線索。"
+    },
+    "observe": {
+      "ja": "本堂前の庭を先に見て、案内に沿って斜面の土牢へ。",
+      "en": "Start in the garden by the main hall, then follow site signs toward the confinement cave.",
+      "zh": "先看本堂前的庭園，再沿現場指示尋找山坡上的土牢。"
+    }
+  },
+  "amanawa-shinmei": {
+    "history": {
+      "ja": "長谷の鎮守として伝わる古社で、天照大神を祀る。住宅地から石段を上がると拝殿が道より一段高い場所に現れる。",
+      "en": "This old neighborhood shrine in Hase enshrines Amaterasu. The stone stair lifts the worship hall above the surrounding residential streets.",
+      "zh": "這座長谷舊社祭祀天照大神，從住宅區沿石階上行，拜殿位於比街道更高的平台。"
+    },
+    "observe": {
+      "ja": "参拝後は階段の上から坂の勾配と長谷の家並みを眺める。",
+      "en": "After visiting the hall, look back from the landing to see the slope and rooftops below.",
+      "zh": "參拜後在階梯頂端回望坡度與長谷街屋。"
+    }
+  },
+  "kokuzodo": {
+    "history": {
+      "ja": "成就院ゆかりの堂で、虚空蔵菩薩を祀る。小さな堂が道路に近く、坂ノ下の生活道路と参拝の場の近さを感じられる。",
+      "en": "Associated with Jojuin, the small hall enshrines Kokuzo Bodhisattva. Its proximity to the street shows how closely the place of worship fits into everyday Sakanoshita.",
+      "zh": "這座與成就院有關的小堂供奉虛空藏菩薩。堂宇緊鄰道路，可看見參拜場所如何融入坂之下的日常街道。"
+    },
+    "observe": {
+      "ja": "入口では車の動きに注意し、通行を妨げない位置から堂の軒を見る。",
+      "en": "Watch for traffic at the entrance and look at the eaves from a position that leaves the road clear.",
+      "zh": "抵達入口先留意車輛，再從不妨礙通行的位置看殿堂屋簷。"
+    }
+  },
+  "gokurakuji": {
+    "history": {
+      "ja": "北条重時が開いた寺に忍性が入り、かつては周囲の谷戸に大きな伽藍や救済施設が広がった。山門の位置から谷の狭さがよく分かる。",
+      "en": "After Hojo Shigetoki founded the temple, Ninsho helped develop a complex that once extended through the valley and included relief facilities. The gate still makes the narrow valley easy to read.",
+      "zh": "北條重時開創寺院後，由忍性主持發展，伽藍與救濟設施曾遍布谷地。站在山門前仍能看出谷地的狹窄。"
+    },
+    "observe": {
+      "ja": "道路を塞がない位置から山門と谷の奥行きを見る。撮影は掲示に従う。",
+      "en": "Look along the valley from near the gate while keeping the road clear, and follow the posted photography rules.",
+      "zh": "在不擋路的位置觀察山門與谷地縱深，拍攝請依現場標示。"
+    }
+  },
+  "jojuin": {
+    "history": {
+      "ja": "空海の修法にちなみ北条泰時が開いたと伝わる。尾根を越える参道の石段から、寺と海との高低差が分かる。",
+      "en": "Tradition links the temple to Hojo Yasutoki and an earlier rite performed by Kukai. The staircase over the ridge reveals how far the temple stands above the shore.",
+      "zh": "相傳北條泰時在空海修法之地建寺。越過山脊的參道石階，能讓人看清寺院與海岸的高低落差。"
+    },
+    "observe": {
+      "ja": "上段の通路で足を止め、階段の先に浜が見える方向へ向く。",
+      "en": "Pause at an upper landing and look down the stairs toward the beach.",
+      "zh": "在高處的平台停下，朝階梯盡頭的海灘望去。"
+    }
+  },
+  "shugenji": {
+    "history": {
+      "ja": "日蓮の支援者だった四条金吾の屋敷跡と伝わる。駅前の限られた敷地に門、本堂、草花が収まっている。",
+      "en": "Tradition places Shijo Kingo’s house here. The gate, hall and seasonal plants occupy a compact plot just off the station street.",
+      "zh": "相傳這裡是曾支持日蓮的四條金吾宅邸舊址。寺門、本堂與花草都聚在車站旁的小小院落裡。"
+    },
+    "observe": {
+      "ja": "門を入ったら本堂と鉢植えの並びを短く見て、大仏通りへ戻る。",
+      "en": "Inside the gate, look at how the hall and potted plants are arranged, then return toward the Great Buddha road.",
+      "zh": "入門後看看本堂與盆栽的配置，再折返通往大佛的道路。"
+    }
+  },
+  "kaizoji": {
+    "history": {
+      "ja": "扇ガ谷の奥に寺があり、岩壁の周りに井戸や湧水の見どころが残る。谷の地形そのものが境内の一部になっている。",
+      "en": "The temple occupies the end of Ogigayatsu, where wells and springs cluster around the rock faces. The shape of the valley is part of the grounds themselves.",
+      "zh": "寺院位於扇谷盡頭，岩壁周圍有水井和湧泉。谷地地形本身就是寺院景觀的一部分。"
+    },
+    "observe": {
+      "ja": "平地の本堂周りを見てから、掲示に従って十六ノ井の岩場へ向かう。",
+      "en": "Look around the level area by the main hall before following signs toward the rock around the sixteen wells.",
+      "zh": "先參觀本堂周圍較平坦的區域，再依指示前往十六井的岩壁。"
+    }
+  },
+  "kuzuharaoka": {
+    "history": {
+      "ja": "日野俊基を祀る神社が源氏山の高いところに立つ。鎌倉の谷の道を上がりきると、木立の中に鳥居が見えてくる。",
+      "en": "The shrine honors Hino Toshimoto on the heights of Genjiyama. After the climb from the city’s valleys, its torii appears among the trees.",
+      "zh": "祭祀日野俊基的神社位於源氏山高處。從鎌倉谷地爬上坡頂，鳥居便在林間出現。"
+    },
+    "observe": {
+      "ja": "鳥居までの坂と、参拝後の園路を別々に考え、日暮れ前に舗装路へ戻る。",
+      "en": "Allow for the climb and the park walk separately, and return to paved roads before dusk.",
+      "zh": "上坡到鳥居和山上散步可分別安排時間，天黑前回到鋪面道路。"
+    }
+  },
+  "sasuke-inari": {
+    "history": {
+      "ja": "頼朝を助けた稲荷の伝承を持つ。狭い谷から斜面へ続く鳥居は、平地の大きな神社とは異なる参道を作っている。",
+      "en": "The shrine has a tradition connecting Inari with aid given to Yoritomo. Its gates rise directly from a narrow valley, shaping a steep approach.",
+      "zh": "神社流傳稻荷神曾幫助源賴朝的故事。鳥居沿狹窄谷地一路爬升，形成有坡度的參道。"
+    },
+    "observe": {
+      "ja": "鳥居を下から見上げると列の奥行きが分かる。石段の中央や出入口は空ける。",
+      "en": "Look uphill through the gates to see their depth while keeping the middle of the stairs and entrances clear.",
+      "zh": "從下往上看鳥居可見排列的縱深，請讓出階梯中央與出入口。"
+    }
+  },
+  "zeni-arai-benten": {
+    "history": {
+      "ja": "源頼朝が湧水で供養したという伝承を持つ。岩を抜く入口と、奥の洞窟に湧く水が信仰と地形を結びつけている。",
+      "en": "Tradition connects the spring with prayers offered by Minamoto no Yoritomo. The tunnel entrance and cave spring tie the act of worship to the terrain.",
+      "zh": "相傳源賴朝曾以此地湧泉供養。穿岩而過的入口與後方洞窟湧泉，讓地形直接成為參拜體驗的一部分。"
+    },
+    "observe": {
+      "ja": "洞門をくぐったら、通路を空けてざると水場の使い方を案内で読む。",
+      "en": "Beyond the tunnel, keep the path clear while checking how the baskets and spring are used.",
+      "zh": "穿過岩門後先看竹籃與湧泉的使用說明，並保持通道暢通。"
+    }
+  },
+  "jufukuji": {
+    "history": {
+      "ja": "北条政子が開いた鎌倉五山の寺。外から見学できる石畳の直線は、参道の両側を囲む木立で一層際立つ。",
+      "en": "Hojo Masako founded this member of Kamakura’s Five Great Zen Temples. Trees emphasize the straight, stone-paved approach that visitors can see from outside.",
+      "zh": "北條政子創建的鎌倉五山寺院。外側開放的石板參道筆直穿過樹林，兩旁林木襯托出道路的縱深。"
+    },
+    "observe": {
+      "ja": "参道の入口で中門までの軸線を見てから歩く。門の先は立入表示に従う。",
+      "en": "Look along the axis to the middle gate before walking in, and follow access signs at the gate.",
+      "zh": "先在參道入口看中門所在的中軸，再沿石板路步行，門後以開放標示為準。"
+    }
+  },
+  "jokomyoji": {
+    "history": {
+      "ja": "北条氏ゆかりの寺で、阿弥陀三尊像を伝える。平地の堂宇と山上の拝観区域で、谷戸を利用した境内構成が見えてくる。",
+      "en": "This temple associated with the Hojo clan preserves an Amida triad. Its lower buildings and upper viewing area reveal how the complex fits the valley.",
+      "zh": "這座與北條氏相關的寺院保存阿彌陀三尊像。從平地堂宇與山上參觀區，可以看出伽藍如何利用谷地地形。"
+    },
+    "observe": {
+      "ja": "山上と収蔵庫を目的にする日は公開日の時間帯から逆算し、先に本堂側を回る。",
+      "en": "Plan around the collection and upper grounds’ published sessions, then begin on the main-hall side.",
+      "zh": "若重點是收藏館與山上區域，先依公開時段安排，再從本堂一側開始。"
+    }
+  },
+  "tsurugaoka-hachimangu": {
+    "history": {
+      "ja": "源頼朝が武家の都の中心に据えた社。若宮大路、舞殿、石段、本宮がつくる軸線は、鎌倉の街路にも続く。",
+      "en": "Yoritomo placed the shrine at the center of his warrior capital. The avenue, dance pavilion, stairs and main shrine form an axis that extends into the city.",
+      "zh": "源賴朝把這座神社置於武家都城的中心。若宮大路、舞殿、石階與本宮構成的中軸一路延伸進鎌倉街道。"
+    },
+    "observe": {
+      "ja": "石段の下で舞殿と楼門の位置関係を確認してから、登って通りを振り返る。",
+      "en": "From below, note the alignment of the pavilion and upper gate. Then climb and look back toward the avenue.",
+      "zh": "先在石階下辨認舞殿與樓門的相對位置，再上行回望大路。"
+    }
+  },
+  "daigyoji": {
+    "history": {
+      "ja": "安産祈願のおんめさまとして親しまれる寺。駅前の小さな境内に短い通路と花壇があり、街歩きの途中で寄りやすい。",
+      "en": "Known locally for prayers for safe childbirth, this temple has short paths and planting beds in a small station-side precinct.",
+      "zh": "當地人常到「Onme-sama」祈求安產。車站旁的小寺院內有短步道與花圃，適合在街區散步時順訪。"
+    },
+    "observe": {
+      "ja": "参拝の列を避け、園路から季節の草花を見る。",
+      "en": "Observe the seasonal planting from the paths without entering the worship queue.",
+      "zh": "從步道欣賞當季花草，並為排隊參拜的遊客留出通道。"
+    }
+  },
+  "hongakuji": {
+    "history": {
+      "ja": "夷堂の恵比寿は鎌倉江の島七福神の一つ。仁王門から入ると、夷堂と本堂が別の役割を持つことが分かる。",
+      "en": "Ebisu here is one of the Kamakura–Enoshima Seven Lucky Gods. Entering through the Nio Gate lets you see how the Ebisu Hall and the main hall serve different purposes.",
+      "zh": "這裡供奉的惠比壽是鎌倉江之島七福神之一。走過仁王門後可辨認惠比壽堂與本堂各自的位置和用途。"
+    },
+    "observe": {
+      "ja": "先に夷堂で手を合わせ、本堂へ渡るときに二つの堂の屋根を見比べる。",
+      "en": "Visit the Ebisu Hall first, then compare the two rooflines on the way to the main hall.",
+      "zh": "先到惠比壽堂參拜，走往本堂時比較兩座堂宇的屋簷。"
+    }
+  },
+  "myohonji": {
+    "history": {
+      "ja": "比企氏の記憶を伝える谷戸の寺。二天門を抜けると祖師堂前の空間が開き、坂の参道との対比が見どころになる。",
+      "en": "This valley temple preserves the memory of the Hiki clan. Beyond Nitenmon Gate the space in front of the founder’s hall opens abruptly after the sloping approach.",
+      "zh": "這座谷地寺院承載比企氏的歷史。走過二天門，從狹長坡道突然進入祖師堂前的開闊空間。"
+    },
+    "observe": {
+      "ja": "二天門の手前と奥で立ち位置を変え、祖師堂の見え方を比べる。",
+      "en": "Compare the view of the founder’s hall from before and after Nitenmon Gate.",
+      "zh": "在二天門前後換兩個站位，比較祖師堂的視角。"
+    }
+  },
+  "hokaiji": {
+    "history": {
+      "ja": "北条氏の旧地と結びつく寺で、秋には白い萩が目を引く。八幡宮の大きな参道から離れ、花の近い庭を歩ける。",
+      "en": "The temple is tied to the former Hojo estate and is known for white bush clover in autumn. Its garden offers a close view of the plants away from Hachimangu’s broad avenue.",
+      "zh": "寺院與北條氏舊址有淵源，秋天以白萩聞名。從八幡宮寬廣的參道轉入此處，可以近距離欣賞庭園花木。"
+    },
+    "observe": {
+      "ja": "本堂周辺では花壇の外から白萩を見て、撮影可否の表示を確かめる。",
+      "en": "View the bush clover from outside the beds and check the signs before taking pictures.",
+      "zh": "從花圃外欣賞白萩，拍照前確認現場標示。"
+    }
+  },
+  "komyoji": {
+    "history": {
+      "ja": "材木座にある浄土宗の大本山。海辺の道から山門の二層の屋根が大きく見え、本尊の参拝は大殿修理中は開山堂へ回る。",
+      "en": "This major Jodo temple stands near the shore. Its two-tier gate dominates the approach, and during main-hall repairs the principal image is worshipped in the founder’s hall.",
+      "zh": "這座淨土宗大本山靠近海岸，參道上能看到高大的雙層山門。大殿整修期間，可到開山堂參拜本尊。"
+    },
+    "observe": {
+      "ja": "山門正面で屋根二層を見てから、工事区域を避けて開山堂へ進む。",
+      "en": "Look at the two roof tiers from in front of the gate, then follow the open route to the founder’s hall.",
+      "zh": "先從山門正面觀察雙層屋頂，再沿開放通道前往開山堂。"
+    }
+  },
+  "kuhonji": {
+    "history": {
+      "ja": "新田義貞が鎌倉攻めの犠牲者を弔ったと伝わる。主要な見どころは本堂で、光明寺へ続く住宅街と合わせて材木座の寺町を実感できる。",
+      "en": "Tradition links the temple to memorial prayers for people killed in Nitta Yoshisada’s attack on Kamakura. See its main hall, then walk the residential streets toward Komyoji.",
+      "zh": "相傳新田義貞在此悼念鎌倉之戰的死者。看過本堂後，沿住宅街走向光明寺，便能串起材木座的寺町風貌。"
+    },
+    "observe": {
+      "ja": "本堂正面を見てから、住宅街の通行を妨げないよう海側へ抜ける。",
+      "en": "Look at the front of the main hall before walking toward the shore, keeping the neighborhood streets clear.",
+      "zh": "看過本堂正面後往海邊走，請讓出住宅巷道的通行空間。"
+    }
+  },
+  "gosho-jinja": {
+    "history": {
+      "ja": "材木座の鎮守で、神輿の海上渡御に地域と海との関係が表れる。普段は住宅地に溶け込む鳥居と社殿を順に見られる。",
+      "en": "The neighborhood shrine’s procession into the sea shows Zaimokuza’s ties to the shore. On ordinary days, the gate and hall sit quietly within the residential district.",
+      "zh": "神轎入海的祭儀展現材木座與海的關係。平日前來，可依序看融入住宅區的鳥居與拜殿。"
+    },
+    "observe": {
+      "ja": "鳥居から拝殿を望み、祭りの時期は神輿の動線を空ける。",
+      "en": "Look toward the hall from the gate and keep the procession route clear during the festival.",
+      "zh": "從鳥居望向拜殿，祭典期間請讓出神轎行進路線。"
+    }
+  },
+  "moto-hachiman": {
+    "history": {
+      "ja": "鶴岡八幡宮の前身とされる社で、今は同宮の境外末社。材木座の小さな境内と雪ノ下の大きな社を巡ると、信仰の移動をたどれる。",
+      "en": "Regarded as the predecessor of Tsurugaoka Hachimangu, it is now an affiliated shrine on a separate site. Visiting both reveals how worship moved from Zaimokuza to Yukinoshita.",
+      "zh": "由比若宮被視為鶴岡八幡宮的前身，現在是其境外末社。走訪材木座小社與雪之下大社，可理解信仰場所的遷移。"
+    },
+    "observe": {
+      "ja": "参道の奥の小さな社殿まで進み、住宅の入口を避けて道へ戻る。",
+      "en": "Walk to the small shrine at the end of the approach, then return without blocking residential entrances.",
+      "zh": "沿參道走到小社殿，折返時避開住宅出入口。"
+    }
+  },
+  "zaimokuza-beach": {
+    "history": {
+      "ja": "滑川から飯島の方向へ延びる浜は、材木座の寺町の前に広がる。由比ヶ浜と続いて見えるため、河口を目印にすると位置が分かりやすい。",
+      "en": "The beach runs from the Nameri River toward Iijima, in front of Zaimokuza’s temple neighborhood. The river mouth helps distinguish it from the continuous-looking shore at Yuigahama.",
+      "zh": "沙灘從滑川朝飯島延伸，位於材木座寺町前方。它與由比濱看似相連，可用河口辨認分界。"
+    },
+    "observe": {
+      "ja": "川側から光明寺の方向へ歩くと、浜と住宅街の距離が分かる。",
+      "en": "Walk from the river side toward Komyoji to see how close the shore is to the neighborhood.",
+      "zh": "從河口一側朝光明寺走，可看出海灘與住宅街相距多近。"
+    }
+  },
+  "koyurugi": {
+    "history": {
+      "ja": "腰越漁港を見下ろす小動岬にある神社。岬の尾根伝いに進むと、社殿前の静けさから、港を見渡す展望へと景色が変わる。",
+      "en": "The shrine occupies Koyurugi’s headland above the fishing harbor. The ridge leads from the quiet worship hall to a wider view across the harbor.",
+      "zh": "神社位於俯瞰腰越漁港的小動岬。沿岬角稜線走，景色會從拜殿轉為開闊的漁港全景。"
+    },
+    "observe": {
+      "ja": "参拝後は展望場所へ。港の入口と沖の江の島を見比べる。",
+      "en": "After visiting the shrine, walk to the lookout and compare the harbor mouth with Enoshima offshore.",
+      "zh": "參拜後到展望處，辨認漁港入口與離岸的江之島。"
+    }
+  },
+  "manpukuji": {
+    "history": {
+      "ja": "源義経の腰越状ゆかりの寺で、腰越にとどまった義経の物語を伝える。展示を訪れると、境内だけでは分からない書状の背景を追える。",
+      "en": "The temple is associated with the Koshigoe Letter and preserves the story of Yoshitsune’s stay in the area. The exhibition puts the letter in context.",
+      "zh": "這座寺院保存源義經滯留腰越及《腰越狀》的故事。參觀展示可以了解書狀的歷史背景。"
+    },
+    "observe": {
+      "ja": "まず本堂前で由緒を読み、展示を見る場合は受付と閉館時刻を確認する。",
+      "en": "Read the site history outside the hall, then check reception and last entry for the exhibition.",
+      "zh": "先在本堂前閱讀沿革，想看展示再確認受理與最後入館時間。"
+    }
+  },
+  "engakuji": {
+    "history": {
+      "ja": "北条時宗が開いた禅寺で、鎌倉五山の一つ。谷に沿う伽藍に対して洪鐘は高所にあり、二つの高さで境内を見られる。",
+      "en": "Founded by Hojo Tokimune, this is one of Kamakura’s Five Great Zen Temples. Halls follow the lower valley while the great bell stands high on the slope.",
+      "zh": "北條時宗開創的禪寺位列鎌倉五山。殿堂順谷地排列，洪鐘則位於坡上，兩段高度各有不同景觀。"
+    },
+    "observe": {
+      "ja": "山門から仏殿を正面に見て、時間があれば高い鐘楼側へも上がる。",
+      "en": "Look toward the Buddha Hall from the main gate, then climb to the bell if time and footing allow.",
+      "zh": "從山門正面看佛殿，有時間再上行到洪鐘所在的坡上。"
+    }
+  },
+  "kenchoji": {
+    "history": {
+      "ja": "鎌倉五山第一の禅寺。三門、仏殿、法堂が連なる正面軸と、奥へ進むほど高くなる地形が見どころ。",
+      "en": "Kamakura’s highest-ranked Five Mountains temple has a formal axis of main gate, Buddha Hall and Dharma Hall, with terrain rising behind the complex.",
+      "zh": "鎌倉五山之首的三門、佛殿與法堂沿中軸排列，伽藍後方的地勢逐漸升高。"
+    },
+    "observe": {
+      "ja": "三門前で軸を確認し、半僧坊に行く場合は下りの時間まで残す。",
+      "en": "Read the main axis from the gate, and include the descent when budgeting time for Hansobo.",
+      "zh": "在三門前確認伽藍中軸，若要走到半僧坊，請把下山時間也算進去。"
+    }
+  },
+  "jochiji": {
+    "history": {
+      "ja": "北条氏が開いた鎌倉五山の禅寺。谷の斜面を使い、石段の上に鐘楼門、奥に岩の小径が続く。",
+      "en": "Founded by the Hojo clan, this Zen temple uses the valley slope to link a stone staircase, bell gate and rocky paths deeper in the grounds.",
+      "zh": "北條氏開創的鎌倉五山禪寺沿谷坡配置，石階上方是鐘樓門，再往內則是岩石小徑。"
+    },
+    "observe": {
+      "ja": "鐘楼門は下段から見上げ、奥では布袋像へ続く順路をたどる。",
+      "en": "Look up at the bell gate from below, then follow the route toward the Hotei figure farther in.",
+      "zh": "先從低處仰望鐘樓門，再依順路走向深處的布袋像。"
+    }
+  },
+  "meigetsuin": {
+    "history": {
+      "ja": "禅寺の本堂には庭を切り取る丸窓がある。初夏の青いアジサイの参道と、窓越しに見る奥庭では季節の見え方が異なる。",
+      "en": "A round opening in the main hall frames the garden. Early-summer blue hydrangeas line the approach, while the window offers a different seasonal composition.",
+      "zh": "本堂圓窗框住後方庭園。初夏參道可看藍色繡球花，透過圓窗則能看到另一種季節景觀。"
+    },
+    "observe": {
+      "ja": "丸窓前に列がある日は通路を空け、庭園の公開範囲も入口で確認する。",
+      "en": "When there is a queue at the round window, leave the passage clear and check which garden areas are open.",
+      "zh": "圓窗前有人排隊時請讓出通道，並在入口確認庭園開放範圍。"
+    }
+  },
+  "inamuragasaki-park": {
+    "history": {
+      "ja": "新田義貞の鎌倉攻めにまつわる渡渉伝説が残る国指定史跡。岬の草地と展望台から、鎌倉の海岸が南西へ曲がる様子を見渡せる。",
+      "en": "This nationally designated historic site preserves a tradition about Nitta Yoshisada’s crossing during his attack on Kamakura. The lawn and lookout show how the shoreline bends southwest.",
+      "zh": "岬角是日本指定史跡，保存新田義貞進攻鎌倉時涉水而過的傳說。從草地與展望台能看出海岸往西南轉彎。"
+    },
+    "observe": {
+      "ja": "国道側から入り、芝生で海岸全体を見てから高い展望台へ向かう。",
+      "en": "Enter from the highway side, survey the shoreline from the lawn and then head to the higher lookout.",
+      "zh": "從國道一側進入，先在草地看整段海岸，再走上較高的展望台。"
+    }
+  },
+  "shichirigahama-beach": {
+    "history": {
+      "ja": "日本の渚百選に選ばれた相模湾の海岸。岬と岬の間に波が入る開けた浜で、国道側からも江の島と富士山の方向を見渡せる。",
+      "en": "Listed among Japan’s 100 notable shores, this open stretch of Sagami Bay receives surf between the headlands. The roadside path has views toward Enoshima and Mount Fuji.",
+      "zh": "這段相模灣海岸名列日本百選海岸，岬角之間迎向海浪，從國道旁的人行道便可望向江之島與富士山。"
+    },
+    "observe": {
+      "ja": "駅から海へ出たら、歩道で波を見て浜へ下りるかを決める。夕方は駅への戻り口を先に確認する。",
+      "en": "At the seafront, assess the surf from the pavement before deciding whether to descend. At dusk, note the way back to the station first.",
+      "zh": "出站到海邊後先在人行道上看浪況，再決定是否下沙灘。傍晚可先確認回車站的路口。"
+    }
+  },
+  "koshigoe-beach": {
+    "history": {
+      "ja": "腰越漁港の東側には小動岬が張り出し、海岸からは働く港と浜の位置関係が分かる。夏の遊泳区域は季節ごとに設けられる。",
+      "en": "Koyurugi Headland projects beside Koshigoe’s fishing harbor. From the beach you can see how the working harbor and sandy shore fit together. The bathing area is seasonal.",
+      "zh": "小動岬伸向腰越漁港旁的海面，從沙灘可看出漁港作業區與海灘的相對位置。游泳區按季節開設。"
+    },
+    "observe": {
+      "ja": "腰越駅側から浜へ入り、漁船の出入口を横切らず、岬は小動神社の参道から訪ねる。",
+      "en": "Enter from the station side, stay out of fishing access lanes and reach the headland via the shrine approach.",
+      "zh": "從車站方向進入海灘，避開漁船出入口；想上岬角可走小動神社參道。"
+    }
+  },
+  "ryukoji": {
+    "history": {
+      "ja": "日蓮が処刑されかけた龍口法難の地とされる。彫刻のある本堂と斜面の木造五重塔を巡ると、参道から境内の高低差が見える。",
+      "en": "The site is associated with the attempted execution of Nichiren. The carved main hall and the wooden pagoda higher on the slope reveal the vertical layout of the temple grounds.",
+      "zh": "相傳日蓮曾在此面臨處刑，也就是龍口法難。從有木雕的本堂走向坡上的五重塔，可看出寺院沿坡配置。"
+    },
+    "observe": {
+      "ja": "山門から本堂へ進み、正面の彫刻を見てから塔のある斜面へ向かう。",
+      "en": "Walk from the gate to the main hall, look at the carving on its front, then head toward the pagoda slope.",
+      "zh": "從山門到本堂，先看正面木雕，再往五重塔所在的坡地。"
+    }
+  },
+  "katase-east-beach": {
+    "history": {
+      "ja": "境川の東側にある遠浅の浜。島へ渡る橋のたもとから、海水浴場と江の島の間の水面を近くに見られる。",
+      "en": "East of the Sakai River, this beach has a shallow nearshore profile. The bridgehead gives a close look at the channel between beach and island.",
+      "zh": "境川東側的海灘近岸較淺，站在通往江之島的橋頭，可以近看海灘與島之間的水面。"
+    },
+    "observe": {
+      "ja": "片瀬江ノ島駅から橋のたもとへ出て東へ。島へ渡る前なら戻りやすい橋寄りで散策する。",
+      "en": "From Katase-Enoshima Station, reach the bridgehead and turn east. Stay near the bridge if continuing to the island afterward.",
+      "zh": "從片瀨江之島站到橋頭後往東。若接著要上島，可先在靠橋的一段散步。"
+    }
+  },
+  "katase-west-beach": {
+    "history": {
+      "ja": "境川河口の西では、片瀬から鵠沼にかけて浜が長く続く。橋の近くと西寄りでは江の島の見える角度が変わる。",
+      "en": "West of the Sakai River mouth, the sand extends from Katase toward Kugenuma. The angle on Enoshima changes as you move away from the bridge.",
+      "zh": "境川河口西側連接片瀨和鵠沼的長沙灘。沿岸往西走，江之島的視角會隨著離橋距離而改變。"
+    },
+    "observe": {
+      "ja": "水族館側から西へ進み、戻り時間に合わせて折り返す。砂を避けたいときは舗装路を選ぶ。",
+      "en": "Head west from the aquarium side and turn back when the time suits your onward plans. Use the paved path to avoid walking on sand.",
+      "zh": "從水族館一側往西走，依後續行程決定折返點。若想避開沙地，可選鋪面步道。"
+    }
+  },
+  "samuel-cocking-garden": {
+    "history": {
+      "ja": "貿易商サムエル・コッキングが1882年に庭園の造成を始めた。現在の展示棟では、ガラス床の下に当時の温室遺構が見える。",
+      "en": "Merchant Samuel Cocking began laying out the garden in 1882. The exhibit building’s glass floor reveals remnants of the original greenhouse.",
+      "zh": "商人塞繆爾·科金在1882年開始建造花園。如今可透過展示館的玻璃地板觀察早期溫室的遺構。"
+    },
+    "observe": {
+      "ja": "庭園に入ったら旧温室の展示を先に見て、植栽の園路と展望灯台へ順に進む。",
+      "en": "See the old greenhouse display first, then follow the garden paths toward the observation tower.",
+      "zh": "入園後先看舊溫室展示，再沿植栽步道前往展望燈塔。"
+    }
+  },
+  "enoshima-sea-candle": {
+    "history": {
+      "ja": "島頂部の展望灯台。地上では細く見える灯台の柱と展望部を見上げ、上では片瀬と七里ヶ浜の岸をつなぐ海岸線をたどれる。",
+      "en": "This observation lighthouse crowns the island. Look up at the narrow shaft and deck from the garden, then trace the shoreline linking Katase and Shichirigahama from above.",
+      "zh": "展望燈塔設在島頂。先從花園仰看細長塔身與展望層，再登高沿視線串起片瀨與七里濱海岸。"
+    },
+    "observe": {
+      "ja": "苑内の入口から灯台の受付へ。展望階では島の橋と片瀬の東西の浜を先に探す。",
+      "en": "Find tower admission inside the garden. On the observation level, start by locating the bridge and the east and west beaches of Katase.",
+      "zh": "入園後前往燈塔受理處，登上展望層可先找連島橋與片瀨的東、西兩片海灘。"
+    }
+  },
+  "chigogafuchi": {
+    "history": {
+      "ja": "島の南西側に波で削られた岩棚が広がる。奥津宮側から下る階段で高さが一気に変わり、遊歩道から岩と外海の境が見える。",
+      "en": "Wave-cut platforms spread below the island’s southwestern walkway. The steps from the shrine side descend sharply, revealing the edge between rock and open sea.",
+      "zh": "島西南側展開被海浪侵蝕的岩棚。從奧津宮一側沿陡階下行，抵達步道就能看見岩面與外海的交界。"
+    },
+    "observe": {
+      "ja": "階段の下では手すりのある通路にとどまり、波が届く岩棚には降りない。",
+      "en": "At the bottom of the stairs, stay on the railed walkway and off any rock shelf reached by waves.",
+      "zh": "下階梯後留在有欄杆的步道，勿走上浪可打到的岩棚。"
+    }
+  },
+  "enoshima-iwaya": {
+    "history": {
+      "ja": "海食でできた二つの洞窟は修行と祈願の場として伝わる。第一岩屋は石像と奥へ続く通路、第二岩屋は龍神伝説が見どころ。",
+      "en": "The two sea caves have a history as places of ascetic practice and prayer. Look for stone images and the passage in the first cave, and the dragon tradition in the second.",
+      "zh": "兩座海蝕洞相傳曾用於修行與祈願。第一岩屋可看石像與深入岩洞的通道，第二岩屋則保留龍神傳說。"
+    },
+    "observe": {
+      "ja": "稚児ヶ淵側の連絡通路を通って入口へ。洞内は床の湿った箇所を見ながら順路に沿う。",
+      "en": "Use the walkway from Chigogafuchi to reach the entrance. Inside, stay on the marked route and watch for wet flooring.",
+      "zh": "從稚兒之淵的連接步道到入口。洞內沿標示路線參觀，注意潮濕地面。"
+    }
+  }
+}

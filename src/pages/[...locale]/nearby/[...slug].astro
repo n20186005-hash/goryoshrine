@@ -1,0 +1,352 @@
+---
+import practical from '../../../data/nearby-practical.json';
+import editorial from '../../../data/nearby-editorial.json';
+import { galleryCaptions } from '../../../data/nearby-gallery';
+import { managementFor } from '../../../data/nearby-management';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { groups, labels, languages, pathFor, enodenWalk, ratings, ratingSampleDate, spots, stay, type Language, type Spot } from '../../../data/nearby';
+
+export function getStaticPaths() {
+  return languages.flatMap((lang) =>
+    [undefined, ...spots].map((spot) => ({
+      params: { locale: lang === 'ja' ? undefined : lang, slug: spot?.slug },
+      props: { lang, spot },
+    })),
+  );
+}
+
+const { lang, spot } = Astro.props as { lang: Language; spot?: Spot };
+const t = labels[lang];
+const home = lang === 'ja' ? '/' : `/${lang}/`;
+const canonicalPath = pathFor(lang, spot?.slug);
+const alternates = languages.map((language) => ({ lang: language, path: pathFor(language, spot?.slug) }));
+const site = Astro.site!;
+const indexUrl = new URL(pathFor(lang), site).href;
+const description = spot ? spot.intro[lang] : t.lead;
+const title = spot ? `${spot.name[lang]} | ${t.index}` : `${t.index} | ${t.home}`;
+const group = spot?.group as keyof typeof groups | undefined;
+const groupName = group ? groups[group][lang] : undefined;
+const groupSpots = spots.filter((entry) => entry.group === group);
+const position = groupSpots.findIndex((entry) => entry.slug === spot?.slug);
+const otherSpots = [...groupSpots.slice(position + 1), ...groupSpots.slice(0, position)].slice(0, 3);
+const related = {
+  'inamuragasaki-park': 'shichirigahama-beach', 'shichirigahama-beach': 'koshigoe-beach',
+  'koshigoe-beach': 'koyurugi', 'katase-east-beach': 'katase-west-beach', 'katase-west-beach': 'samuel-cocking-garden',
+  'samuel-cocking-garden': 'enoshima-sea-candle', 'enoshima-sea-candle': 'chigogafuchi',
+  chigogafuchi: 'enoshima-iwaya', 'enoshima-iwaya': 'chigogafuchi',
+  hasedera: 'kosokuji', 'kotoku-in': 'hasedera', yuigahama: 'zaimokuza-beach', jojuin: 'gokurakuji',
+  'zaimokuza-beach': 'komyoji', komyoji: 'zaimokuza-beach', koyurugi: 'manpukuji', manpukuji: 'koyurugi',
+  'zeni-arai-benten': 'sasuke-inari', 'sasuke-inari': 'zeni-arai-benten', 'moto-hachiman': 'gosho-jinja',
+  'tsurugaoka-hachimangu': 'hokaiji', hongakuji: 'myohonji', engakuji: 'meigetsuin',
+} as Record<string, string>;
+const next = spots.find((entry) => entry.slug === related[spot?.slug ?? '']) ?? otherSpots[0];
+const isKamakuraBeach = ['yuigahama', 'zaimokuza-beach', 'koshigoe-beach'].includes(spot?.slug ?? '');
+const isBeach = isKamakuraBeach || ['katase-east-beach', 'katase-west-beach'].includes(spot?.slug ?? '');
+const isRockyShore = ['chigogafuchi', 'shichirigahama-beach'].includes(spot?.slug ?? '');
+const context = spot ? managementFor(spot, lang) : undefined;
+const detail = spot ? editorial[spot.slug as keyof typeof editorial] : undefined;
+const logistics = spot ? practical[spot.slug as keyof typeof practical] : undefined;
+const phone = logistics && 'phone' in logistics ? logistics.phone : undefined;
+const extraPhoto = spot ? galleryCaptions[spot.slug]?.[lang] : undefined;
+const map = spot ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${spot.name.ja} ${spot.address} 神奈川県`)}` : '';
+const mapLabel = spot ? {
+  ja: `${spot.name.ja}を Google マップで開く`,
+  en: `Find ${spot.name.en} on Google Maps`,
+  zh: `在 Google 地圖查看${spot.name.zh}`,
+}[lang] : '';
+const copy = {
+  ja: { about: (name: string) => `${name}について`, contact: '散策案内', explore: '最初に見るところ', character: '見どころと地形', phone: '現地の問い合わせ', focus: 'じっくり見たいところ', qDuration: '見学にはどれくらい時間を見ておけばよいですか？', more: '運営・公開情報の出典' },
+  en: { about: (name: string) => `About ${name}`, contact: 'Trail information', explore: 'Start here', character: 'Site features', phone: 'Local visitor contact', focus: 'What to look for', qDuration: 'How much time should I set aside for the visit?', more: 'Management and visitor information' },
+  zh: { about: (name: string) => `關於${name}`, contact: '步道導覽', explore: '從這裡開始', character: '景點特色', phone: '現地聯絡方式', focus: '現地觀察重點', qDuration: '遊覽大約要預留多久？', more: '管理與開放資訊來源' },
+}[lang];
+const credit = spot?.credit === '鎌倉市観光協会'
+  ? { ja: '鎌倉市観光協会', en: 'Kamakura Tourism Association', zh: '鎌倉市觀光協會' }[lang]
+  : spot?.credit === '藤沢市観光公式ホームページ'
+    ? { ja: '藤沢市観光公式ホームページ', en: 'Fujisawa Tourism', zh: '藤澤市觀光網站' }[lang]
+    : spot?.credit;
+const sourceLabel = spot?.credit === '藤沢市観光公式ホームページ' ? credit : t.source;
+const station = spot && [spot.station[lang], spot.minutes && t.walk(spot.minutes)].filter(Boolean).join(' · ');
+const rating = spot && ratings[spot.slug];
+const month = { ja: '月', en: '', zh: '月' }[lang];
+const hourQualifiers = { ja: ['社務所・寺務所', '楼門'], en: ['office', 'gate'], zh: ['社務所或寺務所', '樓門'] }[lang];
+const hours = spot?.hours
+  .replaceAll('(office)', `(${hourQualifiers[0]})`)
+  .replaceAll('(gate)', `(${hourQualifiers[1]})`)
+  .replace(/\((\d{1,2})–(\d{1,2})\)/g, (_, start, end) =>
+    lang === 'en'
+      ? `(${new Intl.DateTimeFormat('en', { month: 'short', timeZone: 'UTC' }).format(new Date(Date.UTC(2020, start - 1, 1)))}–${new Intl.DateTimeFormat('en', { month: 'short', timeZone: 'UTC' }).format(new Date(Date.UTC(2020, end - 1, 1)))})`
+      : `(${start}${month}–${end}${month})`)
+  .replace('(4/1–10/14)', lang === 'en' ? '(Apr 1–Oct 14)' : '(4月1日–10月14日)')
+  .replace('(10/15–3/31)', lang === 'en' ? '(Oct 15–Mar 31)' : '(10月15日–3月31日)')
+  .replace('(11/1–3/1)', lang === 'en' ? '(Nov 1–Mar 1)' : '(11月1日–3月1日)');
+const collection = { ja: '収蔵庫・山上', en: 'Collection and upper grounds', zh: '收藏館與山上區域' }[lang];
+const feeLabels = {
+  '400/200': { ja: ['中学生以上', '小学生'], en: ['Junior high and older', 'Elementary pupils'], zh: ['國中以上', '國小學生'] },
+  '300/150': { ja: ['中学生以上', '小学生'], en: ['Junior high and older', 'Elementary pupils'], zh: ['國中以上', '國小學生'] },
+  '100/0': { ja: ['高校生以上', '小・中学生'], en: ['High school and older', 'Elementary and junior high pupils'], zh: ['高中以上', '國小及國中學生'] },
+  '300/200/100': { ja: ['大人', '中学生', '小学生'], en: ['Adults', 'Junior high pupils', 'Elementary pupils'], zh: ['成人', '國中生', '國小學生'] },
+  '500/300': { ja: ['高校生以上', '小・中学生'], en: ['High school and older', 'Elementary and junior high pupils'], zh: ['高中以上', '國小及國中學生'] },
+  '300/100': { ja: ['高校生以上', '中学生以下'], en: ['High school and older', 'Junior high and younger'], zh: ['高中以上', '國中以下'] },
+  '300/100 (collection)': { ja: ['高校生以上', '小・中学生'], en: ['High school and older', 'Elementary and junior high pupils'], zh: ['高中以上', '國小及國中學生'] },
+};
+const fee = spot?.fees;
+const yen = (amount: string) => lang === 'en' ? `¥${amount}` : `${amount}${lang === 'ja' ? '円' : ' 日圓'}`;
+const feeBands = feeLabels[fee as keyof typeof feeLabels]?.[lang] ??
+  (['kenchoji', 'engakuji'].includes(spot?.slug ?? '')
+    ? { ja: ['高校生以上', '小・中学生'], en: ['High school and older', 'Elementary and junior high pupils'], zh: ['高中以上', '國小及國中學生'] }[lang]
+    : [t.adult, t.child]);
+const localFees: Record<string, Record<Language, string>> = {
+  'samuel-cocking-garden': { ja: '通常無料。イベント日の17:00以降の退苑は中学生以上500円、小学生250円。', en: 'Usually free. On event days, exit after 17:00 costs ¥500 for junior high age and up, and ¥250 for elementary pupils.', zh: '一般日免費。活動日 17:00 後離園，國中以上 500 日圓，國小學生 250 日圓。' },
+  'enoshima-sea-candle': { ja: '中学生以上800円、小学生400円。', en: '¥800 for junior high age and up, ¥400 for elementary pupils.', zh: '國中以上 800 日圓，國小學生 400 日圓。' },
+  'enoshima-iwaya': { ja: '中学生以上500円、小学生200円。', en: '¥500 for junior high age and up, ¥200 for elementary pupils.', zh: '國中以上 500 日圓，國小學生 200 日圓。' },
+};
+const ticketSource = ['samuel-cocking-garden', 'enoshima-sea-candle'].includes(spot?.slug ?? '')
+  ? 'https://enoshima-seacandle.com/tickets/' : undefined;
+const freeWalk = isRockyShore || spot?.slug === 'inamuragasaki-park';
+const freeAccess = { ja: '散策無料', en: 'Free to walk', zh: '免費散步' }[lang];
+const price = localFees[spot?.slug ?? '']?.[lang] ?? (freeWalk ? freeAccess : isBeach ? t.beachFee : !fee ? t.price : fee === 'D' ? t.donation
+  : (fee.includes('collection') ? collection + ' · ' : '') + fee.split(' ')[0].split('/').map((amount, index, amounts) =>
+    amounts.length === 1 ? yen(amount) : `${feeBands[index]} ${yen(amount)}`,
+  ).join(' · '));
+const infoSource = {
+  'sasuke-inari': 'https://enokama.jp/spot/1159/',
+  engakuji: 'https://www.engakuji.or.jp/access/',
+  hasedera: 'https://www.hasedera.jp/guide/',
+  'inamuragasaki-park': 'https://www.city.kamakura.kanagawa.jp/koen/p_kaihin.html',
+} as Record<string, string>;
+const dayVisit = {
+  ja: '境内は日中の参拝がおすすめです。ご祈祷や授与所を利用する場合は施設案内をご覧ください。',
+  en: 'Plan a daylight visit. Use the visitor information link if you need shrine or temple office services.',
+  zh: '建議在白天參拜。若要辦理祈禱或洽詢授與品，可從景點資訊連結查閱受理安排。',
+}[lang];
+const groundsHours: Record<string, Record<Language, string>> = {
+  'sasuke-inari': { ja: '拝観自由。石段が見やすい日中の参拝がおすすめです。', en: 'The grounds are open for independent visits. Daylight is best for the stone steps.', zh: '境內可自由參拜。建議白天前往，方便看清石階。' },
+  'inamuragasaki-park': { ja: '日中の公園散策がおすすめです。園路と展望台で海岸を眺められます。', en: 'Plan a daylight walk on the park paths and up to the lookout.', zh: '建議白天走園路並登上展望台觀海。' },
+};
+const opening = groundsHours[spot?.slug ?? '']?.[lang] ?? (isBeach ? t.beachAccess : isRockyShore
+  ? { ja: '日中の散策向け。波が岩場に届くときは海側へ下りないでください。', en: 'Visit in daylight. Stay off the shore when waves reach the rocks.', zh: '適合白天散步。海浪打上岩面時，請勿走下海岸。' }[lang]
+  : spot?.slug === 'enoshima-iwaya'
+    ? { ja: '通常9:00–17:00。季節・海況による営業情報は藤沢市観光案内へ。', en: 'Usually 9:00–17:00. Check Fujisawa Tourism for seasonal hours and sea conditions.', zh: '通常 9:00–17:00。季節及海況造成的開放調整請看藤澤市觀光資訊。' }[lang]
+    : hours || dayVisit);
+const islandWalk = ['chigogafuchi', 'enoshima-iwaya'].includes(spot?.slug ?? '');
+const visitDuration = islandWalk
+  ? { ja: '島内を往復するなら1.5〜2時間を目安に', en: 'Allow roughly 1.5–2 hours including the island walk out and back', zh: '含島上往返步行，建議預留約 1.5 至 2 小時' }[lang]
+  : isBeach
+  ? { ja: '散策30分以上', en: 'Allow 30 minutes or more for a beach walk', zh: '海岸散步建議預留 30 分鐘以上' }[lang]
+  : spot && ['hasedera', 'engakuji', 'kenchoji', 'tsurugaoka-hachimangu'].includes(spot.slug)
+    ? { ja: '見学45–90分を目安に', en: 'Allow roughly 45–90 minutes', zh: '建議預留約 45 至 90 分鐘' }[lang]
+    : { ja: '見学15–40分を目安に', en: 'Allow roughly 15–40 minutes', zh: '建議預留約 15 至 40 分鐘' }[lang];
+const planLabels = { ja: ['滞在の目安', '写真の見どころ', '宿泊の拠点'], en: ['Suggested time', 'Photo subjects', 'Where to stay'], zh: ['建議停留時間', '拍照看點', '住宿區位'] }[lang];
+const photoNote = spot?.photoNote?.[lang] ?? (isBeach
+  ? { ja: '水際から離れた場所で、海岸線と空を一緒に入れると浜の広さが伝わります。', en: 'Stand back from the waterline and include both shoreline and sky to show the beach’s scale.', zh: '退到離水線較遠的位置，將海岸線和天空一起收入畫面，較能呈現沙灘的開闊感。' }[lang]
+  : { ja: '写真の題材は上の実景を参考に。撮影可能な場所から、通路を塞がずに撮りましょう。', en: 'Use the scene shown above for orientation. Photograph only from permitted areas and keep paths clear.', zh: '可用上方實景辨認取景對象。請在允許拍攝的區域取景，並讓出通道。' }[lang]);
+const etiquette = isBeach || isRockyShore ? t.coastQuiet : t.quiet;
+const faqs = spot ? [
+  { q: t.qStation, a: station },
+  { q: t.qHours, a: opening },
+  { q: t.qFees, a: price },
+  { q: t.qHighlight, a: detail?.observe[lang] },
+  { q: copy.qDuration, a: visitDuration },
+  ...(logistics ? [{ q: logistics.question[lang], a: logistics.answer[lang] }] : []),
+  { q: t.qNext, a: [next, ...otherSpots.filter((other) => other !== next)].slice(0, 3).map((other) => other.name[lang]).join(' · ') },
+] : [];
+const canonical = new URL(canonicalPath, site).href;
+const schema = spot
+  ? { '@context': 'https://schema.org', '@type': 'TouristAttraction', name: spot.name[lang], description, url: canonical,
+      image: new URL(spot.photo, site).href, address: { '@type': 'PostalAddress', streetAddress: spot.address, addressRegion: 'Kanagawa', addressCountry: 'JP' }, hasMap: map }
+  : { '@context': 'https://schema.org', '@type': 'CollectionPage', name: t.index, url: canonical, description, inLanguage: lang };
+const crumbs = [
+  { name: t.home, url: new URL(home, site).href },
+  { name: t.index, url: indexUrl },
+  ...(spot ? [{ name: spot.name[lang], url: canonical }] : []),
+];
+const breadcrumbSchema = { '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: crumbs.map((item, index) => ({ '@type': 'ListItem', position: index + 1, name: item.name, item: item.url })),
+};
+---
+
+<BaseLayout lang={lang} title={title} description={description} canonicalPath={canonicalPath} alternates={alternates}
+  ogLocale={{ ja: 'ja_JP', en: 'en_US', zh: 'zh_TW' }[lang]} image={spot?.photo} schema={schema} breadcrumbSchema={breadcrumbSchema}>
+  <header class="border-b hairline">
+    <div class="section-shell flex flex-wrap items-center justify-between gap-4 py-5">
+      <a class="jp-serif text-xl" href={home}>{t.home}</a>
+      <nav aria-label={t.language} class="flex gap-4 text-sm">
+        {alternates.map((alt) => <a href={alt.path} hreflang={alt.lang} lang={alt.lang} aria-current={alt.lang === lang ? 'page' : undefined}
+          class:list={['hover:underline', alt.lang === lang && 'text-vermilion font-bold']}>{{ ja: '日本語', en: 'English', zh: '繁體中文' }[alt.lang]}</a>)}
+      </nav>
+    </div>
+  </header>
+  <main class="section-shell py-12 md:py-20">
+    <nav aria-label={t.index} class="mb-7 flex flex-wrap gap-3 text-sm text-moss">
+      <a class="underline" href={home}>{t.home}</a>
+      {spot && <><span aria-hidden="true">/</span><a class="underline" href={pathFor(lang)}>{t.index}</a></>}
+    </nav>
+
+    {spot ? (
+      <>
+        <div class="grid items-center gap-8 lg:grid-cols-2">
+          <div>
+            <p class="section-kicker">{groupName}</p>
+            <h1 class="section-title">{spot.name[lang]}</h1>
+            <p class="body-copy mt-5">{spot.intro[lang]}</p>
+            <p class="mt-4 text-sm">{t.hours} · {opening}</p>
+            <p class="mt-2 text-sm"><a class="underline" href={rating?.url ?? spot.map}>{rating ? `★ ${rating.score} (${rating.count}) · Tripadvisor · ${ratingSampleDate}` : t.reviewsLink}</a></p>
+            <div class="mt-5 flex flex-wrap items-center gap-3">
+              <a class="inline-block border hairline px-5 py-3 text-sm hover:bg-white/50" href={map}>{mapLabel}</a>
+              <a class="text-sm underline" href="#nearby-guides">{t.nearby}</a>
+            </div>
+          </div>
+          <figure>
+            <img src={spot.photo} alt={spot.caption[lang]} class="aspect-[4/3] w-full object-cover" fetchpriority="high" />
+            <figcaption class="mt-2 text-right text-xs"><a class="underline" href={spot.photoSource}>{t.photo} · {credit}</a><span class="mt-1 block">{spot.caption[lang]}</span></figcaption>
+          </figure>
+        </div>
+
+        <section class="mt-12 space-y-6 border-y hairline bg-white/35 px-5 py-7 sm:px-8">
+          {context && detail && <div id="about">
+            <h2 class="jp-serif text-2xl">{copy.about(spot.name[lang])}</h2>
+            <p class="body-copy mt-3">{context.text}</p>
+            <p class="body-copy mt-3">{detail.history[lang]}</p>
+            <a class="mt-4 inline-block text-sm underline" href={context.source}>{copy.more}</a>
+          </div>}
+          <div class="grid gap-6 md:grid-cols-2">
+            <div>
+              <h2 class="jp-serif text-xl">{copy.explore}</h2>
+              <p class="body-copy mt-3">{spot.intro[lang]}</p>
+            </div>
+            <div>
+              <h2 class="jp-serif text-xl">{t.visit}</h2>
+              <p class="body-copy mt-3">{visitDuration}</p>
+              <p class="body-copy mt-2">{spot.tip[lang]}</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="mt-12">
+          <h2 class="jp-serif text-2xl">{t.facts}</h2>
+          <dl class="mt-4 grid border hairline bg-white/35 sm:grid-cols-2 lg:grid-cols-3">
+            {[
+              [t.address, spot.address, map],
+              [t.station, station],
+              [planLabels[0], visitDuration],
+              [context?.contactOnly ? copy.contact : t.operator, context?.party, context?.source],
+              [t.hours, opening, '#opening'],
+              [t.fees, price, '#admission'],
+              [copy.phone, phone, phone && `tel:+81${phone.slice(1).replaceAll('-', '')}`],
+            ].filter(([, value]) => value).map(([key, value, link]) => <div class="border-b hairline p-4 text-sm">
+              <dt class="font-bold">{key}</dt><dd class="mt-1 leading-relaxed">{link ? <a class="underline" href={link} lang={key === t.address ? 'ja' : undefined}>{value}</a> : value}</dd>
+            </div>)}
+          </dl>
+        </section>
+
+        <div class="mt-12 grid gap-8 border-y hairline py-8 md:grid-cols-3">
+          <section id="opening">
+            <h2 class="jp-serif text-2xl">{t.hours}</h2>
+            <p class="body-copy mt-3">{opening}</p>
+            <a class="mt-3 inline-block text-sm underline" href={infoSource[spot.slug] ?? spot.source}>{infoSource[spot.slug] ? copy.more : sourceLabel}</a>
+          </section>
+          <section id="admission">
+            <h2 class="jp-serif text-2xl">{t.fees}</h2>
+            <p class="body-copy mt-3">{price}</p>
+            <a class="mt-3 inline-block text-sm underline" href={ticketSource ?? spot.source}>{ticketSource ? t.fees : sourceLabel}</a>
+          </section>
+          <section id="getting-there">
+            <h2 class="jp-serif text-2xl">{t.station}</h2>
+            <p class="body-copy mt-3">{station}</p>
+            <a class="mt-3 inline-block text-sm underline" href={map}>{mapLabel}</a>
+          </section>
+        </div>
+
+        <div class="mt-12 grid gap-10 lg:grid-cols-2">
+          <section>
+            <h2 class="jp-serif text-2xl">{copy.character}</h2>
+            <p class="body-copy mt-3">{detail?.observe[lang]}</p>
+          </section>
+          <section>
+            <h2 class="jp-serif text-2xl">{t.route}</h2>
+            <ol class="body-copy mt-3 list-decimal space-y-2 pl-6">
+              <li>{station}</li>
+              <li>{spot.tip[lang]}</li>
+              {next && <li>{t.nearby} · <a class="underline" href={pathFor(lang, next.slug)}>{next.name[lang]}</a></li>}
+            </ol>
+          </section>
+          <section>
+            <h2 class="jp-serif text-2xl">{t.etiquette}</h2>
+            <p class="body-copy mt-3">{etiquette}</p>
+          </section>
+        </div>
+
+        <div class="mt-12 grid gap-8 md:grid-cols-2">
+          <section>
+            <h2 class="jp-serif text-2xl">{planLabels[1]}</h2>
+            <p class="body-copy mt-3">{spot.photoNote?.[lang] ?? `${spot.caption[lang]}${lang === 'en' ? '. ' : '。'}${photoNote}`}</p>
+            {extraPhoto && <figure class="mt-4">
+              <img src={`/images/nearby/${spot.slug}-detail.webp`} alt={extraPhoto} loading="lazy" class="aspect-[4/3] w-full object-cover" />
+              <figcaption class="mt-2 text-xs">{extraPhoto} · <a class="underline" href={spot.source}>{sourceLabel}</a></figcaption>
+            </figure>}
+          </section>
+          {group && <section>
+            <h2 class="jp-serif text-2xl">{planLabels[2]}</h2>
+            <p class="body-copy mt-3">{stay[group][lang]}</p>
+          </section>}
+        </div>
+        <div class="mt-12 grid gap-8 border-y hairline py-8 md:grid-cols-2">
+          <section>
+            <h2 class="jp-serif text-2xl">{t.access}</h2>
+            <p class="body-copy mt-3">{station} · <span lang="ja">{spot.address}</span></p>
+            <a class="mt-2 block text-sm underline" href={spot.source}>{sourceLabel}</a>
+            <a class="mt-3 inline-block underline" href={map}>{mapLabel}</a>
+          </section>
+          <section>
+            <h2 class="jp-serif text-2xl">{t.reviews}</h2>
+            {rating && <p class="body-copy mt-3">★ {rating.score} ({rating.count}) · <a class="underline" href={rating.url}>Tripadvisor · {ratingSampleDate}</a></p>}
+            <a class="mt-3 inline-block underline" href={spot.map}>{t.reviewsLink}</a>
+          </section>
+        </div>
+
+        <section class="mt-12">
+          <h2 class="jp-serif text-2xl">{t.faq}</h2>
+          <div class="mt-4 divide-y divide-ink/15 border-y hairline">
+            {faqs.map(({ q, a }) => <details class="py-4"><summary class="cursor-pointer font-medium">{q}</summary><p class="body-copy mt-2">{a}</p></details>)}
+          </div>
+        </section>
+        <section class="mt-12" id="nearby-guides">
+          <h2 class="jp-serif text-2xl">{t.nearby}</h2>
+          <a class="mt-3 inline-block underline" href={pathFor(lang)}>{t.index}</a>
+          <ul class="mt-5 grid gap-4 md:grid-cols-3">
+            {otherSpots.map((other) => <li><a class="block border hairline p-4 hover:bg-white/60" href={pathFor(lang, other.slug)}>{other.name[lang]}</a></li>)}
+          </ul>
+        </section>
+      </>
+    ) : (
+      <>
+        <h1 class="section-title">{t.index}</h1>
+        <p class="body-copy mt-5 max-w-2xl">{t.lead}</p>
+        {Object.entries(groups).map(([key, names]) => (
+          <section class="mt-12" id={key}>
+            <h2 class="jp-serif text-2xl">{names[lang]}</h2>
+            {key === 'enoden' && <p class="body-copy mt-3 max-w-3xl">{enodenWalk[lang]}</p>}
+            <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {spots.filter((entry) => entry.group === key).map((entry) => (
+                <li><a class="group block h-full overflow-hidden border hairline bg-white/35 hover:bg-white/65" href={pathFor(lang, entry.slug)}>
+                  <img src={entry.photo} alt={entry.caption[lang]} loading="lazy" class="aspect-[5/3] w-full object-cover" />
+                  <div class="p-4">
+                    <h3 class="jp-serif text-xl group-hover:underline">{entry.name[lang]}</h3>
+                    <p class="body-copy mt-2 text-sm">{entry.intro[lang]}</p>
+                  </div>
+                </a></li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </>
+    )}
+  </main>
+  <footer class="bg-ink px-4 py-10 text-white">
+    <div class="section-shell flex flex-wrap items-center justify-between gap-4 text-sm">
+      <a class="jp-serif" href={home}>{t.footer}</a>
+      <a class="underline" href={pathFor(lang)}>{t.index}</a>
+      <span class="text-white/65">© {new Date().getFullYear()} Goryo Shrine Visitor Guide</span>
+    </div>
+  </footer>
+</BaseLayout>

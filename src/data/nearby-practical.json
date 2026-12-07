@@ -1,0 +1,528 @@
+{
+  "hasedera": {
+    "question": {
+      "ja": "観音ミュージアムも同じ拝観券で入れますか？",
+      "en": "Does the temple ticket cover the Kannon Museum?",
+      "zh": "長谷寺門票包含觀音博物館嗎？"
+    },
+    "answer": {
+      "ja": "別料金です。中学生以上500円、小学生200円。受付は9:00〜16:00、閉館は16:30です。",
+      "en": "The museum charges separately, ¥500 for junior-high age and up and ¥200 for elementary pupils. Admission runs from 9:00 to 16:00 and the museum closes at 16:30.",
+      "zh": "博物館另收費，國中以上 500 日圓、國小學生 200 日圓。9:00 至 16:00 受理入館，16:30 閉館。"
+    },
+    "phone": "0467-22-6300"
+  },
+  "kotoku-in": {
+    "question": {
+      "ja": "大仏の中に入るには何時までに着けばよいですか？",
+      "en": "When is the last entry inside the Great Buddha?",
+      "zh": "想進入大佛內部，最晚幾點抵達？"
+    },
+    "answer": {
+      "ja": "胎内の最終入場は16:20、拝観は16:30まで。境内とは別に50円がかかります。",
+      "en": "Last entry to the statue is at 16:20 and it closes at 16:30. The standard interior ticket is ¥50 on top of temple admission.",
+      "zh": "大佛胎內最後入場為 16:20，16:30 結束參觀。一般票另收 50 日圓。"
+    },
+    "phone": "0467-22-0703"
+  },
+  "yuigahama": {
+    "question": {
+      "ja": "由比ヶ浜と材木座は歩いて続けて回れますか？",
+      "en": "Can I walk from Yuigahama to Zaimokuza?",
+      "zh": "可以從由比濱一路走到材木座嗎？"
+    },
+    "answer": {
+      "ja": "はい。滑川の河口を目印に、道路側の歩道で橋を渡ると材木座側へ続きます。",
+      "en": "Yes. Use the bridge on the roadside path at the Nameri River mouth to continue to Zaimokuza.",
+      "zh": "可以。以滑川河口為地標，沿道路側人行道過橋即可到材木座。"
+    },
+    "phone": "0467-61-3884"
+  },
+  "kosokuji": {
+    "question": {
+      "ja": "長谷寺と光則寺はどう組み合わせますか？",
+      "en": "How can I pair Kosokuji with Hasedera?",
+      "zh": "光則寺和長谷寺怎麼安排在一起？"
+    },
+    "answer": {
+      "ja": "長谷駅から徒歩で回れます。光則寺では本堂前の庭と土牢を見て、長谷寺では上段の観音堂と展望台に時間を配分します。",
+      "en": "Walk to both from Hase Station. At Kosokuji, see the garden and confinement cave. At Hasedera, allow time for the upper Kannon Hall and lookout.",
+      "zh": "兩寺都可從長谷站步行抵達。光則寺看本堂前庭與土牢，長谷寺則預留時間上觀音堂和展望台。"
+    },
+    "phone": "0467-22-2077"
+  },
+  "amanawa-shinmei": {
+    "question": {
+      "ja": "鎌倉駅から江ノ電を使わずに行けますか？",
+      "en": "Can I reach the shrine without taking the Enoden?",
+      "zh": "從鎌倉站不用搭江之電也能到嗎？"
+    },
+    "answer": {
+      "ja": "鎌倉駅東口からバスで海岸通りへ。バス停から神社までは徒歩約3分です。",
+      "en": "Take a bus from Kamakura Station’s east exit to Kaigandori. The shrine is about three minutes away on foot.",
+      "zh": "從鎌倉站東口搭公車到海岸通站，下車後步行約 3 分鐘。"
+    }
+  },
+  "kokuzodo": {
+    "question": {
+      "ja": "長谷駅と極楽寺駅のどちらから行けますか？",
+      "en": "Can I approach from either Hase or Gokurakuji Station?",
+      "zh": "可以從長谷站或極樂寺站兩邊走過去嗎？"
+    },
+    "answer": {
+      "ja": "どちらの駅からも徒歩約7分です。坂ノ下から御霊神社と一緒に回るなら長谷駅側が自然です。",
+      "en": "It is about seven minutes from either station. Start at Hase if you are combining the hall with Goryo Shrine in Sakanoshita.",
+      "zh": "從兩站步行都約 7 分鐘。若要與坂之下的御靈神社一起安排，可從長谷站開始。"
+    },
+    "phone": "0467-22-3401"
+  },
+  "gokurakuji": {
+    "question": {
+      "ja": "宝物館は境内と同じ時間に入れますか？",
+      "en": "Does the treasure hall keep the same hours as the grounds?",
+      "zh": "寶物館和寺院境內的開放時間一樣嗎？"
+    },
+    "answer": {
+      "ja": "境内は9:00〜16:30、宝物館の公開時間は10:00〜16:00です。宝物館を主目的にする日は寺の公開案内を見てから向かいます。",
+      "en": "The grounds open from 9:00 to 16:30. The treasure hall has a separate 10:00–16:00 visiting window. Check the temple’s opening notice if it is your main reason to visit.",
+      "zh": "境內開放 9:00 至 16:30，寶物館公開時段為 10:00 至 16:00。若專程看寶物館，請先看寺方的公開公告。"
+    },
+    "phone": "0467-22-3402"
+  },
+  "jojuin": {
+    "question": {
+      "ja": "冬に夕方の海を見に行くなら何時までに着けばよいですか？",
+      "en": "How late can I visit for a winter afternoon sea view?",
+      "zh": "冬天想看傍晚海景，最晚何時抵達？"
+    },
+    "answer": {
+      "ja": "11月1日から3月1日までは16:30閉門です。参拝と石段の往復も見て早めに着きます。",
+      "en": "The gate closes at 16:30 from November 1 through March 1. Arrive early enough for worship and the round trip on the steps.",
+      "zh": "11 月 1 日至 3 月 1 日 16:30 關門。請預留參拜與石階往返時間，提早抵達。"
+    },
+    "phone": "0467-22-3401"
+  },
+  "shugenji": {
+    "question": {
+      "ja": "長谷観音バス停から近いですか？",
+      "en": "Is Shugenji close to the Hase Kannon bus stop?",
+      "zh": "收玄寺離長谷觀音公車站近嗎？"
+    },
+    "answer": {
+      "ja": "徒歩約1分です。長谷寺や大仏へ向かう前に門から本堂前までを短く見られます。",
+      "en": "It is about one minute on foot. You can make a short stop from the gate to the main hall before continuing to Hasedera or the Great Buddha.",
+      "zh": "步行約 1 分鐘。前往長谷寺或大佛前，可先短暫走一趟寺門至本堂前。"
+    },
+    "phone": "0467-25-3238"
+  },
+  "kaizoji": {
+    "question": {
+      "ja": "十六ノ井を見るときは何を目印にしますか？",
+      "en": "How do I find the Sixteen Wells?",
+      "zh": "要怎麼找到十六井？"
+    },
+    "answer": {
+      "ja": "本堂前を見たあと、岩場に向かう現地の案内を探します。石の段差があるので靴底が滑りにくい靴で回ります。",
+      "en": "After the main hall, follow the site signs toward the rocks. Shoes with good grip help on the uneven stone steps.",
+      "zh": "看過本堂前方後，依現場標示前往岩壁。沿路有石階高低差，適合穿止滑鞋。"
+    },
+    "phone": "0467-22-3175"
+  },
+  "kuzuharaoka": {
+    "question": {
+      "ja": "8:30〜16:30は参道の通行時間ですか？",
+      "en": "Do the 8:30–16:30 hours apply to the approach?",
+      "zh": "8:30 至 16:30 是參道的開放時間嗎？"
+    },
+    "answer": {
+      "ja": "社務所の時間です。授与所に用がある日は、駅西口から約30分の上りを見込んで出発します。",
+      "en": "Those are the shrine office hours. Allow about 30 minutes uphill from the west exit when planning an office visit.",
+      "zh": "這是社務所的受理時間。若要到社務所，請預留從車站西口上坡約 30 分鐘。"
+    },
+    "phone": "0467-45-9002"
+  },
+  "sasuke-inari": {
+    "question": {
+      "ja": "雨上がりは何に注意すればよいですか？",
+      "en": "What should I watch for after rain?",
+      "zh": "下過雨後要注意什麼？"
+    },
+    "answer": {
+      "ja": "鳥居が並ぶ参道は坂と石段が続きます。濡れている日は歩幅を詰め、石段の途中で立ち止まる場合は通行を空けます。",
+      "en": "The torii approach climbs a slope and stone stairs. Take shorter steps when wet and keep the passage clear if you stop.",
+      "zh": "鳥居參道有斜坡和石階。雨後縮短步幅，若要停下，請讓出階梯通道。"
+    },
+    "phone": "0467-22-4711"
+  },
+  "zeni-arai-benten": {
+    "question": {
+      "ja": "閉門直前でも銭洗いはできますか？",
+      "en": "How early should I arrive to rinse money?",
+      "zh": "想體驗洗錢祈福，應該多早到？"
+    },
+    "answer": {
+      "ja": "閉門は16:30で、観光案内の到着目安は16:00までです。入口を抜けたら先に水場へ向かいます。",
+      "en": "The shrine closes at 16:30, and the visitor guide asks visitors to arrive by 16:00. After entering, go to the spring first.",
+      "zh": "神社 16:30 關門，觀光指南建議在 16:00 前抵達。進入後可先前往湧泉。"
+    },
+    "phone": "0467-25-1081"
+  },
+  "jufukuji": {
+    "question": {
+      "ja": "中門の先まで見学できますか？",
+      "en": "Can visitors go beyond the middle gate?",
+      "zh": "可以走進中門之後參觀嗎？"
+    },
+    "answer": {
+      "ja": "通常の参拝は参道から中門までです。政子と実朝の墓を訪ねる場合は現地の案内に従います。",
+      "en": "Regular access along the approach ends at the middle gate. Follow on-site directions if visiting the graves associated with Masako and Sanetomo.",
+      "zh": "一般參觀範圍是參道至中門。想拜訪與政子、實朝相關的墓所，請依現場指示走。"
+    },
+    "phone": "0467-22-6607"
+  },
+  "jokomyoji": {
+    "question": {
+      "ja": "収蔵庫と山上はいつ拝観できますか？",
+      "en": "When can I see the collection and upper grounds?",
+      "zh": "收藏館和山上區域什麼時候開放？"
+    },
+    "answer": {
+      "ja": "木・土・日曜と祝日の10:00〜12:00、13:00〜16:00。雨天、8月、年末年始は公開休止です。",
+      "en": "The collection and upper grounds open Thursday, Saturday, Sunday and public holidays, 10:00–12:00 and 13:00–16:00. They close in rain, in August and over New Year.",
+      "zh": "收藏館及山上區域於週四、週六、週日和國定假日 10:00–12:00、13:00–16:00 開放。雨天、8 月與年末年初暫停參觀。"
+    },
+    "phone": "0467-22-1359"
+  },
+  "tsurugaoka-hachimangu": {
+    "question": {
+      "ja": "宝物殿には別料金がかかりますか？",
+      "en": "Does the shrine treasure hall charge separately?",
+      "zh": "寶物殿需要另付門票嗎？"
+    },
+    "answer": {
+      "ja": "宝物殿は大人200円、小学生100円。鎌倉文華館の料金は展示ごとに異なります。",
+      "en": "The treasure hall charges ¥200 for adults and ¥100 for elementary pupils. The museum sets its own admission for each exhibition.",
+      "zh": "寶物殿成人 200 日圓、國小學生 100 日圓。鎌倉文華館依展覽另行定價。"
+    },
+    "phone": "0467-22-0315"
+  },
+  "daigyoji": {
+    "question": {
+      "ja": "乗り換えの合間に寄れますか？",
+      "en": "Can I visit between train connections?",
+      "zh": "轉車空檔來得及參觀嗎？"
+    },
+    "answer": {
+      "ja": "鎌倉駅東口から徒歩約1分です。長く歩かず、本堂と園路を短く回れます。",
+      "en": "It is about a minute from the east exit. The main hall and garden paths make a short walk.",
+      "zh": "從鎌倉站東口步行約 1 分鐘，可簡短走訪本堂和庭園步道。"
+    },
+    "phone": "0467-22-0639"
+  },
+  "hongakuji": {
+    "question": {
+      "ja": "御朱印を受けるなら何時が目安ですか？",
+      "en": "When is the temple office open for stamp inquiries?",
+      "zh": "想詢問御朱印，寺務所何時開放？"
+    },
+    "answer": {
+      "ja": "寺務受付は9:00〜16:00です。帰りに寄る計画なら、先に夷堂を見て受付の時刻に余裕を残します。",
+      "en": "The temple office runs from 9:00 to 16:00. If visiting on your way back, leave time to ask after seeing Ebisu Hall.",
+      "zh": "寺務所 9:00 至 16:00 受理。若安排回程順遊，看過惠比壽堂後請預留洽詢時間。"
+    },
+    "phone": "0467-22-0490"
+  },
+  "myohonji": {
+    "question": {
+      "ja": "御朱印や授与品の受付は何時ですか？",
+      "en": "When can I inquire about temple stamps or offerings?",
+      "zh": "御朱印或授與品何時受理？"
+    },
+    "answer": {
+      "ja": "寺務所は10:00〜16:00です。谷の奥にあるので、駅からの歩きと帰り道を合わせて計画します。",
+      "en": "The temple office opens from 10:00 to 16:00. Allow for the walk into the valley and back to the station.",
+      "zh": "寺務所 10:00 至 16:00 開放，位於谷地深處，請把往返車站的步行時間一併算入。"
+    },
+    "phone": "0467-22-0777"
+  },
+  "hokaiji": {
+    "question": {
+      "ja": "鶴岡八幡宮のあと、歩いて巡れますか？",
+      "en": "Can I walk here after Tsurugaoka Hachimangu?",
+      "zh": "參觀鶴岡八幡宮後可以步行前往嗎？"
+    },
+    "answer": {
+      "ja": "八幡宮の東側にあるので続けて歩けます。鎌倉駅側からバスなら大学前から徒歩約2分です。",
+      "en": "Yes. The temple is east of Hachimangu. If starting by bus from Kamakura Station, get off at Daigakumae for a walk of about two minutes.",
+      "zh": "可以，寺院位在八幡宮東側。若從鎌倉站搭公車，可在大學前站下車，步行約 2 分鐘。"
+    },
+    "phone": "0467-22-5512"
+  },
+  "komyoji": {
+    "question": {
+      "ja": "工事中、本尊はどこでお参りできますか？",
+      "en": "Where can I worship while the main hall is under repair?",
+      "zh": "大殿整修期間，去哪裡參拜本尊？"
+    },
+    "answer": {
+      "ja": "大殿の修理中は開山堂で本尊をお参りできます。山門から現地の案内に沿って開山堂へ進みます。",
+      "en": "During repairs to the main hall, worship the principal image in the founder’s hall. Follow the marked route from the main gate.",
+      "zh": "大殿整修期間，可到開山堂參拜本尊。從山門依現場指示前往開山堂。"
+    },
+    "phone": "0467-22-0603"
+  },
+  "kuhonji": {
+    "question": {
+      "ja": "光明寺と続けて見学できますか？",
+      "en": "Can I combine Kuhonji with Komyoji?",
+      "zh": "可以把九品寺和光明寺排在一起嗎？"
+    },
+    "answer": {
+      "ja": "両寺とも材木座にあります。鎌倉駅東口から九品寺で降り、九品寺から海側の寺町を歩いて光明寺へ向かえます。",
+      "en": "Both are in Zaimokuza. Take a bus from Kamakura’s east exit to Kuhonji, then walk the seaside temple district to Komyoji.",
+      "zh": "兩座寺院都在材木座。可從鎌倉站東口搭公車到九品寺站，再步行穿過海側寺町前往光明寺。"
+    },
+    "phone": "0467-22-3404"
+  },
+  "gosho-jinja": {
+    "question": {
+      "ja": "鎌倉駅のどこからバスに乗りますか？",
+      "en": "Where do I board the bus at Kamakura Station?",
+      "zh": "在鎌倉站要到哪裡搭公車？"
+    },
+    "answer": {
+      "ja": "東口の6番乗り場から臨海学園方面へ。五所神社で下車し徒歩約2分です。",
+      "en": "Use east-exit stop 6 for a bus toward Rinkai Gakuen. From Gosho Jinja stop it is about two minutes on foot.",
+      "zh": "從東口 6 號站牌搭往臨海學園方向的公車，在五所神社站下車，步行約 2 分鐘。"
+    },
+    "phone": "0467-25-0949"
+  },
+  "moto-hachiman": {
+    "question": {
+      "ja": "元八幡は鶴岡八幡宮と同じ場所ですか？",
+      "en": "Is Moto Hachiman at Tsurugaoka Hachimangu?",
+      "zh": "元八幡和鶴岡八幡宮在同一地點嗎？"
+    },
+    "answer": {
+      "ja": "元八幡は材木座、鶴岡八幡宮は雪ノ下です。元八幡へは鎌倉駅東口から徒歩約15分、元八幡バス停から約1分です。",
+      "en": "Moto Hachiman is in Zaimokuza and Tsurugaoka Hachimangu is in Yukinoshita. Moto Hachiman is about 15 minutes from Kamakura’s east exit on foot, or one minute from its bus stop.",
+      "zh": "元八幡在材木座，鶴岡八幡宮在雪之下。從鎌倉站東口步行到元八幡約 15 分鐘，從元八幡公車站步行約 1 分鐘。"
+    },
+    "phone": "0467-22-0315"
+  },
+  "zaimokuza-beach": {
+    "question": {
+      "ja": "由比ヶ浜の駅まで戻らずに鎌倉駅へ帰れますか？",
+      "en": "Can I return to Kamakura Station without going back to Yuigahama Station?",
+      "zh": "回鎌倉站一定要走回由比濱站嗎？"
+    },
+    "answer": {
+      "ja": "材木座バス停から鎌倉駅東口方面の便を使えます。浜から停留所までは徒歩約2分です。",
+      "en": "Use a bus toward Kamakura Station’s east exit from Zaimokuza stop, about two minutes on foot from the beach.",
+      "zh": "可在材木座站搭往鎌倉站東口的公車，從沙灘到站牌步行約 2 分鐘。"
+    },
+    "phone": "0467-61-3884"
+  },
+  "koyurugi": {
+    "question": {
+      "ja": "腰越の海岸と展望場所を同時に回れますか？",
+      "en": "Can I visit the beach and the shrine viewpoint together?",
+      "zh": "可以同時安排腰越海岸和神社展望處嗎？"
+    },
+    "answer": {
+      "ja": "腰越駅から海岸を見たあと、港の作業区域に入らず、小動神社の参道から展望場所へ上がれます。",
+      "en": "After seeing the beach from Koshigoe Station, use the shrine approach to reach the viewpoint while staying outside harbor work areas.",
+      "zh": "從腰越站先走到海岸，再避開漁港作業區，沿小動神社參道上到展望處。"
+    },
+    "phone": "0467-31-4566"
+  },
+  "manpukuji": {
+    "question": {
+      "ja": "本堂展示室はいくらですか？",
+      "en": "How much does the main-hall exhibition cost?",
+      "zh": "本堂展示室的費用是多少？"
+    },
+    "answer": {
+      "ja": "高校生以上200円、中学生100円です。通常の参拝と展示室の受付は分かれています。",
+      "en": "The main-hall exhibition costs ¥200 for high-school age and up, and ¥100 for junior-high pupils. It has separate admission from the regular visit.",
+      "zh": "本堂展示室高中以上 200 日圓、國中生 100 日圓，與一般參拜分開受理。"
+    },
+    "phone": "0467-31-3612"
+  },
+  "engakuji": {
+    "question": {
+      "ja": "閉門前に何時までに入ればよいですか？",
+      "en": "What is the last admission time at Engakuji?",
+      "zh": "圓覺寺閉門前最晚幾點入場？"
+    },
+    "answer": {
+      "ja": "3〜11月は16:30、12〜2月は16:00が最終受付です。洪鐘まで歩く日はさらに早めに入ります。",
+      "en": "Last entry is at 16:30 from March through November and 16:00 from December through February. Allow more time if climbing to the bell.",
+      "zh": "3 至 11 月最後受理時間為 16:30，12 至 2 月為 16:00。若要走到洪鐘，請更早入場。"
+    },
+    "phone": "0467-22-0478"
+  },
+  "kenchoji": {
+    "question": {
+      "ja": "半僧坊へ歩くだけでも拝観料が必要ですか？",
+      "en": "Do I need a temple ticket to walk to Hansobo?",
+      "zh": "只走到半僧坊也需要買建長寺門票嗎？"
+    },
+    "answer": {
+      "ja": "建長寺側からの入山には拝観料が必要です。高校生以上500円、小・中学生200円です。戻りの階段も見込んでください。",
+      "en": "Yes, entry via Kenchoji costs ¥500 for high-school age and up and ¥200 for elementary and junior-high pupils. Leave time for the return stairs.",
+      "zh": "由建長寺一側上山仍需付參觀費，高中以上 500 日圓、國小及國中學生 200 日圓，請預留走回階梯的時間。"
+    },
+    "phone": "0467-22-0981"
+  },
+  "jochiji": {
+    "question": {
+      "ja": "入口からどのあたりで足元に気を付けますか？",
+      "en": "Where should I watch my footing inside Jochiji?",
+      "zh": "淨智寺哪些路段需要特別留意腳下？"
+    },
+    "answer": {
+      "ja": "入口の苔むした石段と鐘楼門より奥の岩の小径です。雨上がりは滑りにくい靴でゆっくり回ります。",
+      "en": "Watch the mossy steps at the entrance and the rocky paths beyond the bell gate. After rain, walk slowly in shoes with grip.",
+      "zh": "入口長青苔的石階和鐘樓門後的岩石小徑都要留意。雨後建議穿止滑鞋並放慢腳步。"
+    },
+    "phone": "0467-22-3943"
+  },
+  "meigetsuin": {
+    "question": {
+      "ja": "丸窓の奥の庭園も通常の拝観料に含まれますか？",
+      "en": "Is the garden behind the round window included in admission?",
+      "zh": "圓窗後方庭園包含在一般門票內嗎？"
+    },
+    "answer": {
+      "ja": "本堂後庭園の公開時は別途500円です。丸窓から庭を見る場合と、庭へ入る場合を分けて計画します。",
+      "en": "When the rear garden opens, it costs an additional ¥500. Looking through the round window and entering the garden are separate experiences.",
+      "zh": "本堂後庭園公開時，另收 500 日圓。可分開安排透過圓窗看庭園和入園散步。"
+    },
+    "phone": "0467-24-3437"
+  },
+  "inamuragasaki-park": {
+    "question": {
+      "ja": "駅から展望台へはどちらに歩きますか？",
+      "en": "Which way do I walk from the station to the lookout?",
+      "zh": "從稻村崎站要往哪個方向走到展望台？"
+    },
+    "answer": {
+      "ja": "改札を出て左へ。国道134号沿いに約5分で公園側に着きます。園内では芝生を経て展望台へ上がります。",
+      "en": "Turn left out of the station. Follow Route 134 for about five minutes to the park, then cross the lawn toward the lookout.",
+      "zh": "出站左轉，沿國道 134 號走約 5 分鐘到公園，再穿過草地前往展望台。"
+    },
+    "phone": "0467-45-2750"
+  },
+  "shichirigahama-beach": {
+    "question": {
+      "ja": "七里ヶ浜で海水浴はできますか？",
+      "en": "Is Shichirigahama suitable for swimming?",
+      "zh": "七里濱適合游泳嗎？"
+    },
+    "answer": {
+      "ja": "七里ヶ浜は海水浴に適しません。歩道や安全な浜側から海を眺め、波が高い日は砂浜へ降りないでください。",
+      "en": "The beach is unsuitable for swimming. View it from the pavement or a safe part of the shore, and stay off the sand during high surf.",
+      "zh": "七里濱不適合游泳。可在人行道或安全的近岸區域看海，浪高時請勿下沙灘。"
+    },
+    "phone": "0467-61-3884"
+  },
+  "koshigoe-beach": {
+    "question": {
+      "ja": "小動神社へは漁港を抜けますか？",
+      "en": "Should I cross the fishing harbor to reach Koyurugi Shrine?",
+      "zh": "走到小動神社要穿過漁港嗎？"
+    },
+    "answer": {
+      "ja": "漁港の作業区域を通らず、海岸側の公共道路から小動神社の参道へ回ります。",
+      "en": "Use public streets on the coast to reach the shrine approach and stay outside the working harbor.",
+      "zh": "請沿海側公共道路繞到小動神社參道，避免穿越漁港作業區。"
+    },
+    "phone": "0467-61-3884"
+  },
+  "ryukoji": {
+    "question": {
+      "ja": "海岸散策の前と後、どちらに立ち寄りやすいですか？",
+      "en": "Should I see Ryukoji before or after the beach?",
+      "zh": "龍口寺適合在海岸散步前還是之後參觀？"
+    },
+    "answer": {
+      "ja": "閉門は16:00なので、夕方まで片瀬の浜を歩く日は寺を先に回ります。江ノ電江ノ島駅側から山門へ向かえます。",
+      "en": "The temple closes at 16:00. Visit it first if you plan to stay on Katase’s beaches into the afternoon. Approach the gate from Enoden Enoshima Station.",
+      "zh": "寺院 16:00 關門，若要在片瀨海灘散步到傍晚，可先參觀寺院。由江之電江之島站一側前往山門。"
+    },
+    "phone": "0466-25-7357"
+  },
+  "katase-east-beach": {
+    "question": {
+      "ja": "島へ渡る橋からどちら側にありますか？",
+      "en": "Which side of the island bridge is East Beach on?",
+      "zh": "東濱在連島橋的哪一側？"
+    },
+    "answer": {
+      "ja": "本土側の橋のたもとから東へ進みます。島へ渡る予定なら浜の橋寄りから回ると戻りやすいです。",
+      "en": "Head east from the mainland bridgehead. Start near the bridge if you are crossing to the island afterward.",
+      "zh": "從本土一側的橋頭朝東走即可。若接著要上島，可先走靠近橋頭的一段沙灘。"
+    }
+  },
+  "katase-west-beach": {
+    "question": {
+      "ja": "西浜から鵠沼へはどちらに歩きますか？",
+      "en": "Which way do I walk from West Beach to Kugenuma?",
+      "zh": "從西濱要往哪邊走到鵠沼？"
+    },
+    "answer": {
+      "ja": "境川河口から水族館の側へ出て、そのまま海沿いを西へ進みます。足元を砂に取られたくない日は舗装路を歩きます。",
+      "en": "From the Sakai River mouth, head toward the aquarium and follow the coast west. Use the paved path if you prefer to avoid walking on sand.",
+      "zh": "從境川河口朝水族館方向，再沿海往西走。若不想走沙地，可走沿岸鋪面步道。"
+    }
+  },
+  "samuel-cocking-garden": {
+    "question": {
+      "ja": "夕方に入ると庭園は有料ですか？",
+      "en": "Does the garden charge during evening visits?",
+      "zh": "傍晚入園會收費嗎？"
+    },
+    "answer": {
+      "ja": "イベントのない日は終日無料です。対象イベントの日に17:00以降退苑すると、中学生以上500円、小学生250円です。",
+      "en": "On days without an event, the garden is free all day. On applicable event days, leaving at or after 17:00 costs ¥500 for junior-high age and up and ¥250 for elementary pupils.",
+      "zh": "一般日全天免費。指定活動日若於 17:00 後離園，國中以上 500 日圓、國小學生 250 日圓。"
+    }
+  },
+  "enoshima-sea-candle": {
+    "question": {
+      "ja": "コッキング苑が無料の日も灯台は有料ですか？",
+      "en": "Does the tower still charge when the garden is free?",
+      "zh": "花園免費時，登燈塔仍要付費嗎？"
+    },
+    "answer": {
+      "ja": "灯台は別料金で中学生以上800円、小学生400円。苑内に入ってから灯台の受付へ進みます。",
+      "en": "Yes. The tower costs ¥800 for junior-high age and up and ¥400 for elementary pupils. Find tower reception inside the garden.",
+      "zh": "燈塔另收費，國中以上 800 日圓、國小學生 400 日圓。先進花園，再到燈塔受理處。"
+    }
+  },
+  "chigogafuchi": {
+    "question": {
+      "ja": "片瀬側から行く場合、帰り道も階段ですか？",
+      "en": "Are there stairs on the return toward Katase?",
+      "zh": "從片瀨方向來，回程也要爬階梯嗎？"
+    },
+    "answer": {
+      "ja": "奥津宮側から下る階段を戻る場合は上りになります。岩屋まで延ばす日も帰路の上りに時間を残します。",
+      "en": "Returning by the Okutsumiya route means climbing the stairs you descended. Allow time for the climb even if continuing to the caves first.",
+      "zh": "若沿奧津宮方向原路返回，就要爬回來時走下的階梯。即使順遊岩屋，也要保留回程上坡的時間。"
+    }
+  },
+  "enoshima-iwaya": {
+    "question": {
+      "ja": "稚児ヶ淵から岩屋までは徒歩で行けますか？",
+      "en": "Can I walk from Chigogafuchi to the Iwaya caves?",
+      "zh": "可以從稚兒之淵步行到岩屋嗎？"
+    },
+    "answer": {
+      "ja": "海側の連絡通路でつながります。藤沢市のコース案内では稚児ヶ淵から岩屋まで約3分です。",
+      "en": "A seafront walkway links the two. Fujisawa’s municipal trail guide allows around three minutes from Chigogafuchi to the caves.",
+      "zh": "兩地有沿海通道相連，藤澤市步行路線估計從稚兒之淵到岩屋約 3 分鐘。"
+    }
+  }
+}

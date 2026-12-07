@@ -95,6 +95,7 @@ const nearby = [
     name: '長谷寺',
     reading: 'HASE-DERA',
     walk: '徒歩約5分',
+    href: '/nearby/hasedera/',
     image: '/images/hasedera.webp',
     fallback: '/images/hasedera.jpg',
     description: '四季の花と、鎌倉の海を望む眺望で親しまれる寺。御霊神社と同じ長谷・坂ノ下散策に自然に組み込めます。',
@@ -103,6 +104,7 @@ const nearby = [
     name: '高徳院・鎌倉大仏',
     reading: 'KAMAKURA DAIBUTSU',
     walk: '徒歩約12〜15分',
+    href: '/nearby/kotoku-in/',
     image: '/images/daibutsu.webp',
     fallback: '/images/daibutsu.jpg',
     description: '鎌倉を象徴する阿弥陀如来の大仏。長谷寺から大仏通りを歩く王道の散策ルートです。',
@@ -111,6 +113,7 @@ const nearby = [
     name: '由比ヶ浜',
     reading: 'YUIGAHAMA',
     walk: '徒歩約8〜10分',
+    href: '/nearby/yuigahama/',
     image: '/images/yuigahama.webp',
     fallback: '/images/yuigahama.jpg',
     description: '坂ノ下から海へ抜けると広がる砂浜。寺社の静けさから潮風へ、鎌倉の表情が切り替わります。',
@@ -515,10 +518,13 @@ const breadcrumbSchema = {
                 <div class="p-6 sm:p-7">
                   <div class="flex items-start justify-between gap-4"><div><p class="text-[9px] tracking-[0.2em] text-vermilion">{spot.reading}</p><h3 class="jp-serif mt-2 text-2xl tracking-[0.08em]">{spot.name}</h3></div><span class="border border-ink/15 px-2.5 py-1.5 text-[9px] tracking-[0.1em] text-ink/55">{spot.walk}</span></div>
                   <p class="mt-5 text-sm leading-7 tracking-[0.035em] text-ink/62">{spot.description}</p>
+                  <a class="mt-5 inline-block border-b hairline text-sm text-vermilion" href={spot.href}>詳しい案内 · {spot.name}</a>
                 </div>
               </article>
             ))}
           </div>
+          <a class="mt-8 inline-block border-b hairline text-sm text-vermilion" href="/nearby/">観光スポット一覧へ</a>
+          <a class="mt-8 ms-4 inline-block border-b hairline text-sm text-vermilion" href="/nearby/#enoden">稲村ヶ崎・七里ヶ浜・江の島の海岸散策</a>
         </div>
       </section>
 

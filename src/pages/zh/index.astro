@@ -9,7 +9,7 @@ const mapUrl = 'https://www.google.com/maps/place/%E5%BE%A1%E7%81%B5%E7%A5%9E%E7
 const highlights = [
   {
     number: '01',
-    title: '權五郎大哥的記憶',
+    title: '權五郎大人的記憶',
     text: '祀奉平安時代武將鎌倉權五郎景政的坂之下守護神社。相傳在源賴朝進入鎌倉之前，便已鎮座於此。',
   },
   {
@@ -95,6 +95,7 @@ const nearby = [
     name: '長谷寺',
     reading: 'HASE-DERA',
     walk: '徒步約5分',
+    href: '/zh/nearby/hasedera/',
     image: '/images/hasedera.webp',
     fallback: '/images/hasedera.jpg',
     description: '以四季花卉與鎌倉海景聞名的寺院。與御靈神社同為坂之下・長谷散步路線，自然串連。',
@@ -103,6 +104,7 @@ const nearby = [
     name: '高德院・鎌倉大佛',
     reading: 'KAMAKURA DAIBUTSU',
     walk: '徒步約12〜15分',
+    href: '/zh/nearby/kotoku-in/',
     image: '/images/daibutsu.webp',
     fallback: '/images/daibutsu.jpg',
     description: '象徵鎌倉的阿彌陀如來大佛。從長谷寺沿大佛通散步的王道路線。',
@@ -111,6 +113,7 @@ const nearby = [
     name: '由比濱',
     reading: 'YUIGAHAMA',
     walk: '徒步約8〜10分',
+    href: '/zh/nearby/yuigahama/',
     image: '/images/yuigahama.webp',
     fallback: '/images/yuigahama.jpg',
     description: '從坂之下走向海岸便展開的沙灘。氣氛從寺院的靜謐切換為海風。',
@@ -129,7 +132,7 @@ const routeStops = [
 const schema = {
   '@context': 'https://schema.org',
   '@type': ['TouristAttraction', 'PlaceOfWorship'],
-  name: '御霊神社',
+  name: '御靈神社',
   alternateName: ['権五郎神社', '御靈神社', 'Goryo Shrine', 'Goryo Jinja', '鎌倉御靈神社'],
   description: '位於鎌倉市坂之下的神社，祀奉鎌倉權五郎景政。江之電從鳥居前駛過，每年9月18日舉行面掛行列。',
   url: canonicalUrl,
@@ -184,7 +187,7 @@ const faqs = [
   },
   {
     q: '「權五郎神社」和「御靈神社」是什麼？',
-    a: '御靈神社因祀神鎌倉權五郎景政，被暱稱為「權五郎大哥（權五郎さま）」，也稱權五郎神社。「御靈神社」是字體不同的表記，指同一座神社。',
+    a: '神社因祭祀鎌倉權五郎景政，也稱權五郎神社。當地人親切地稱這位神明為「權五郎大人」。',
   },
 ];
 
@@ -222,7 +225,7 @@ const breadcrumbSchema = {
   <header class="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-ink/80 text-white backdrop-blur-xl">
     <div class="section-shell flex h-16 items-center justify-between gap-5">
       <a href="#top" class="flex items-center gap-3" aria-label="回到頁首">
-        <span class="grid size-8 place-items-center border border-white/35 text-[10px] tracking-[0.18em]">御霊</span>
+        <span class="grid size-8 place-items-center border border-white/35 text-[10px] tracking-[0.18em]">御靈</span>
         <span class="jp-serif text-sm tracking-[0.18em] sm:text-base">坂之下 御靈神社</span>
       </a>
       <nav aria-label="頁內導覽" class="hidden items-center gap-7 text-xs tracking-[0.16em] lg:flex">
@@ -296,9 +299,9 @@ const breadcrumbSchema = {
         <div class="grid items-start gap-14 lg:grid-cols-[.9fr_1.1fr] lg:gap-24">
           <div class="reveal lg:sticky lg:top-28">
             <p class="section-kicker">Story</p>
-            <h2 class="section-title">權五郎大哥的神社</h2>
+            <h2 class="section-title">權五郎大人的神社</h2>
             <p class="body-copy mt-8 max-w-xl">
-              御靈神社祀奉平安時代武將鎌倉權五郎景政，他是後三年之役揚名的鎌倉武士先祖之一。當地親切地稱他為「權五郎大哥（權五郎さま）」。
+              御靈神社祀奉平安時代武將鎌倉權五郎景政，他是後三年之役揚名的鎌倉武士先祖之一。當地親切地稱他為「權五郎大人」。
             </p>
             <p class="body-copy mt-5 max-w-xl">
               創建年代不詳，但相傳在源賴朝進入鎌倉之前便已鎮座。與大型觀光寺院不同，根植於當地生活的守護神社氣息，正是此社的魅力。
@@ -343,7 +346,7 @@ const breadcrumbSchema = {
             </p>
             <dl class="mt-10 grid grid-cols-2 gap-x-6 gap-y-7 border-t border-white/20 pt-8">
               <div><dt class="text-[10px] tracking-[0.2em] text-white/45">祀神</dt><dd class="jp-serif mt-2 text-lg">鎌倉權五郎景政</dd></div>
-              <div><dt class="text-[10px] tracking-[0.2em] text-white/45">暱稱</dt><dd class="jp-serif mt-2 text-lg">權五郎大哥</dd></div>
+              <div><dt class="text-[10px] tracking-[0.2em] text-white/45">暱稱</dt><dd class="jp-serif mt-2 text-lg">權五郎大人</dd></div>
               <div><dt class="text-[10px] tracking-[0.2em] text-white/45">例祭</dt><dd class="jp-serif mt-2 text-lg">九月十八日</dd></div>
               <div><dt class="text-[10px] tracking-[0.2em] text-white/45">看點</dt><dd class="jp-serif mt-2 text-lg">面掛行列</dd></div>
             </dl>
@@ -515,10 +518,13 @@ const breadcrumbSchema = {
               <div class="p-6 sm:p-7">
                 <div class="flex items-start justify-between gap-4"><div><p class="text-[9px] tracking-[0.2em] text-vermilion">{spot.reading}</p><h3 class="jp-serif mt-2 text-2xl tracking-[0.08em]">{spot.name}</h3></div><span class="border border-ink/15 px-2.5 py-1.5 text-[9px] tracking-[0.1em] text-ink/55">{spot.walk}</span></div>
                 <p class="mt-5 text-sm leading-7 tracking-[0.035em] text-ink/62">{spot.description}</p>
+                  <a class="mt-5 inline-block border-b hairline text-sm text-vermilion" href={spot.href}>詳細遊覽指南 · {spot.name}</a>
               </div>
             </article>
           ))}
         </div>
+        <a class="mt-8 inline-block border-b hairline text-sm text-vermilion" href="/zh/nearby/">瀏覽所有周邊景點</a>
+          <a class="mt-8 ms-4 inline-block border-b hairline text-sm text-vermilion" href="/zh/nearby/#enoden">江之電海岸散步至江之島</a>
       </div>
     </section>
 
@@ -548,7 +554,7 @@ const breadcrumbSchema = {
             <h2 class="section-title">參拜資訊</h2>
           </div>
           <div class="reveal divide-y divide-ink/15 border-y hairline">
-            <dl class="grid gap-3 py-5 sm:grid-cols-[10rem_1fr]"><dt class="text-xs font-bold tracking-[0.15em] text-ink/42">名稱</dt><dd class="jp-serif text-lg tracking-[0.06em]">御霊神社（權五郎神社）</dd></dl>
+            <dl class="grid gap-3 py-5 sm:grid-cols-[10rem_1fr]"><dt class="text-xs font-bold tracking-[0.15em] text-ink/42">名稱</dt><dd class="jp-serif text-lg tracking-[0.06em]">御靈神社（權五郎神社）</dd></dl>
             <dl class="grid gap-3 py-5 sm:grid-cols-[10rem_1fr]"><dt class="text-xs font-bold tracking-[0.15em] text-ink/42">住址</dt><dd class="text-sm leading-7">〒248-0021 神奈川縣鎌倉市坂之下4-9</dd></dl>
             <dl class="grid gap-3 py-5 sm:grid-cols-[10rem_1fr]"><dt class="text-xs font-bold tracking-[0.15em] text-ink/42">電話</dt><dd class="text-sm leading-7">0467-22-3251</dd></dl>
             <dl class="grid gap-3 py-5 sm:grid-cols-[10rem_1fr]"><dt class="text-xs font-bold tracking-[0.15em] text-ink/42">參拜</dt><dd class="text-sm leading-7">境內參拜自由。神社境內禁止拍照。</dd></dl>

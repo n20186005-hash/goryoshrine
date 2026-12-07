@@ -95,6 +95,7 @@ const nearby = [
     name: 'Hase-dera',
     reading: 'HASE-DERA',
     walk: 'About 5 min on foot',
+    href: '/en/nearby/hasedera/',
     image: '/images/hasedera.webp',
     fallback: '/images/hasedera.jpg',
     description: 'A temple loved for its seasonal flowers and views of the Kamakura coast. Naturally combined with Goryo Shrine on a Sakanoshita–Hase stroll.',
@@ -103,6 +104,7 @@ const nearby = [
     name: 'Kōtoku-in / Great Buddha',
     reading: 'KAMAKURA DAIBUTSU',
     walk: 'About 12–15 min on foot',
+    href: '/en/nearby/kotoku-in/',
     image: '/images/daibutsu.webp',
     fallback: '/images/daibutsu.jpg',
     description: 'The iconic Amida Buddha that symbolizes Kamakura. A classic route: walk from Hase-dera along Daibutsu-dōri.',
@@ -111,6 +113,7 @@ const nearby = [
     name: 'Yuigahama',
     reading: 'YUIGAHAMA',
     walk: 'About 8–10 min on foot',
+    href: '/en/nearby/yuigahama/',
     image: '/images/yuigahama.webp',
     fallback: '/images/yuigahama.jpg',
     description: 'A beach opening up as you step from Sakanoshita to the shore. The mood shifts from temple stillness to sea breeze.',
@@ -129,7 +132,7 @@ const routeStops = [
 const schema = {
   '@context': 'https://schema.org',
   '@type': ['TouristAttraction', 'PlaceOfWorship'],
-  name: '御霊神社',
+  name: 'Goryo Shrine',
   alternateName: ['権五郎神社', '御靈神社', 'Goryo Shrine', 'Goryo Jinja', '鎌倉御靈神社'],
   description: 'A shrine in Sakanoshita, Kamakura, enshrining Kamakura no Gonborō Kagemasa. The Enoden runs before the torii, and the masked procession is held each year on September 18.',
   url: canonicalUrl,
@@ -184,7 +187,7 @@ const faqs = [
   },
   {
     q: 'What are "Gongorō Shrine" and "Goryo Shrine"?',
-    a: 'Goryo Shrine is affectionately called "Gonborō-sama" after Kamakura no Gonborō Kagemasa, and is also known as Gongorō Shrine. "Goryo Shrine" (御靈神社) is a variant spelling of the same shrine.',
+    a: 'The shrine is also called Gongorō Shrine after its deity, Kamakura no Gonborō Kagemasa. Locals affectionately call him "Gonborō-sama".',
   },
 ];
 
@@ -222,7 +225,7 @@ const breadcrumbSchema = {
   <header class="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-ink/80 text-white backdrop-blur-xl">
     <div class="section-shell flex h-16 items-center justify-between gap-5">
       <a href="#top" class="flex items-center gap-3" aria-label="Back to top">
-        <span class="grid size-8 place-items-center border border-white/35 text-[10px] tracking-[0.18em]">御霊</span>
+        <span class="grid size-8 place-items-center border border-white/35 text-[10px] tracking-[0.18em]">GS</span>
         <span class="jp-serif text-sm tracking-[0.18em] sm:text-base">Sakanoshita Goryo Shrine</span>
       </a>
       <nav aria-label="In-page navigation" class="hidden items-center gap-7 text-xs tracking-[0.16em] lg:flex">
@@ -256,7 +259,7 @@ const breadcrumbSchema = {
             KAMAKURA · SAKANOSHITA
           </p>
           <h1 class="jp-serif text-[clamp(3.5rem,12vw,8.7rem)] leading-[0.98] tracking-[0.08em] [text-shadow:0_4px_28px_rgba(0,0,0,.35)]">
-            御霊神社
+            Goryo Shrine
           </h1>
           <p class="jp-serif mt-6 text-[clamp(1.25rem,3vw,2.1rem)] leading-relaxed tracking-[0.12em] text-white/92">
             The sound of the Enoden,<br class="sm:hidden" /> and the memory of a Kamakura warrior.
@@ -415,9 +418,9 @@ const breadcrumbSchema = {
           <div class="reveal border border-ink/15 bg-white/35 p-6 sm:p-9">
             <h3 class="jp-serif text-2xl tracking-[0.1em]">Walking from Hase Station</h3>
             <ol class="mt-8 space-y-6">
-              <li class="grid grid-cols-[38px_1fr] gap-4"><span class="jp-serif text-2xl text-vermilion">一</span><div><strong class="block text-sm tracking-[0.08em]">Exit the gate toward Sakanoshita</strong><p class="mt-2 text-sm leading-7 text-ink/62">From the station, head toward Sakanoshita and walk the narrow residential lanes toward the shrine.</p></div></li>
-              <li class="grid grid-cols-[38px_1fr] gap-4"><span class="jp-serif text-2xl text-vermilion">二</span><div><strong class="block text-sm tracking-[0.08em]">Into the narrow lanes</strong><p class="mt-2 text-sm leading-7 text-ink/62">Use the Chikaramochiya corner as a landmark, and walk quietly without blocking the path.</p></div></li>
-              <li class="grid grid-cols-[38px_1fr] gap-4"><span class="jp-serif text-2xl text-vermilion">三</span><div><strong class="block text-sm tracking-[0.08em]">Cross the railway</strong><p class="mt-2 text-sm leading-7 text-ink/62">The crossing before the torii is the entrance. Follow the alarm and gate, and cross the tracks.</p></div></li>
+              <li class="grid grid-cols-[38px_1fr] gap-4"><span class="jp-serif text-2xl text-vermilion">1</span><div><strong class="block text-sm tracking-[0.08em]">Exit the gate toward Sakanoshita</strong><p class="mt-2 text-sm leading-7 text-ink/62">From the station, head toward Sakanoshita and walk the narrow residential lanes toward the shrine.</p></div></li>
+              <li class="grid grid-cols-[38px_1fr] gap-4"><span class="jp-serif text-2xl text-vermilion">2</span><div><strong class="block text-sm tracking-[0.08em]">Into the narrow lanes</strong><p class="mt-2 text-sm leading-7 text-ink/62">Use the Chikaramochiya corner as a landmark, and walk quietly without blocking the path.</p></div></li>
+              <li class="grid grid-cols-[38px_1fr] gap-4"><span class="jp-serif text-2xl text-vermilion">3</span><div><strong class="block text-sm tracking-[0.08em]">Cross the railway</strong><p class="mt-2 text-sm leading-7 text-ink/62">The crossing before the torii is the entrance. Follow the alarm and gate, and cross the tracks.</p></div></li>
             </ol>
             <a href={mapUrl} target="_blank" rel="noopener noreferrer" class="mt-9 inline-flex w-full items-center justify-center gap-3 bg-ink px-5 py-4 text-xs font-bold tracking-[0.18em] text-white transition hover:bg-moss">
               Check route from current location
@@ -515,10 +518,13 @@ const breadcrumbSchema = {
               <div class="p-6 sm:p-7">
                 <div class="flex items-start justify-between gap-4"><div><p class="text-[9px] tracking-[0.2em] text-vermilion">{spot.reading}</p><h3 class="jp-serif mt-2 text-2xl tracking-[0.08em]">{spot.name}</h3></div><span class="border border-ink/15 px-2.5 py-1.5 text-[9px] tracking-[0.1em] text-ink/55">{spot.walk}</span></div>
                 <p class="mt-5 text-sm leading-7 tracking-[0.035em] text-ink/62">{spot.description}</p>
+                  <a class="mt-5 inline-block border-b hairline text-sm text-vermilion" href={spot.href}>Visitor guide · {spot.name}</a>
               </div>
             </article>
           ))}
         </div>
+        <a class="mt-8 inline-block border-b hairline text-sm text-vermilion" href="/en/nearby/">Explore all nearby attractions</a>
+          <a class="mt-8 ms-4 inline-block border-b hairline text-sm text-vermilion" href="/en/nearby/#enoden">Enoden coast walk to Enoshima</a>
       </div>
     </section>
 
@@ -548,7 +554,7 @@ const breadcrumbSchema = {
             <h2 class="section-title">Visitor Information</h2>
           </div>
           <div class="reveal divide-y divide-ink/15 border-y hairline">
-            <dl class="grid gap-3 py-5 sm:grid-cols-[10rem_1fr]"><dt class="text-xs font-bold tracking-[0.15em] text-ink/42">Name</dt><dd class="jp-serif text-lg tracking-[0.06em]">御霊神社（権五郎神社）</dd></dl>
+            <dl class="grid gap-3 py-5 sm:grid-cols-[10rem_1fr]"><dt class="text-xs font-bold tracking-[0.15em] text-ink/42">Name</dt><dd class="jp-serif text-lg tracking-[0.06em]">Goryo Shrine (Gongorō Shrine)</dd></dl>
             <dl class="grid gap-3 py-5 sm:grid-cols-[10rem_1fr]"><dt class="text-xs font-bold tracking-[0.15em] text-ink/42">Address</dt><dd class="text-sm leading-7">〒248-0021 4-9 Sakanoshita, Kamakura, Kanagawa</dd></dl>
             <dl class="grid gap-3 py-5 sm:grid-cols-[10rem_1fr]"><dt class="text-xs font-bold tracking-[0.15em] text-ink/42">Phone</dt><dd class="text-sm leading-7">0467-22-3251</dd></dl>
             <dl class="grid gap-3 py-5 sm:grid-cols-[10rem_1fr]"><dt class="text-xs font-bold tracking-[0.15em] text-ink/42">Worship</dt><dd class="text-sm leading-7">Grounds open for worship. Photography is prohibited on the shrine grounds.</dd></dl>

@@ -7,8 +7,10 @@ interface Props {
   description: string;
   ogLocale: string;
   canonicalPath: string;
+  alternates?: { lang: string; path: string }[];
+  image?: string;
   schema: Record<string, unknown>;
-  faqSchema: Record<string, unknown>;
+  faqSchema?: Record<string, unknown>;
   breadcrumbSchema: Record<string, unknown>;
 }
 
@@ -16,9 +18,9 @@ const { lang, title, description, ogLocale, canonicalPath, schema, faqSchema, br
 
 const site = (import.meta.env.PUBLIC_SITE_URL ?? 'https://goryoshrine.com').replace(/\/$/, '');
 const canonicalUrl = `${site}${canonicalPath}`;
-const ogImageUrl = `${site}/images/og-goryo.jpg`;
+const ogImageUrl = `${site}${Astro.props.image ?? "/images/og-goryo.jpg"}`;
 
-const alternates = [
+const alternates = Astro.props.alternates ?? [
   { lang: 'ja', path: '/' },
   { lang: 'en', path: '/en/' },
   { lang: 'zh', path: '/zh/' },
@@ -43,11 +45,11 @@ const alternates = [
     {alternates.map((a) => (
       <link rel="alternate" hreflang={a.lang} href={`${site}${a.path}`} />
     ))}
-    <link rel="alternate" hreflang="x-default" href={`${site}/`} />
+    <link rel="alternate" hreflang="x-default" href={`${site}${alternates.find((a) => a.lang === "ja")?.path ?? "/"}`} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>{title}</title>
     <script type="application/ld+json" set:html={JSON.stringify(schema)}></script>
-    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)}></script>
+    {faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)}></script>}
     <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)}></script>
 
     <!-- Google tag (gtag.js) -->
