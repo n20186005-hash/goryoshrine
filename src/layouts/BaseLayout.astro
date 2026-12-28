@@ -1,4 +1,5 @@
 ---
+import AnalyticsConsent from '../components/AnalyticsConsent.astro';
 import AdSenseVerification from '../components/AdSenseVerification.astro';
 import '../styles/global.css';
 
@@ -54,17 +55,10 @@ const alternates = Astro.props.alternates ?? [
     {faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)}></script>}
     <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)}></script>
 
-    <!-- Google tag (gtag.js) -->
-    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-HXM22WWPKP"></script>
-    <script is:inline>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-HXM22WWPKP');
-    </script>
   </head>
   <body>
     <slot />
+    <AnalyticsConsent lang={lang} />
 
     <script>
       const revealItems = document.querySelectorAll('.reveal');

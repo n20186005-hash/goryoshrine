@@ -1,0 +1,42 @@
+---
+interface Props {
+  lang: 'ja' | 'en' | 'zh';
+}
+
+const { lang } = Astro.props;
+const text = {
+  ja: {
+    title: '坂ノ下で一泊するなら',
+    description: '半日散策の前後に泊まるなら、坂ノ下33-6の鎌倉パークホテルが近隣の宿泊先の一つです。ホテルの予約は任意で、神社の参拝や入場とは別です。この散策コースは予約なしで自由に歩けます。',
+    button: 'Trip.comで料金・空室を確認',
+    disclosure: 'このリンクから予約すると、当サイトが紹介料を受け取る場合があります。',
+  },
+  en: {
+    title: 'Staying overnight in Sakanoshita',
+    description: 'Kamakura Park Hotel, at 33-6 Sakanoshita, is a nearby option before or after the half-day walk. Booking is optional and separate from shrine admission. You can follow the self-guided walk for free without a booking.',
+    button: 'Check rates on Trip.com',
+    disclosure: 'This site may earn a commission if you book through this link.',
+  },
+  zh: {
+    title: '想在坂之下住一晚',
+    description: '如果想在半日散步前後住宿，位於坂之下 33-6 的鎌倉公園飯店是附近的選擇之一。住宿預訂與神社參拜或入場分開，可自由選擇。這條散步路線可免費自助走訪，無需預訂。',
+    button: '在 Trip.com 查詢房價與空房',
+    disclosure: '若透過此連結預訂，本站可能獲得佣金。',
+  },
+}[lang];
+const hotelUrl = 'https://www.trip.com/hotels/kamakura-hotel-detail-1635314/kamakura-park-hotel/?Allianceid=7974128&SID=339318554&trip_sub1=&trip_sub3=D22820618';
+---
+
+<aside aria-labelledby="nearby-stay-title" class="mt-10 border hairline bg-white/30 p-5 sm:p-7">
+  <h3 id="nearby-stay-title" class="jp-serif text-2xl">{text.title}</h3>
+  <p class="body-copy mt-3 max-w-3xl">{text.description}</p>
+  <a href={hotelUrl} rel="sponsored" aria-describedby="nearby-stay-disclosure"
+     class="hotel-cta mt-5 inline-flex min-h-16 w-full items-center justify-center bg-vermilion px-3 py-2 text-center text-lg font-bold hover:bg-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink sm:w-80">
+    {text.button}
+  </a>
+  <p id="nearby-stay-disclosure" class="mt-3 text-sm leading-6 text-ink/80">{text.disclosure}</p>
+</aside>
+
+<style>
+  .hotel-cta { color: white; }
+</style>

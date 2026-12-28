@@ -1,0 +1,53 @@
+export const consentText = {
+  "ja": {
+    "title": "アクセス解析の設定",
+    "description": "許可すると、このサイトは Google Analytics の Cookie を使用します。ここからいつでも設定を変更できます。",
+    "allow": "解析を許可",
+    "deny": "解析を停止",
+    "off": "アクセス解析は無効です。",
+    "preview": "プレビュー環境ではアクセス解析を読み込みません。",
+    "on": "アクセス解析は有効です。",
+    "tabOff": "このタブではアクセス解析を停止しています。",
+    "readFailure": "設定を読み込めないため、アクセス解析は無効です。",
+    "allowSessionFailure": "許可を保存できなかったため、このタブではアクセス解析を停止しています。",
+    "allowMemoryFailure": "許可を保存できません。このページで解析は停止しています。再読み込みの前に、このサイトのデータを削除してください。",
+    "denySessionFailure": "停止しました。設定を保存できないため、このタブを閉じると以前の設定が復元される場合があります。",
+    "denyMemoryFailure": "このページでは停止しました。設定を保存できません。再読み込みの前に、ブラウザーでこのサイトのデータを削除してください。",
+    "otherTabOff": "別のタブで解析を停止しました。このタブでは停止を保持します。",
+    "otherTabMemoryFailure": "別のタブで解析を停止しました。設定を保存できません。再読み込みの前に、このサイトのデータを削除してください。"
+  },
+  "en": {
+    "title": "Analytics settings",
+    "description": "If you allow analytics, this site uses Google Analytics cookies. You can change your choice here at any time.",
+    "allow": "Allow analytics",
+    "deny": "Turn off analytics",
+    "off": "Analytics is off.",
+    "preview": "Analytics does not load on previews.",
+    "on": "Analytics is on.",
+    "tabOff": "Analytics is off in this tab.",
+    "readFailure": "Analytics is off because your settings could not be read.",
+    "allowSessionFailure": "Your permission could not be saved. Analytics is off in this tab.",
+    "allowMemoryFailure": "Your permission could not be saved. Analytics is off on this page. Clear this site’s data before reloading.",
+    "denySessionFailure": "Analytics is off. Your choice could not be saved. Your previous choice may return after you close this tab.",
+    "denyMemoryFailure": "Analytics is off on this page. Your choice could not be saved. Clear this site’s data in your browser before reloading.",
+    "otherTabOff": "Analytics was turned off in another tab and will stay off in this tab.",
+    "otherTabMemoryFailure": "Analytics was turned off in another tab. Your choice could not be saved. Clear this site’s data before reloading."
+  },
+  "zh": {
+    "title": "流量分析設定",
+    "description": "若你允許分析，本站會使用 Google Analytics Cookie。你可以隨時在這裡更改選擇。",
+    "allow": "允許分析",
+    "deny": "關閉分析",
+    "off": "流量分析已關閉。",
+    "preview": "預覽環境不會載入流量分析。",
+    "on": "流量分析已開啟。",
+    "tabOff": "此分頁已關閉流量分析。",
+    "readFailure": "無法讀取設定，流量分析已關閉。",
+    "allowSessionFailure": "無法儲存許可，此分頁已關閉流量分析。",
+    "allowMemoryFailure": "無法儲存許可，此頁面已關閉流量分析。重新載入前，請先清除本站的網站資料。",
+    "denySessionFailure": "流量分析已關閉。無法儲存設定，關閉此分頁後可能會恢復先前的設定。",
+    "denyMemoryFailure": "此頁面已關閉流量分析。無法儲存設定，重新載入前請先在瀏覽器清除本站的網站資料。",
+    "otherTabOff": "另一個分頁已關閉流量分析，此分頁將維持關閉。",
+    "otherTabMemoryFailure": "另一個分頁已關閉流量分析。無法儲存設定，重新載入前請先清除本站的網站資料。"
+  }
+};

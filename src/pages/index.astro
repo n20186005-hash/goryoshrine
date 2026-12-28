@@ -1,4 +1,5 @@
 ---
+import NearbyHotel from '../components/NearbyHotel.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 
 const publicSiteUrl = (import.meta.env.PUBLIC_SITE_URL ?? 'https://goryoshrine.com').replace(/\/$/, '');
@@ -525,6 +526,7 @@ const breadcrumbSchema = {
           </div>
           <a class="mt-8 inline-block border-b hairline text-sm text-vermilion" href="/nearby/">観光スポット一覧へ</a>
           <a class="mt-8 ms-4 inline-block border-b hairline text-sm text-vermilion" href="/nearby/#enoden">稲村ヶ崎・七里ヶ浜・江の島の海岸散策</a>
+          <NearbyHotel lang="ja" />
         </div>
       </section>
 
