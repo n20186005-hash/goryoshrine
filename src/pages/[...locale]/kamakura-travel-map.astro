@@ -1,0 +1,98 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { languages, type Language } from '../../data/nearby';
+import { guide, prefix, url } from '../../data/kamakura-map';
+export function getStaticPaths(){
+  return languages.map(lang=>({params:{locale:lang==='ja'?undefined:lang},props:{lang}}));
+}
+const {lang}=Astro.props as {lang:Language};
+const {routes,t}=guide(lang);
+const title=t('鎌倉観光マップ｜御霊神社と駅から歩く5コース','Kamakura Travel Map | Goryo Shrine and Five Walks','鎌倉旅遊地圖｜御靈神社與五條車站散步路線');
+const heading=t('鎌倉を歩く、五つの半日','Five half-day walks in Kamakura','鎌倉散步地圖，五種半日走法');
+const description=t('御霊神社、北鎌倉の苔、材木座の海、親子の大町、扇ガ谷。駅からの歩き方と帰りの時間を比べて、鎌倉の半日を選びましょう。','Pick a Kamakura walk from Goryo Shrine to the valley lanes. Compare five routes by station, walking time, entry and return options.','從御靈神社、北鎌倉苔階、材木座海岸、大町親子散步到扇谷，對照起點車站、步行時間、參拜費與回程方式，選出適合你的鎌倉半日遊。');
+const home=t('御霊神社','Goryo Shrine','御靈神社');
+const canonicalPath=url(lang);
+const alternates=languages.map(l=>({lang:l,path:url(l)}));
+const absolute=(path:string)=>new URL(path,Astro.site!).href;
+const schema={'@context':'https://schema.org','@type':'CollectionPage',name:heading,description,url:absolute(canonicalPath),inLanguage:lang};
+const breadcrumbSchema={'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[home,heading].map((name,i)=>({'@type':'ListItem',name,position:i+1,item:absolute(i?canonicalPath:prefix(lang))}))};
+const faq=[
+  [t('90分でも歩けますか？','What fits in 90 minutes?','只有90分鐘怎麼走？'),t('Dの大巧寺と本覚寺に絞れば駅近くで休憩も取れます。','Keep D to Daigyoji and Hongakuji for time to rest near the station.','走 D 線的大巧寺與本覺寺，還能在站邊休息。')],
+  [t('車は必要？','Do I need a car?','需要租車嗎？'),t('全線が駅発。Cだけ帰りにバスを使います。JRと江ノ電の乗換時間は別に確保を。','All start at stations. Only C uses a return bus. Add time for any JR to Enoden transfer.','五線都從車站出發，只有 C 線回程用巴士。JR 轉江之電另留時間。')],
+  [t('御霊神社で江ノ電を撮れますか？','Can I photograph trains at the shrine?','在御靈神社可以拍電車嗎？'),t('境内は撮影禁止。警報に従い、踏切内で撮影や立ち止まりはしません。','Photography is prohibited on shrine grounds. Obey the signals and never stop or take pictures in the crossing.','境內禁止攝影。遵守警示，切勿在平交道內停步或拍照。')],
+  [t('雨の翌日に山を越えられますか？','Should I cross the hills after rain?','雨後可以翻山連走嗎？'),t('BとEは別々に。閉鎖表示を守り、ぬかるみや倒木があれば街中のDへ。','Keep B and E separate. Respect closures and switch to D if paths are muddy or blocked by trees.','B 與 E 分開走。遵守封路告示，泥濘或有倒木就改走市區 D 線。')]
+];
+---
+<BaseLayout {lang} {title} {description} ogLocale={t('ja_JP','en_US','zh_TW')} {canonicalPath} {alternates} {schema} {breadcrumbSchema}>
+<main id="map">
+  <nav><a href={prefix(lang)}>{home}</a>{alternates.map((a,i)=><a href={a.path} lang={a.lang} aria-current={a.lang===lang?'page':undefined}>{['日本語','English','繁體中文'][i]}</a>)}</nav>
+  <h1>{heading}</h1>
+  <p>{t('寺社も海も一度に回ると、乗換だけで朝が終わりがちです。今日は一駅、一コース。数字を押すと各地の歩き方へ移ります。','Trying to fit the temples and the coast into one morning costs time on transfers. Choose one starting station and one walk. Select a numbered stop for directions.','想在一個上午走完寺院與海邊，容易把時間花在轉車上。先選一座起點車站和一條路線，再點地圖編號看走法。')}</p>
+  <div class="spread">
+    <div class="chart">
+      <svg viewBox="0 0 320 440" aria-hidden="true">
+        <rect width="320" height="440" fill="#ede7d7"/>
+        <path fill="#cfdac2" d="M0 0H320V175Q260 99 208 111T116 162L0 244Z"/>
+        <path fill="#bedce0" d="M0 366Q120 322 200 366T320 435V440H0Z"/>
+        <path fill="none" stroke="#8bbfc8" stroke-width="4" d="M304 199Q257 208 245 234T173 358"/>
+        <path fill="#24372b" d="M28 15L19 47L28 40L37 47Z"/>
+        {routes.map(r=><polyline fill="none" stroke={r.color} stroke-width="4" stroke-dasharray="6 4" points={r.points.map(p=>p.x+','+p.y).join(' ')}/>)}
+      </svg>
+      <span class="north">N</span><span class="bay">{t('相模湾','Sagami Bay','相模灣')}</span>
+      {routes.map(r=>r.points.map((p,i)=><a class="pin" href={'#'+r.id+(i+1)} aria-label={r.id+(i+1)+' '+p.name} style={{left:p.x/320*100+'%',top:p.y/440*100+'%',background:r.color}}>{r.id}{i+1}</a>))}
+    </div>
+    <div>
+      <p>{t('北が上の略図。線は訪問順で、実際の道や縮尺とは異なります。','North is up. Lines show visiting order only. Use a street map for navigation.','上北下南，虛線僅示到訪順序。實際導航請用街道地圖。')}</p>
+      {routes.map(r=><a class="key" href={'#'+r.id} style={{color:r.color}}>{r.id} · {r.title} <small>{r.time}</small></a>)}
+      <p>{t('各コースは午前出発。徒歩と滞在は分単位の目安。合計は小休止と帰路込みで、昼食や繁忙日の行列は別です。','Start in the morning. Walking and visit times are estimates in minutes. Totals allow for short breaks and the return, excluding lunch and peak queues.','各線建議上午出發。步行及停留以分鐘估算，總時長含短休與回程，午餐與旺季排隊另計。')}</p>
+    </div>
+  </div>
+  {routes.map(r=><section id={r.id} tabindex="-1" style={{'--tone':r.color}}>
+    <h2>{r.id} · {r.title} <small>{r.time}</small></h2>
+    <p>{r.lead}</p>
+    {r.points.map((p,i)=><article id={r.id+(i+1)} tabindex="-1">
+      <h3>{r.id}{i+1} · <a href={p.path}>{p.name}</a></h3>
+      <b>{i?t('前の地点から徒歩','Walk from previous stop','從上一站步行'):t('駅から徒歩','Walk from station','從車站步行')} {p.walk} · {t('滞在','Visit','停留')} {p.stay} · {p.entry}</b>
+      <p>{p.detail} <a href={p.source}>{t('観光協会','Tourism guide','觀光協會')}</a></p>
+    </article>)}
+    <p>{r.plan}</p>
+    <a href="#map">{t('地図に戻る','Back to map','回到地圖')} ↑</a>
+  </section>)}
+  <section>
+    <h2>{t('出発前の確認','Before you leave','出發前確認')}</h2>
+    <p>{t('渡航条件を国籍別に確認し、旅券を携帯。保険、旅程、旅券の控えは別に保管。交通系ICの残高と拝観用の現金を確認し、カードは対応店で。地図はオフライン保存し、必要なら通信とA型プラグを準備。','Check entry rules for your passport, carry it and keep copies, insurance and plans separately. Top up your transit IC card and carry yen for temples. Use cards where accepted. Save maps offline and check data access and type A plugs.','依國籍確認入境條件，攜帶護照，分開備份證件、保險與行程。交通 IC 卡先儲值，留日圓參拜，商店確認可刷卡再用。下載離線地圖，確認網路與 A 型插頭。')}</p>
+    <p>{t('参拝は落ち着いた服装で静かに。心付けは通常不要。混雑時は貴重品を手元に。海辺で強い揺れや長い揺れ、津波警報があれば直ちに高台へ。警察110、救急・消防119。','Dress modestly and keep voices low. Tipping is uncommon. Secure bags in crowds. After strong or prolonged shaking or a tsunami warning, leave the coast immediately for high ground. Police 110, ambulance or fire 119.','參拜時衣著端莊、輕聲交談，通常不用給小費。人多時顧好隨身物品。海邊遇強震、長時間搖晃或海嘯警報，立即往高處撤離。警察110，救護與消防119。')}</p>
+    <nav>
+      <a href="https://www.enoden.co.jp/train/station/hase/">{t('長谷駅','Hase Station','長谷站')}</a>
+      <a href="https://www.hasedera.jp/">{routes[0].points[1].name}</a>
+      <a href="https://www.keikyu-bus.co.jp/">{t('京急バス','Keikyu Bus','京急巴士')}</a>
+      <a href="https://www.trip-kamakura.com/qa/qa-tourism.php">{t('山道情報','Trail advice','山徑資訊')}</a>
+      <a href="https://www.city.kamakura.kanagawa.jp/kankou/documents/jishintsunamiguide05.pdf">{t('津波避難','Tsunami evacuation','海嘯避難')} (PDF)</a>
+      <a href="https://www.japan.travel/en/plan/hotline/">{t('緊急連絡','Emergency numbers','緊急聯絡')}</a>
+    </nav>
+  </section>
+  <section><h2>{t('よくある質問','Walks FAQ','常見問題')}</h2>{faq.map(([q,a])=><div><h3>{q}</h3><p>{a}</p></div>)}</section>
+  <a href={prefix(lang)+'nearby/'}>{t('周辺の見どころ','All nearby places','全部周邊景點')}</a>
+</main>
+</BaseLayout>
+<style>
+main{max-width:960px;margin:auto;padding:1rem 1rem 5rem;line-height:1.8;overflow-wrap:anywhere}
+nav{display:flex;flex-wrap:wrap;gap:.3rem 1rem;align-items:center}
+a{color:#883328;text-decoration:underline;text-underline-offset:.23em}
+nav a,.key{display:flex;align-items:center;min-height:48px}
+a:focus-visible,:target{outline:3px solid #152f57;outline-offset:3px}
+h1,h2,h3{font-family:var(--font-serif-jp);line-height:1.42;color:var(--tone,#30483b);margin:1.2rem 0 .7rem}
+h1{font-size:clamp(2rem,5vw,3.6rem)}h2{font-size:clamp(1.55rem,4vw,2.3rem)}h3{font-size:1.32rem}
+p{margin:.8rem 0 1.2rem;max-width:72ch}
+.chart{position:relative;max-width:420px;width:100%;margin:auto;border-radius:1rem;overflow:hidden}
+svg{display:block;width:100%}
+.pin{position:absolute;transform:translate(-50%,-50%);border-radius:50%;display:grid;place-items:center;color:white;font:bold 15px/1 system-ui;width:36px;height:36px;text-decoration:none}
+.pin:focus-visible{outline-offset:1px;z-index:1}
+.north,.bay{position:absolute;font-size:15px;font-weight:bold}.north{top:11%;left:7%}.bay{bottom:4%;left:13%}
+.key{font-weight:bold;justify-content:space-between;gap:.5rem;border-bottom:1px solid #baaf97;padding:.6rem 0}
+small{font:600 15px system-ui;white-space:nowrap}
+section{margin:3rem 0;border-top:3px solid var(--tone,#30483b);scroll-margin:1rem}
+article{padding:.2rem .8rem;border-left:3px dashed var(--tone);margin:1.6rem 0;scroll-margin:1rem}
+article h3{margin-top:.4rem}
+@media(min-width:760px){.spread{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:2rem}}
+</style>
